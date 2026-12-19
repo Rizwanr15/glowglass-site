@@ -1,0 +1,339 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/903ba4ee67c4e2bc.css","style"]
+0:{"P":null,"b":"zwNbpv9Yr-3Z9y8oOP89u","p":"","c":["","guides","floor-mirror-placement-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","floor-mirror-placement-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/903ba4ee67c4e2bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","floor-mirror-placement-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4c8,[{"@context":"https://schema.org","@type":"Article","headline":"Floor mirror guide: where to put one, room by room","description":"Where a floor mirror works best in a bedroom, lounge or entrance, how to stand it safely on marble or carpet, and what one without lights costs in Pakistan.","url":"https://glowglass.pk/guides/floor-mirror-placement-guide","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/standing-framed-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/floor-mirror-placement-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Floor mirror guide: where to put one, room by room","item":"https://glowglass.pk/guides/floor-mirror-placement-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Floor mirror guide: where to put one, room by room"]}],["$","h1",null,{"className":"section-title","children":"Floor mirror guide: where to put one, room by room"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","14 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/standing-framed-mirror-sm.webp","alt":"Standing Framed Mirror (no light)","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Standing Framed Mirror (no light)"}],["$","p",null,{"className":"muted","children":["From Rs 25,300"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/standing-framed-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","start-with-what-the-mirror-will-reflect",{"children":["$","a",null,{"href":"#start-with-what-the-mirror-will-reflect","children":"Start with what the mirror will reflect"}]}],["$","li","where-to-put-a-floor-mirror-in-each-room",{"children":["$","a",null,{"href":"#where-to-put-a-floor-mirror-in-each-room","children":"Where to put a floor mirror in each room"}]}],["$","li","getting-the-window-light-right",{"children":["$","a",null,{"href":"#getting-the-window-light-right","children":"Getting the window light right"}]}],["$","li","how-much-floor-and-distance-you-need",{"children":["$","a",null,{"href":"#how-much-floor-and-distance-you-need","children":"How much floor and distance you need"}]}],["$","li","setting-it-up-on-marble-tile-or-carpet",{"children":["$","a",null,{"href":"#setting-it-up-on-marble-tile-or-carpet","children":"Setting it up on marble, tile or carpet"}]}],["$","li","how-to-secure-a-floor-mirror-to-the-wall",{"children":["$","a",null,{"href":"#how-to-secure-a-floor-mirror-to-the-wall","children":"How to secure a floor mirror to the wall"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41"]}]]}],"$L42"]}]]}],"$L43","$L44"]
+2f:["$","li","floor-mirror-price-in-pakistan-with-or-without-lights",{"children":["$","a",null,{"href":"#floor-mirror-price-in-pakistan-with-or-without-lights","children":"Floor mirror price in Pakistan: with or without lights?"}]}]
+30:["$","li","choosing-a-frame-colour-for-the-room",{"children":["$","a",null,{"href":"#choosing-a-frame-colour-for-the-room","children":"Choosing a frame colour for the room"}]}]
+31:["$","li","floor-mirror-vs-standing-mirror-vs-leaning-mirror",{"children":["$","a",null,{"href":"#floor-mirror-vs-standing-mirror-vs-leaning-mirror","children":"Floor mirror vs standing mirror vs leaning mirror"}]}]
+32:["$","li","floor-mirror-ideas-by-room",{"children":["$","a",null,{"href":"#floor-mirror-ideas-by-room","children":"Floor mirror ideas by room"}]}]
+33:["$","li","angle-and-how-much-you-see",{"children":["$","a",null,{"href":"#angle-and-how-much-you-see","children":"Angle and how much you see"}]}]
+34:["$","li","floor-mirrors-and-pakistani-floors",{"children":["$","a",null,{"href":"#floor-mirrors-and-pakistani-floors","children":"Floor mirrors and Pakistani floors"}]}]
+35:["$","li","living-with-children-and-pets",{"children":["$","a",null,{"href":"#living-with-children-and-pets","children":"Living with children and pets"}]}]
+36:["$","li","moving-a-floor-mirror-during-house-shifting",{"children":["$","a",null,{"href":"#moving-a-floor-mirror-during-house-shifting","children":"Moving a floor mirror during house shifting"}]}]
+37:["$","li","floor-mirror-design-ideas",{"children":["$","a",null,{"href":"#floor-mirror-design-ideas","children":"Floor mirror design ideas"}]}]
+38:["$","li","choosing-the-size-of-a-floor-mirror",{"children":["$","a",null,{"href":"#choosing-the-size-of-a-floor-mirror","children":"Choosing the size of a floor mirror"}]}]
+39:["$","li","using-floor-mirrors-to-fix-room-problems",{"children":["$","a",null,{"href":"#using-floor-mirrors-to-fix-room-problems","children":"Using floor mirrors to fix room problems"}]}]
+3a:["$","li","floor-mirror-vs-wall-mounted-mirror-for-daily-dressing",{"children":["$","a",null,{"href":"#floor-mirror-vs-wall-mounted-mirror-for-daily-dressing","children":"Floor mirror vs wall-mounted mirror for daily dressing"}]}]
+3b:["$","li","seasonal-tips-for-pakistani-homes",{"children":["$","a",null,{"href":"#seasonal-tips-for-pakistani-homes","children":"Seasonal tips for Pakistani homes"}]}]
+3c:["$","li","buying-a-floor-mirror-checklist",{"children":["$","a",null,{"href":"#buying-a-floor-mirror-checklist","children":"Buying a floor mirror: checklist"}]}]
+3d:["$","li","how-floor-mirrors-are-delivered",{"children":["$","a",null,{"href":"#how-floor-mirrors-are-delivered","children":"How floor mirrors are delivered"}]}]
+3e:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+3f:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+40:["$","li","keeping-it-clean",{"children":["$","a",null,{"href":"#keeping-it-clean","children":"Keeping it clean"}]}]
+41:["$","li","ordering-and-delivery",{"children":["$","a",null,{"href":"#ordering-and-delivery","children":"Ordering and delivery"}]}]
+45:T3ea0,<p>A floor mirror with no lights has one big advantage: it doesn&#39;t need a socket. You can put it in the best spot in the room, even if the nearest power point is behind the wardrobe on the other side.</p>
+<p>So the real decision is where it goes. The same mirror can brighten a lounge or show you nothing but glare, depending on which wall it faces. This guide works through the rooms one at a time, then covers setting it up, fixing it and paying for it.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Best spot:</strong> beside a window or in a corner where light falls on you.</li>
+<li><strong>Floor space:</strong> leave room for the stand behind and space to step back in front.</li>
+<li><strong>Safety:</strong> always secure a leaning floor mirror to the wall.</li>
+<li><strong>Surfaces:</strong> use rubber pads on marble and tile so the mirror cannot slide.</li>
+</ul>
+<h2 id="start-with-what-the-mirror-will-reflect">Start with what the mirror will reflect</h2>
+<p>Before you measure anything, stand where the mirror would go and look back into the room. Whatever you see is what the mirror will show.</p>
+<p>A window, a plant, a tidy bed or a painted wall all look good doubled. An open wardrobe, the TV, a router with its wires or the kitchen sink do not. If the view is poor, turn the mirror a few degrees or try the next wall. With a freestanding mirror this costs you two minutes, so test it at the time of day you use the room most.</p>
+<h2 id="where-to-put-a-floor-mirror-in-each-room">Where to put a floor mirror in each room</h2>
+<p><strong>Bedroom.</strong> The corner nearest the wardrobe is usually best. You pull out a suit, turn round and check it. Leave the wardrobe doors enough room to open fully.</p>
+<p><strong>Lounge or drawing room.</strong> Place it on the wall at right angles to the main window, so it picks up daylight and passes it into the darker half of the room. Beside a sofa or behind an armchair works, provided nobody has to squeeze past.</p>
+<p><strong>Entrance or corridor.</strong> A tall frame suits a wide lobby. In a tight corridor the rear stand will stick out into the walkway, so a wall-mounted mirror is the better choice there.</p>
+<p><strong>Dressing room.</strong> Put it at the far end if you can. The extra distance lets you see the full fall of a long shirt or a saree.</p>
+<p><strong>Boutique or tailor&#39;s shop.</strong> A mirror on a stand can move between the fitting area and the shop floor as the layout changes.</p>
+<h2 id="getting-the-window-light-right">Getting the window light right</h2>
+<p>Daylight should land on you, so stand the mirror next to the window or facing it at an angle. If the window is directly behind you, the glass shows a bright rectangle with a dark figure in front of it.</p>
+<p>Direct afternoon sun is worth avoiding too. A west-facing window in June will throw a hard patch of reflected light across the room, often straight into someone&#39;s eyes on the sofa. Turn the mirror slightly or draw a light curtain for those hours.</p>
+<h2 id="how-much-floor-and-distance-you-need">How much floor and distance you need</h2>
+<p>You need space in front of the mirror as well as under it. Three to four feet of clear floor lets you see an outfit from head to shoe comfortably.</p>
+<table>
+<thead>
+<tr>
+<th>Size (inches)</th>
+<th>Good position</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>24 x 60</td>
+<td>Bedroom corner, one person</td>
+<td>Rs 25,300</td>
+</tr>
+<tr>
+<td>24 x 72</td>
+<td>Narrow spot, taller family members</td>
+<td>Rs 29,500</td>
+</tr>
+<tr>
+<td>30 x 60</td>
+<td>Shared bedroom</td>
+<td>Rs 29,500</td>
+</tr>
+<tr>
+<td>30 x 72</td>
+<td>Lounge or dressing room</td>
+<td>Rs 33,600</td>
+</tr>
+<tr>
+<td>36 x 60</td>
+<td>Wide wall, full lehenga or gharara</td>
+<td>Rs 33,600</td>
+</tr>
+<tr>
+<td>36 x 72</td>
+<td>Large dressing room or shop</td>
+<td>Rs 35,500</td>
+</tr>
+</tbody></table>
+<p>These are the six standard sizes of our <a href="/products/standing-framed-mirror">Standing Framed Mirror</a>. If a window sill or switchboard gets in the way, we can make a <a href="/custom-size">custom size</a>.</p>
+<p>Check the route as well. A 72-inch mirror has to get round the stairs and through the bedroom door before it can stand anywhere.</p>
+<h2 id="setting-it-up-on-marble-tile-or-carpet">Setting it up on marble, tile or carpet</h2>
+<p>Most Pakistani homes have marble, chips or tile floors. These are flat and firm, which helps, but they are also slippery. A pair of thin rubber pads under the frame stops the mirror creeping when someone bumps it.</p>
+<p>On carpet, press down on each side of the frame and check that both bottom corners sit level. Thick pile lets one side sink, and the whole mirror leans. A rug that covers only half the base causes the same problem, so keep the frame fully on it or fully off it.</p>
+<p>Open the rear stand all the way before you let go. Then push gently at shoulder height. If it rocks, move it to a flatter patch of floor.</p>
+<h2 id="how-to-secure-a-floor-mirror-to-the-wall">How to secure a floor mirror to the wall</h2>
+<p>Homes with toddlers, cats or a busy doorway should fix the mirror instead of relying on the stand. The Standing Framed Mirror can be wall-mounted, and for small children that is what we recommend.</p>
+<ol>
+<li>Choose solid wall. Plastered brick and concrete both hold well. Tap for a hollow sound if you suspect board.</li>
+<li>Hold the mirror in position with a second person and mark the fixing points in pencil.</li>
+<li>Check for hidden wires. Stay clear of the vertical line above and below any switch or socket.</li>
+<li>Drill, clean out the dust, and push in rawl plugs that match the screw size.</li>
+<li>Screw in the fixings, hang the mirror and pull forward lightly at the top to test it.</li>
+</ol>
+<p>Gypsum partitions need cavity anchors or a stud behind the fixing. Tell us your wall type when you order.</p>
+<h2 id="floor-mirror-price-in-pakistan-with-or-without-lights">Floor mirror price in Pakistan: with or without lights?</h2>
+<p>The unlit mirror runs from Rs 25,300 to Rs 35,500. The same frame and stand with an LED backlight, our <a href="/products/standing-framed-led-mirror">Standing Framed LED Mirror</a>, runs from Rs 28,300 to Rs 39,600. Size for size, lighting adds Rs 3,000 to Rs 4,100.</p>
+<p>Skip the lights if the room is bright, if the only good spot is away from a socket, or if load-shedding would leave them off when you need them. Pay for them if you dress before sunrise or the corner is gloomy even at noon.</p>
+<h2 id="choosing-a-frame-colour-for-the-room">Choosing a frame colour for the room</h2>
+<p>The brushed aluminium frame comes in gold, rose gold, matt black and silver. Look at the metal already in view from the mirror&#39;s spot.</p>
+<p>Brass lamps and sheesham furniture sit well with gold. Grey sofas and black window frames call for matt black. Silver goes with chrome handles and cool white walls, and rose gold is easiest in a bedroom with pinks, creams or beige.</p>
+<h2 id="floor-mirror-vs-standing-mirror-vs-leaning-mirror">Floor mirror vs standing mirror vs leaning mirror</h2>
+<p>These words are used loosely, so here is how we use them:</p>
+<ul>
+<li><strong>Floor mirror:</strong> any large mirror that sits on the floor rather than hanging.</li>
+<li><strong>Standing mirror:</strong> a floor mirror with its own stand, which stands up on its own. See our <a href="/guides/standing-mirror-guide">standing mirror guide</a>.</li>
+<li><strong>Leaning mirror:</strong> a floor mirror without a stand that leans against the wall at an angle.</li>
+</ul>
+<p>This guide focuses on where to put a floor mirror and how to set it up safely.</p>
+<h2 id="floor-mirror-ideas-by-room">Floor mirror ideas by room</h2>
+<table>
+<thead>
+<tr>
+<th>Room</th>
+<th>Placement idea</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Bedroom</td>
+<td>Corner beside the wardrobe, angled toward the window</td>
+</tr>
+<tr>
+<td>Lounge</td>
+<td>Leaning against a long wall to make the room look deeper</td>
+</tr>
+<tr>
+<td>Entrance</td>
+<td>Beside the door for a last check</td>
+</tr>
+<tr>
+<td>Dressing room</td>
+<td>Opposite the dressing table, so you see makeup and outfit together</td>
+</tr>
+<tr>
+<td>Corridor</td>
+<td>On the long side wall to make it look wider</td>
+</tr>
+<tr>
+<td>Kids&#39; room</td>
+<td>Only if firmly secured; a wall mirror is safer</td>
+</tr>
+</tbody></table>
+<h2 id="angle-and-how-much-you-see">Angle and how much you see</h2>
+<p>A leaning mirror tilts back, so it shows more of the floor and less of the ceiling. A small angle, about 5 to 10 degrees from the wall, is enough. Too steep, and the mirror can slide; too upright, and it can tip forward. Standing mirrors with a stand set their own angle.</p>
+<h2 id="floor-mirrors-and-pakistani-floors">Floor mirrors and Pakistani floors</h2>
+<ul>
+<li><strong>Marble and porcelain:</strong> slippery. Use rubber or felt pads under the base and a wall bracket at the top.</li>
+<li><strong>Carpet and rugs:</strong> the base can sink unevenly. Stand the mirror on the hard floor, not on the rug edge.</li>
+<li><strong>Wooden floors:</strong> use felt pads to avoid scratches.</li>
+<li><strong>Uneven tiles:</strong> test for wobble before letting go.</li>
+</ul>
+<h2 id="living-with-children-and-pets">Living with children and pets</h2>
+<ul>
+<li>A leaning mirror without a wall bracket is a real risk; children pull on frames.</li>
+<li>Pets can knock a mirror when running. Keep it out of main walkways.</li>
+<li>Safety backing film holds the glass together if it breaks.</li>
+<li>A wall-mounted <a href="/led-mirrors/full-length">full length mirror</a> is the safest option in busy homes.</li>
+</ul>
+<h2 id="moving-a-floor-mirror-during-house-shifting">Moving a floor mirror during house shifting</h2>
+<ul>
+<li>Wrap the glass with blankets or bubble wrap.</li>
+<li>Carry it upright, never flat.</li>
+<li>Load it standing upright in the vehicle, tied in place.</li>
+<li>Unwrap and check for damage as soon as it arrives.</li>
+</ul>
+<h2 id="floor-mirror-design-ideas">Floor mirror design ideas</h2>
+<ol>
+<li><strong>Oversized leaning mirror in a lounge:</strong> a 3 × 6 foot mirror leaning against a long wall doubles the room&#39;s depth.</li>
+<li><strong>Arch floor mirror in a bedroom corner:</strong> the curved top softens the corner and looks like a window.</li>
+<li><strong>Two floor mirrors side by side:</strong> a dramatic look in dressing rooms, and you can see more of yourself.</li>
+<li><strong>Floor mirror behind a plant:</strong> the mirror reflects greenery and light, making a small balcony or lounge corner feel lush.</li>
+<li><strong>Black-framed floor mirror in an entrance:</strong> a sharp, modern welcome.</li>
+<li><strong>Lit floor mirror in a dark corridor:</strong> a standing LED mirror works as a night light.</li>
+<li><strong>Irregular wavy mirror:</strong> a design piece for modern lounges; see our <a href="/collections/irregular-mirrors">irregular mirrors</a>.</li>
+</ol>
+<h2 id="choosing-the-size-of-a-floor-mirror">Choosing the size of a floor mirror</h2>
+<table>
+<thead>
+<tr>
+<th>Room</th>
+<th>Suggested size</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small bedroom</td>
+<td>18 × 60 to 24 × 60 in</td>
+</tr>
+<tr>
+<td>Standard bedroom</td>
+<td>24 × 72 to 30 × 72 in</td>
+</tr>
+<tr>
+<td>Dressing room</td>
+<td>30 × 72 to 36 × 72 in, or two mirrors</td>
+</tr>
+<tr>
+<td>Lounge leaning mirror</td>
+<td>36 × 72 in or larger</td>
+</tr>
+<tr>
+<td>Entrance</td>
+<td>24 × 60 to 30 × 72 in</td>
+</tr>
+</tbody></table>
+<p>Taller is easier to use, because a leaning mirror tilts back and loses a little view at the top.</p>
+<h2 id="using-floor-mirrors-to-fix-room-problems">Using floor mirrors to fix room problems</h2>
+<ul>
+<li><strong>Dark room:</strong> place the mirror at a right angle to the window to spread light.</li>
+<li><strong>Narrow room:</strong> lean the mirror on the long wall.</li>
+<li><strong>Low ceiling:</strong> a tall, narrow mirror draws the eye up.</li>
+<li><strong>Awkward corner:</strong> a floor mirror fills it and makes the corner part of the room.</li>
+<li><strong>Boring wall:</strong> a large framed floor mirror acts like art.</li>
+</ul>
+<h2 id="floor-mirror-vs-wall-mounted-mirror-for-daily-dressing">Floor mirror vs wall-mounted mirror for daily dressing</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Floor mirror</th>
+<th>Wall-mounted</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Setup</td>
+<td>No drilling for standing types</td>
+<td>Drilling needed</td>
+</tr>
+<tr>
+<td>Flexibility</td>
+<td>Move between rooms</td>
+<td>Fixed</td>
+</tr>
+<tr>
+<td>Floor space</td>
+<td>Uses some</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Safety</td>
+<td>Needs a bracket or stand</td>
+<td>Very secure</td>
+</tr>
+<tr>
+<td>Look</td>
+<td>Relaxed, furniture-like</td>
+<td>Clean, built-in</td>
+</tr>
+</tbody></table>
+<p>For a full comparison, see our <a href="/guides/full-length-mirror-guide">full length mirror guide</a>.</p>
+<h2 id="seasonal-tips-for-pakistani-homes">Seasonal tips for Pakistani homes</h2>
+<ul>
+<li><strong>Summer:</strong> keep floor mirrors out of direct afternoon sun, which creates glare and can heat dark frames.</li>
+<li><strong>Monsoon:</strong> in damp rooms, leave a gap between the mirror and the wall so air can move and the backing stays dry.</li>
+<li><strong>Winter:</strong> with heaters running, keep mirrors away from direct heat, which can damage frames and backing.</li>
+<li><strong>Dust storms:</strong> dust settles fast on large mirrors. A dry microfibre wipe twice a week keeps them clear.</li>
+</ul>
+<h2 id="buying-a-floor-mirror-checklist">Buying a floor mirror: checklist</h2>
+<ol>
+<li>Measure the space, including depth for the stand.</li>
+<li>Choose a height that suits the tallest user.</li>
+<li>Check the glass thickness; tall mirrors need at least 5mm.</li>
+<li>Check the frame material and stand.</li>
+<li>Ask how it is packed and what happens if it breaks in delivery. We remake any mirror broken in delivery.</li>
+<li>Plan a wall bracket if it leans.</li>
+</ol>
+<h2 id="how-floor-mirrors-are-delivered">How floor mirrors are delivered</h2>
+<p>Large mirrors are delivered upright, packed with corner protectors and padding. In Lahore we deliver directly; elsewhere in Pakistan we use insured courier, with delivery charges confirmed in your quote. Check the mirror as soon as it arrives and report any damage.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>No wall bracket on a leaning mirror.</strong></li>
+<li><strong>Standing it on a rug edge.</strong></li>
+<li><strong>Placing it where people walk past fast.</strong></li>
+<li><strong>Window behind you:</strong> you see only a silhouette.</li>
+<li><strong>Too steep an angle:</strong> the mirror slides out at the bottom.</li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Floor mirror:</strong> a large mirror that sits on the floor.</li>
+<li><strong>Leaning mirror:</strong> a floor mirror propped against the wall.</li>
+<li><strong>Wall bracket / anti-tip strap:</strong> a fixing that ties the top of the mirror to the wall.</li>
+<li><strong>Felt or rubber pads:</strong> pads under the base to protect floors and stop sliding.</li>
+</ul>
+<h2 id="keeping-it-clean">Keeping it clean</h2>
+<p>Floor mirrors collect dust lower down than wall mirrors, and the bottom few inches get splashed when the floor is mopped. Dry that edge straight away. For the glass, spray cleaner on a microfibre cloth instead of on the mirror, and wipe the frame with a dry cloth only.</p>
+<h2 id="ordering-and-delivery">Ordering and delivery</h2>
+<p>Each mirror is made to order in about 7 days, with full payment in advance. Delivery charges are confirmed in your quote. Other cities get insured courier delivery, and a mirror broken on the way is remade at no cost. To compare every freestanding design, see the <a href="/collections/standing-mirrors">standing mirrors collection</a>.</p>
+<p>For hanging ideas on walls instead of the floor, see <a href="/guides/wall-mirror-decor-ideas">mirror wall design ideas</a>.</p>
+42:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$45"}}]
+46:T8f7,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where should I put a floor mirror in a bedroom?","acceptedAnswer":{"@type":"Answer","text":"In the corner nearest the wardrobe, with daylight falling on you and about three to four feet of clear floor in front."}},{"@type":"Question","name":"Can I put a floor mirror in the living room?","acceptedAnswer":{"@type":"Answer","text":"Yes. The wall at right angles to the main window is usually best, because the mirror passes daylight into the darker side of the room."}},{"@type":"Question","name":"What does a floor mirror cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our Standing Framed Mirror without lights costs Rs 25,300 to Rs 35,500, depending on size."}},{"@type":"Question","name":"How do I secure a full length mirror to the wall?","acceptedAnswer":{"@type":"Answer","text":"Use rawl plugs and screws in brick or concrete, or cavity anchors in gypsum board. Check for hidden wires before drilling."}},{"@type":"Question","name":"Will a floor mirror slip on marble or tiles?","acceptedAnswer":{"@type":"Answer","text":"It can creep if it is bumped. Thin rubber pads under the frame help it grip."}},{"@type":"Question","name":"Does the Standing Framed Mirror need electricity?","acceptedAnswer":{"@type":"Answer","text":"No. It has no lights, so it can stand anywhere in the room."}},{"@type":"Question","name":"How much more does a lit version cost?","acceptedAnswer":{"@type":"Answer","text":"Between Rs 3,000 and Rs 4,100 more than the unlit mirror in the same size."}},{"@type":"Question","name":"Should a floor mirror face a window?","acceptedAnswer":{"@type":"Answer","text":"It can, at an angle. Avoid having the window directly behind you, because you will look dark in the reflection."}},{"@type":"Question","name":"Is a floor mirror safe around small children?","acceptedAnswer":{"@type":"Answer","text":"We recommend wall-mounting it if you have small children. The Standing Framed Mirror can be fixed to the wall."}},{"@type":"Question","name":"Is installation included with a floor mirror?","acceptedAnswer":{"@type":"Answer","text":"Installation is discussed after you order, once your mirror is ready to deliver. Delivery charges are confirmed in your quote."}}]}43:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","Where should I put a floor mirror in a bedroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Where should I put a floor mirror in a bedroom?"}],["$","p",null,{"children":"In the corner nearest the wardrobe, with daylight falling on you and about three to four feet of clear floor in front."}]]}],["$","details","Can I put a floor mirror in the living room?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can I put a floor mirror in the living room?"}],["$","p",null,{"children":"Yes. The wall at right angles to the main window is usually best, because the mirror passes daylight into the darker side of the room."}]]}],["$","details","What does a floor mirror cost in Pakistan?",{"className":"$undefined","children":[["$","summary",null,{"children":"What does a floor mirror cost in Pakistan?"}],["$","p",null,{"children":"Our Standing Framed Mirror without lights costs Rs 25,300 to Rs 35,500, depending on size."}]]}],["$","details","How do I secure a full length mirror to the wall?",{"className":"$undefined","children":[["$","summary",null,{"children":"How do I secure a full length mirror to the wall?"}],["$","p",null,{"children":"Use rawl plugs and screws in brick or concrete, or cavity anchors in gypsum board. Check for hidden wires before drilling."}]]}],["$","details","Will a floor mirror slip on marble or tiles?",{"className":"$undefined","children":[["$","summary",null,{"children":"Will a floor mirror slip on marble or tiles?"}],["$","p",null,{"children":"It can creep if it is bumped. Thin rubber pads under the frame help it grip."}]]}],["$","details","Does the Standing Framed Mirror need electricity?",{"className":"$undefined","children":[["$","summary",null,{"children":"Does the Standing Framed Mirror need electricity?"}],["$","p",null,{"children":"No. It has no lights, so it can stand anywhere in the room."}]]}],["$","details","How much more does a lit version cost?",{"className":"faq-extra","children":[["$","summary",null,{"children":"How much more does a lit version cost?"}],["$","p",null,{"children":"Between Rs 3,000 and Rs 4,100 more than the unlit mirror in the same size."}]]}],["$","details","Should a floor mirror face a window?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Should a floor mirror face a window?"}],["$","p",null,{"children":"It can, at an angle. Avoid having the window directly behind you, because you will look dark in the reflection."}]]}],["$","details","Is a floor mirror safe around small children?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is a floor mirror safe around small children?"}],["$","p",null,{"children":"We recommend wall-mounting it if you have small children. The Standing Framed Mirror can be fixed to the wall."}]]}],["$","details","Is installation included with a floor mirror?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is installation included with a floor mirror?"}],["$","p",null,{"children":"Installation is discussed after you order, once your mirror is ready to deliver. Delivery charges are confirmed in your quote."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$46"}}]]}]
+44:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","backlit-vs-front-lit-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/backlit-vs-front-lit-mirror-guide","children":"Backlit vs front-lit LED mirrors: which light mirror suits your room"}]}],["$","li","glass-stair-railing-guide",{"children":["$","$L2",null,{"href":"/guides/glass-stair-railing-guide","children":"Glass stair railing guide: designs, glass thickness and price in Pakistan"}]}],["$","li","mirror-thickness-guide",{"children":["$","$L2",null,{"href":"/guides/mirror-thickness-guide","children":"Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price"}]}],["$","li","shower-cabin-buying-guide",{"children":["$","$L2",null,{"href":"/guides/shower-cabin-buying-guide","children":"Shower cabin buying guide: types, sizes and price in Pakistan"}]}]]}]]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+47:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Floor Mirror Guide: Where to Put It & Price in Pakistan"}],["$","meta","1",{"name":"description","content":"Where a floor mirror works best in a bedroom, lounge or entrance, how to stand it safely on marble or carpet, and what one without lights costs in Pakistan."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/floor-mirror-placement-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Floor Mirror Guide: Where to Put It & Price in Pakistan"}],["$","meta","8",{"property":"og:description","content":"Where a floor mirror works best in a bedroom, lounge or entrance, how to stand it safely on marble or carpet, and what one without lights costs in Pakistan."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/floor-mirror-placement-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/standing-framed-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Floor Mirror Guide: Where to Put It & Price in Pakistan"}],["$","meta","16",{"name":"twitter:description","content":"Where a floor mirror works best in a bedroom, lounge or entrance, how to stand it safely on marble or carpet, and what one without lights costs in Pakistan."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/standing-framed-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L47","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

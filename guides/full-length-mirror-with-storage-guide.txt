@@ -1,0 +1,327 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/903ba4ee67c4e2bc.css","style"]
+0:{"P":null,"b":"zwNbpv9Yr-3Z9y8oOP89u","p":"","c":["","guides","full-length-mirror-with-storage-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","full-length-mirror-with-storage-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/903ba4ee67c4e2bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","full-length-mirror-with-storage-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T509,[{"@context":"https://schema.org","@type":"Article","headline":"Full length mirror with storage: how to plan one for a small bedroom","description":"Side shelves or a hidden cabinet? How to plan a full length mirror with storage, the sizes that fit small rooms, and what affects the price in Pakistan.","url":"https://glowglass.pk/guides/full-length-mirror-with-storage-guide","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/standing-mirror-with-storage.jpg","mainEntityOfPage":"https://glowglass.pk/guides/full-length-mirror-with-storage-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Full length mirror with storage: how to plan one for a small bedroom","item":"https://glowglass.pk/guides/full-length-mirror-with-storage-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Full length mirror with storage: how to plan one for a small bedroom"]}],["$","h1",null,{"className":"section-title","children":"Full length mirror with storage: how to plan one for a small bedroom"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","14 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/standing-mirror-with-storage-sm.webp","alt":"Standing Mirror with Storage","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Standing Mirror with Storage"}],["$","p",null,{"className":"muted","children":["Priced per quote"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/standing-mirror-with-storage","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","two-layouts-side-shelves-or-a-cabinet-behind",{"children":["$","a",null,{"href":"#two-layouts-side-shelves-or-a-cabinet-behind","children":"Two layouts: side shelves or a cabinet behind"}]}],["$","li","list-what-you-want-to-store-first",{"children":["$","a",null,{"href":"#list-what-you-want-to-store-first","children":"List what you want to store first"}]}],["$","li","sizes-that-work-in-small-rooms",{"children":["$","a",null,{"href":"#sizes-that-work-in-small-rooms","children":"Sizes that work in small rooms"}]}],["$","li","where-to-place-it",{"children":["$","a",null,{"href":"#where-to-place-it","children":"Where to place it"}]}],["$","li","standing-safely-with-weight-on-it",{"children":["$","a",null,{"href":"#standing-safely-with-weight-on-it","children":"Standing safely with weight on it"}]}],["$","li","should-you-add-led-lighting",{"children":["$","a",null,{"href":"#should-you-add-led-lighting","children":"Should you add LED lighting?"}]}],["$","li","what-a-mirror-with-storage-costs-in-pakistan",{"children":"$L2f"}],"$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40"]}]]}],"$L41"]}]]}],"$L42","$L43"]
+2f:["$","a",null,{"href":"#what-a-mirror-with-storage-costs-in-pakistan","children":"What a mirror with storage costs in Pakistan"}]
+30:["$","li","other-ways-to-get-a-mirror-and-storage",{"children":["$","a",null,{"href":"#other-ways-to-get-a-mirror-and-storage","children":"Other ways to get a mirror and storage"}]}]
+31:["$","li","what-people-store-in-a-mirror-cabinet",{"children":["$","a",null,{"href":"#what-people-store-in-a-mirror-cabinet","children":"What people store in a mirror cabinet"}]}]
+32:["$","li","jewellery-cabinet-mirrors",{"children":["$","a",null,{"href":"#jewellery-cabinet-mirrors","children":"Jewellery cabinet mirrors"}]}]
+33:["$","li","bathroom-mirrors-with-storage",{"children":["$","a",null,{"href":"#bathroom-mirrors-with-storage","children":"Bathroom mirrors with storage"}]}]
+34:["$","li","materials-for-storage-mirrors",{"children":["$","a",null,{"href":"#materials-for-storage-mirrors","children":"Materials for storage mirrors"}]}]
+35:["$","li","planning-depth-and-door-swing",{"children":["$","a",null,{"href":"#planning-depth-and-door-swing","children":"Planning depth and door swing"}]}]
+36:["$","li","which-storage-mirror-should-you-buy",{"children":["$","a",null,{"href":"#which-storage-mirror-should-you-buy","children":"Which storage mirror should you buy?"}]}]
+37:["$","li","storage-mirror-ideas-by-room",{"children":["$","a",null,{"href":"#storage-mirror-ideas-by-room","children":"Storage mirror ideas by room"}]}]
+38:["$","li","organising-the-inside-of-a-mirror-cabinet",{"children":["$","a",null,{"href":"#organising-the-inside-of-a-mirror-cabinet","children":"Organising the inside of a mirror cabinet"}]}]
+39:["$","li","bridal-and-heirloom-jewellery",{"children":["$","a",null,{"href":"#bridal-and-heirloom-jewellery","children":"Bridal and heirloom jewellery"}]}]
+3a:["$","li","mirrors-with-storage-for-small-flats",{"children":["$","a",null,{"href":"#mirrors-with-storage-for-small-flats","children":"Mirrors with storage for small flats"}]}]
+3b:["$","li","comparing-storage-mirror-quotes",{"children":["$","a",null,{"href":"#comparing-storage-mirror-quotes","children":"Comparing storage mirror quotes"}]}]
+3c:["$","li","how-to-measure-for-a-custom-storage-mirror",{"children":["$","a",null,{"href":"#how-to-measure-for-a-custom-storage-mirror","children":"How to measure for a custom storage mirror"}]}]
+3d:["$","li","care-and-maintenance",{"children":["$","a",null,{"href":"#care-and-maintenance","children":"Care and maintenance"}]}]
+3e:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+3f:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+40:["$","li","getting-a-quote",{"children":["$","a",null,{"href":"#getting-a-quote","children":"Getting a quote"}]}]
+44:T3ea7,<p>In a ten by twelve bedroom, a double bed and a wardrobe take most of the floor. Add a dressing table and you are walking sideways. A full length mirror with storage does the dressing table&#39;s two main jobs, the mirror and the place for small things, on a much smaller patch of floor.</p>
+<p>Ours is built to order, so you decide what goes where. This guide will help you work that out before you ask for a price.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Two main layouts:</strong> shelves beside the mirror, or a cabinet behind the glass.</li>
+<li><strong>Best for:</strong> small bedrooms, flats and dressing rooms without a dresser.</li>
+<li><strong>Safety:</strong> a mirror with storage carries extra weight, so it must be wall-fixed or have a strong base.</li>
+<li><strong>Price:</strong> our Standing Mirror with Storage and LED Mirror with Shelf are priced per quote.</li>
+</ul>
+<h2 id="two-layouts-side-shelves-or-a-cabinet-behind">Two layouts: side shelves or a cabinet behind</h2>
+<p><strong>Open side shelves</strong> sit next to the mirror. Everything is visible and easy to grab, so they suit perfume, bags, folded dupattas or a plant. They add width, and they show dust and clutter.</p>
+<p><strong>A cabinet behind the mirror</strong> hides the storage. The mirror is the door: it swings open to hooks and small shelves for jewellery, watches and makeup. It looks like an ordinary mirror when closed, but it needs clear space in front so the door can open.</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Side shelves</th>
+<th>Cabinet behind</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What fits</td>
+<td>Bags, bottles, folded items</td>
+<td>Jewellery, watches, makeup</td>
+</tr>
+<tr>
+<td>Extra space needed</td>
+<td>Width beside the mirror</td>
+<td>Depth behind, swing in front</td>
+</tr>
+<tr>
+<td>Dust</td>
+<td>Needs regular wiping</td>
+<td>Mostly protected</td>
+</tr>
+<tr>
+<td>Looks tidy when</td>
+<td>You keep it tidy</td>
+<td>The door is shut</td>
+</tr>
+</tbody></table>
+<p>Our <a href="/products/standing-mirror-with-storage">Standing Mirror with Storage</a> can be made either way, with or without LED lighting.</p>
+<h2 id="list-what-you-want-to-store-first">List what you want to store first</h2>
+<p>Empty the drawer or tray you use now and sort it into piles. Ten minutes of this gives better measurements than any catalogue.</p>
+<ul>
+<li><strong>Bangles and chooriyan</strong> need a rod or a deep shelf. Flat trays waste space on them.</li>
+<li><strong>Necklaces and malas</strong> need hooks with a long drop so they don&#39;t tangle.</li>
+<li><strong>Earrings and rings</strong> need shallow rows or a small tray.</li>
+<li><strong>Perfume and skincare bottles</strong> vary in height, so measure the tallest.</li>
+<li><strong>Bags and scarves</strong> belong on open side shelves.</li>
+</ul>
+<p>Expensive gold is better in a bank locker or a proper safe. A mirror cabinet keeps daily pieces organised, and it should not be treated as security.</p>
+<h2 id="sizes-that-work-in-small-rooms">Sizes that work in small rooms</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror size (inches)</th>
+<th>Suits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>18 x 60</td>
+<td>Narrow corner, hostel or apartment room, one person</td>
+</tr>
+<tr>
+<td>24 x 66</td>
+<td>Average bedroom, good all-round choice</td>
+</tr>
+<tr>
+<td>24 x 72</td>
+<td>Dressing room, or anyone close to six feet tall</td>
+</tr>
+</tbody></table>
+<p>Side shelves add to the width and a cabinet adds to the depth, so ask for the overall dimensions in your quote and mark them on the floor with masking tape. Live with the tape for a day. If you keep stepping over it, choose a smaller size or a different wall.</p>
+<p>Space in front matters too. With a cabinet layout, a 24-inch wide door needs at least 24 inches of clear swing, plus room for you to stand back.</p>
+<h2 id="where-to-place-it">Where to place it</h2>
+<p>Beside the wardrobe is the natural spot, as clothes and jewellery are then one step apart. A corner also works for side shelves, though a swinging door needs to open away from the wall.</p>
+<p>Keep it off an outside wall that gets damp in the monsoon, because moisture tarnishes silver jewellery and can mark leather. Avoid the strip of floor right under a split AC in case it drips. Direct sun is bad for perfume, so put the shelves on the shaded side.</p>
+<h2 id="standing-safely-with-weight-on-it">Standing safely with weight on it</h2>
+<p>Storage changes how a mirror behaves. A loaded door pulls the weight forward each time it opens, and shelves full on one side make it lean that way.</p>
+<p>Put heavier things on the lowest shelves and light ones at the top. Stand it on a flat, hard floor. In a home with children, ask about fixing the top to the wall, because a child will sooner or later treat a shelf as a step. A brick or concrete wall takes rawl plugs and screws; a gypsum wall needs cavity anchors or a stud.</p>
+<h2 id="should-you-add-led-lighting">Should you add LED lighting?</h2>
+<p>Lights help you tell a navy earring from a black one at six in the morning. The lit version has a touch sensor for on, off and dimming. You can have warm white, cool white or a 3-in-1 setting that switches between warm, natural and cool.</p>
+<p>It needs a socket close by, so decide which side the cable should leave from. If your bedroom has a UPS socket, use that one and the mirror will still light during load-shedding. A Bluetooth speaker is not offered on this design. If you want music, look at the <a href="/collections/bluetooth-led-mirrors">Bluetooth LED mirrors</a>.</p>
+<h2 id="what-a-mirror-with-storage-costs-in-pakistan">What a mirror with storage costs in Pakistan</h2>
+<p>There is no fixed list price, as a plain 18 x 60 with two shelves and a lit 24 x 72 with a full jewellery cabinet are very different jobs. We quote each one. The price depends on mirror size, the layout, the number of shelves and hooks, the frame colour and whether it has lights.</p>
+<p>For a sense of scale, here is what full-length mirrors without storage cost in our range:</p>
+<table>
+<thead>
+<tr>
+<th>Mirror without storage</th>
+<th>Price range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/tall-led-dressing-mirror">Tall LED Dressing Mirror</a>, slim and lit</td>
+<td>Rs 11,250 to Rs 18,000</td>
+</tr>
+<tr>
+<td>Aluminium Frame Standing Mirror, no lights</td>
+<td>Rs 15,999 to Rs 23,999</td>
+</tr>
+</tbody></table>
+<p>The cabinet or shelving is extra work on top of the mirror itself. If the quote goes past your budget, dropping the lights or choosing open shelves are the first two things to ask about.</p>
+<h2 id="other-ways-to-get-a-mirror-and-storage">Other ways to get a mirror and storage</h2>
+<p>You may not need a built-in unit. A tall wall mirror with a slim chest of drawers beside it gives you more storage, if you have the floor space.</p>
+<p>For a bedroom with a free wall but little floor, the <a href="/products/led-mirror-with-shelf">LED Mirror with Shelf</a> hangs on the wall with a shelf along the bottom edge. The shelf is usually 4 to 6 inches deep, enough for perfume and a jewellery tray. You lose the full-length view, and it is also priced per quote.</p>
+<h2 id="what-people-store-in-a-mirror-cabinet">What people store in a mirror cabinet</h2>
+<ul>
+<li>Jewellery: rings, earrings, bangles and necklaces on hooks.</li>
+<li>Makeup and skincare.</li>
+<li>Perfumes and watches.</li>
+<li>Hair accessories and small tools.</li>
+<li>In bathrooms: toiletries, medicines and shaving kits.</li>
+</ul>
+<p>Listing what you want to store decides the depth and the type of shelves.</p>
+<h2 id="jewellery-cabinet-mirrors">Jewellery cabinet mirrors</h2>
+<p>A full length mirror that opens to reveal a jewellery cabinet is popular in Pakistani homes, especially for families with gold sets and bridal jewellery. Features to ask about:</p>
+<ul>
+<li>Rows of hooks for necklaces, so they hang without tangling.</li>
+<li>Slots or foam rolls for rings and earrings.</li>
+<li>Small shelves for boxes and perfume.</li>
+<li>A lock, if the cabinet will hold valuable pieces.</li>
+<li>Internal lighting so you can see inside.</li>
+</ul>
+<h2 id="bathroom-mirrors-with-storage">Bathroom mirrors with storage</h2>
+<p>In bathrooms, a mirror with a shelf below or a cabinet behind keeps the basin counter clear. Use moisture-resistant materials and keep the cabinet away from direct water spray. Our <a href="/products/led-mirror-with-shelf">LED Mirror with Shelf</a> combines a lit mirror with a shelf.</p>
+<h2 id="materials-for-storage-mirrors">Materials for storage mirrors</h2>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Pros</th>
+<th>Cons</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aluminium frame</td>
+<td>Light, does not warp</td>
+<td>Limited colours</td>
+</tr>
+<tr>
+<td>MDF / particle board</td>
+<td>Affordable, easy to shape</td>
+<td>Swells if wet</td>
+</tr>
+<tr>
+<td>Solid wood</td>
+<td>Strong, traditional look</td>
+<td>Heavier, can move with humidity</td>
+</tr>
+<tr>
+<td>PVC</td>
+<td>Water-resistant</td>
+<td>Less premium look</td>
+</tr>
+</tbody></table>
+<h2 id="planning-depth-and-door-swing">Planning depth and door swing</h2>
+<ul>
+<li>A mirror cabinet that opens like a door needs clear space in front for the door to swing.</li>
+<li>Shelves beside a mirror add width, not depth.</li>
+<li>Cabinet depth of 3 to 5 inches is usually enough for jewellery and makeup; deeper for bathroom bottles.</li>
+</ul>
+<h2 id="which-storage-mirror-should-you-buy">Which storage mirror should you buy?</h2>
+<p>Answer these questions in order:</p>
+<ol>
+<li><strong>Do you rent or own?</strong> Renters should choose a freestanding unit that can move with them. Owners can wall-mount, which is safer and saves floor space.</li>
+<li><strong>What is the main thing you will store?</strong> Jewellery needs hooks and slots; makeup needs shallow shelves; bathroom items need moisture-resistant shelves.</li>
+<li><strong>How much floor space is there?</strong> Under 2 feet of free wall: a slim wall-mounted cabinet. More than that: a standing unit with side shelves.</li>
+<li><strong>Who uses it?</strong> If children are around, choose a lockable cabinet and fix the unit to the wall.</li>
+<li><strong>Do you need light?</strong> If the room is dark or you use it for makeup, add LED lighting to the mirror.</li>
+</ol>
+<h2 id="storage-mirror-ideas-by-room">Storage mirror ideas by room</h2>
+<h3 id="bedroom">Bedroom</h3>
+<p>A full length mirror with a jewellery cabinet behind it replaces both a dressing mirror and a jewellery box. Place it beside the wardrobe so outfits and accessories are in one place.</p>
+<h3 id="dressing-room">Dressing room</h3>
+<p>Combine a lit mirror above the dressing table with a tall storage mirror nearby for jewellery and accessories. The dressing table stays clear for makeup.</p>
+<h3 id="entrance">Entrance</h3>
+<p>A slim mirror with hooks and a small shelf holds keys, sunglasses and wallets, and gives you a last check before leaving.</p>
+<h3 id="bathroom">Bathroom</h3>
+<p>A mirror with a shelf below or a cabinet behind keeps toothbrushes, skincare and shaving kits off the basin. See our <a href="/guides/led-bathroom-mirror-guide">LED bathroom mirror guide</a>.</p>
+<h3 id="kids-rooms">Kids&#39; rooms</h3>
+<p>A low mirror with open shelves for hair clips and small toys. Fix it firmly and use safety-backed glass.</p>
+<h2 id="organising-the-inside-of-a-mirror-cabinet">Organising the inside of a mirror cabinet</h2>
+<ul>
+<li><strong>Top shelves:</strong> items you use least, such as spare perfume and gift boxes.</li>
+<li><strong>Eye level:</strong> daily items such as earrings, watches and the skincare you use every morning.</li>
+<li><strong>Hooks:</strong> necklaces, hung by length so they do not tangle.</li>
+<li><strong>Bottom:</strong> heavier items, which keeps the weight low and the unit stable.</li>
+<li><strong>Door:</strong> slim pockets or hooks on the back of the mirror door for hair ties and small accessories.</li>
+</ul>
+<p>Keep the heaviest items low, especially in a standing unit.</p>
+<h2 id="bridal-and-heirloom-jewellery">Bridal and heirloom jewellery</h2>
+<p>Many families keep wedding sets and gold jewellery at home. A mirror cabinet is convenient for everyday pieces, but it is not a safe. For valuable jewellery:</p>
+<ul>
+<li>Use a cabinet with a lock for daily-use pieces only.</li>
+<li>Keep heirloom gold in a proper safe or bank locker.</li>
+<li>Do not leave a jewellery cabinet in a room where visitors or workers spend time unsupervised.</li>
+</ul>
+<h2 id="mirrors-with-storage-for-small-flats">Mirrors with storage for small flats</h2>
+<p>In a small flat, every piece of furniture should do two jobs. A storage mirror replaces a dresser, a jewellery box and a full length mirror. For the smallest rooms:</p>
+<ul>
+<li>Choose a wall-mounted unit no deeper than 4 to 5 inches.</li>
+<li>Put it behind the bedroom door if the door opens fully against it.</li>
+<li>Choose light frame colours, which make the unit look smaller.</li>
+</ul>
+<h2 id="comparing-storage-mirror-quotes">Comparing storage mirror quotes</h2>
+<p>When asking for prices, compare:</p>
+<ol>
+<li>Mirror size and glass thickness.</li>
+<li>Cabinet material: aluminium, wood, MDF or PVC.</li>
+<li>Depth and number of shelves and hooks.</li>
+<li>Whether it includes a lock or LED lighting.</li>
+<li>Whether it stands alone or must be wall-fixed.</li>
+<li>Delivery and installation charges.</li>
+</ol>
+<h2 id="how-to-measure-for-a-custom-storage-mirror">How to measure for a custom storage mirror</h2>
+<ol>
+<li>Measure the wall width and height available.</li>
+<li>Measure the floor depth you can spare, including space to open the door.</li>
+<li>Note sockets and switches on the wall.</li>
+<li>List what you want to store.</li>
+<li>Send the measurements and list on WhatsApp for a quote.</li>
+</ol>
+<p>See our <a href="/custom-size">custom size</a> page for more on measuring.</p>
+<h2 id="care-and-maintenance">Care and maintenance</h2>
+<ul>
+<li>Clean the mirror glass with a microfibre cloth and glass cleaner sprayed onto the cloth.</li>
+<li>Wipe shelves with a dry cloth; avoid water on MDF.</li>
+<li>Check hinges and the wall fixing every few months, because opening the door adds stress over time.</li>
+<li>Keep perfumes upright and capped; spilled perfume can mark wood and PVC finishes.</li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Overloading the cabinet:</strong> weight at the top makes a standing unit top-heavy.</li>
+<li><strong>No wall fixing:</strong> always secure tall storage mirrors.</li>
+<li><strong>Not measuring the door swing.</strong></li>
+<li><strong>MDF in a damp bathroom.</strong></li>
+<li><strong>Buying before listing what you need to store.</strong></li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Mirror cabinet:</strong> a mirror that opens to reveal storage behind.</li>
+<li><strong>Side shelves:</strong> open shelves beside the mirror.</li>
+<li><strong>Anti-tip fixing:</strong> a strap or bracket tying the unit to the wall.</li>
+<li><strong>MDF:</strong> medium-density fibreboard, an engineered wood panel.</li>
+</ul>
+<h2 id="getting-a-quote">Getting a quote</h2>
+<p>Send these details together and the price comes back faster:</p>
+<ol>
+<li>Mirror height and width in inches, and the most depth you can spare.</li>
+<li>Side shelves or cabinet, and which side the door should open.</li>
+<li>What you will store, with the height of the tallest item.</li>
+<li>Frame colour: matt black, gold, rose gold or silver.</li>
+<li>Lights or no lights, and where the socket is.</li>
+</ol>
+<p>A photo of the corner helps. For an unusual space, start from the <a href="/custom-size">custom size page</a>.</p>
+<p>Once you approve the quote, payment is in full and in advance. Production takes about 7 days. Delivery charges are confirmed in your quote. LED parts carry a 1-year warranty.</p>
+<p>If you would rather not fix anything to the wall, our <a href="/collections/standing-mirrors">standing mirror</a> range includes designs with a back stand.</p>
+41:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$44"}}]
+45:T8b3,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a full length mirror with storage?","acceptedAnswer":{"@type":"Answer","text":"It is a floor-standing dressing mirror with shelves at the side or a cabinet behind the glass, so one piece holds your jewellery and accessories too."}},{"@type":"Question","name":"How much does a mirror with storage cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Ours is priced per quote, because size, layout, shelving and lighting all change the cost. Send your measurements for an exact price."}},{"@type":"Question","name":"What sizes are available?","acceptedAnswer":{"@type":"Answer","text":"The usual mirror sizes are 18 x 60, 24 x 66 and 24 x 72 inches. Other sizes can be made to order."}},{"@type":"Question","name":"Are side shelves or a hidden cabinet better?","acceptedAnswer":{"@type":"Answer","text":"A hidden cabinet is better for jewellery and makeup. Open shelves are better for bags, bottles and folded items."}},{"@type":"Question","name":"Can I store gold jewellery in a mirror cabinet?","acceptedAnswer":{"@type":"Answer","text":"Use it for everyday pieces only. Valuable gold belongs in a locker or a safe."}},{"@type":"Question","name":"Does it come with lights?","acceptedAnswer":{"@type":"Answer","text":"Lights are optional. The lit version has a touch dimmer and a choice of warm, cool or 3-in-1 light."}},{"@type":"Question","name":"Can it replace a dressing table?","acceptedAnswer":{"@type":"Answer","text":"Often, yes, if you do your makeup standing. If you like to sit, keep a small table or stool nearby."}},{"@type":"Question","name":"Is it stable when the cabinet is full?","acceptedAnswer":{"@type":"Answer","text":"Keep heavy items low and stand it on a flat floor. With children at home, ask about fixing the top to the wall."}},{"@type":"Question","name":"Can I choose the frame colour?","acceptedAnswer":{"@type":"Answer","text":"Yes. Matt black, gold, rose gold and silver are available."}},{"@type":"Question","name":"Can you deliver it outside Lahore?","acceptedAnswer":{"@type":"Answer","text":"Yes, by insured courier across Pakistan. Delivery charges are confirmed in your quote."}}]}42:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What is a full length mirror with storage?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is a full length mirror with storage?"}],["$","p",null,{"children":"It is a floor-standing dressing mirror with shelves at the side or a cabinet behind the glass, so one piece holds your jewellery and accessories too."}]]}],["$","details","How much does a mirror with storage cost in Pakistan?",{"className":"$undefined","children":[["$","summary",null,{"children":"How much does a mirror with storage cost in Pakistan?"}],["$","p",null,{"children":"Ours is priced per quote, because size, layout, shelving and lighting all change the cost. Send your measurements for an exact price."}]]}],["$","details","What sizes are available?",{"className":"$undefined","children":[["$","summary",null,{"children":"What sizes are available?"}],["$","p",null,{"children":"The usual mirror sizes are 18 x 60, 24 x 66 and 24 x 72 inches. Other sizes can be made to order."}]]}],["$","details","Are side shelves or a hidden cabinet better?",{"className":"$undefined","children":[["$","summary",null,{"children":"Are side shelves or a hidden cabinet better?"}],["$","p",null,{"children":"A hidden cabinet is better for jewellery and makeup. Open shelves are better for bags, bottles and folded items."}]]}],["$","details","Can I store gold jewellery in a mirror cabinet?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can I store gold jewellery in a mirror cabinet?"}],["$","p",null,{"children":"Use it for everyday pieces only. Valuable gold belongs in a locker or a safe."}]]}],["$","details","Does it come with lights?",{"className":"$undefined","children":[["$","summary",null,{"children":"Does it come with lights?"}],["$","p",null,{"children":"Lights are optional. The lit version has a touch dimmer and a choice of warm, cool or 3-in-1 light."}]]}],["$","details","Can it replace a dressing table?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can it replace a dressing table?"}],["$","p",null,{"children":"Often, yes, if you do your makeup standing. If you like to sit, keep a small table or stool nearby."}]]}],["$","details","Is it stable when the cabinet is full?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is it stable when the cabinet is full?"}],["$","p",null,{"children":"Keep heavy items low and stand it on a flat floor. With children at home, ask about fixing the top to the wall."}]]}],["$","details","Can I choose the frame colour?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can I choose the frame colour?"}],["$","p",null,{"children":"Yes. Matt black, gold, rose gold and silver are available."}]]}],["$","details","Can you deliver it outside Lahore?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can you deliver it outside Lahore?"}],["$","p",null,{"children":"Yes, by insured courier across Pakistan. Delivery charges are confirmed in your quote."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$45"}}]]}]
+43:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","backlit-vs-front-lit-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/backlit-vs-front-lit-mirror-guide","children":"Backlit vs front-lit LED mirrors: which light mirror suits your room"}]}],["$","li","glass-stair-railing-guide",{"children":["$","$L2",null,{"href":"/guides/glass-stair-railing-guide","children":"Glass stair railing guide: designs, glass thickness and price in Pakistan"}]}],["$","li","mirror-thickness-guide",{"children":["$","$L2",null,{"href":"/guides/mirror-thickness-guide","children":"Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price"}]}],["$","li","shower-cabin-buying-guide",{"children":["$","$L2",null,{"href":"/guides/shower-cabin-buying-guide","children":"Shower cabin buying guide: types, sizes and price in Pakistan"}]}]]}]]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+46:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Full Length Mirror with Storage: Planning & Price Guide"}],["$","meta","1",{"name":"description","content":"Side shelves or a hidden cabinet? How to plan a full length mirror with storage, the sizes that fit small rooms, and what affects the price in Pakistan."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/full-length-mirror-with-storage-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Full Length Mirror with Storage: Planning & Price Guide"}],["$","meta","8",{"property":"og:description","content":"Side shelves or a hidden cabinet? How to plan a full length mirror with storage, the sizes that fit small rooms, and what affects the price in Pakistan."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/full-length-mirror-with-storage-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/standing-mirror-with-storage.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Full Length Mirror with Storage: Planning & Price Guide"}],["$","meta","16",{"name":"twitter:description","content":"Side shelves or a hidden cabinet? How to plan a full length mirror with storage, the sizes that fit small rooms, and what affects the price in Pakistan."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/standing-mirror-with-storage.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L46","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

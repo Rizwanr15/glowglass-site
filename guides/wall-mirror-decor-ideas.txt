@@ -1,0 +1,533 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/903ba4ee67c4e2bc.css","style"]
+0:{"P":null,"b":"zwNbpv9Yr-3Z9y8oOP89u","p":"","c":["","guides","wall-mirror-decor-ideas"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","wall-mirror-decor-ideas","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/903ba4ee67c4e2bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","wall-mirror-decor-ideas","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-15caad18dd45bc21.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4f4,[{"@context":"https://schema.org","@type":"Article","headline":"Mirror wall design ideas for living rooms, bedrooms and entrances","description":"The complete guide to mirror wall design in Pakistani homes: room-by-room ideas, shapes, sizes, heights, frames, tinted glass, lighting, fixing, safety, care and prices in Pakistan.","url":"https://glowglass.pk/guides/wall-mirror-decor-ideas","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/decorative-wall-mirror-set.jpg","mainEntityOfPage":"https://glowglass.pk/guides/wall-mirror-decor-ideas"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Mirror wall design ideas for living rooms, bedrooms and entrances","item":"https://glowglass.pk/guides/wall-mirror-decor-ideas"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Mirror wall design ideas for living rooms, bedrooms and entrances"]}],["$","h1",null,{"className":"section-title","children":"Mirror wall design ideas for living rooms, bedrooms and entrances"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","18 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/decorative-wall-mirror-set-sm.webp","alt":"Decorative Wall Mirror Set","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Decorative Wall Mirror Set"}],["$","p",null,{"className":"muted","children":["From Rs 2,199"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/decorative-wall-mirror-set","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","why-mirror-walls-work-so-well-in-pakistani-homes",{"children":["$","a",null,{"href":"#why-mirror-walls-work-so-well-in-pakistani-homes","children":"Why mirror walls work so well in Pakistani homes"}]}],["$","li","start-with-what-the-mirror-will-reflect",{"children":["$","a",null,{"href":"#start-with-what-the-mirror-will-reflect","children":"Start with what the mirror will reflect"}]}],["$","li","living-room-and-lounge-mirror-designs",{"children":["$","a",null,{"href":"#living-room-and-lounge-mirror-designs","children":"Living room and lounge mirror designs"}]}],["$","li","bedroom-mirror-designs",{"children":["$","a",null,{"href":"#bedroom-mirror-designs","children":"Bedroom mirror designs"}]}],["$","li","dressing-room-and-dressing-area",{"children":["$","a",null,{"href":"#dressing-room-and-dressing-area","children":"Dressing room and dressing area"}]}],["$","li","entrance-foyer-and-corridor",{"children":["$","a",null,{"href":"#entrance-foyer-and-corridor","children":"Entrance, foyer and corridor"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41"]}]]}],"$L42"]}]]}],"$L43","$L44"]
+2f:["$","li","dining-room",{"children":["$","a",null,{"href":"#dining-room","children":"Dining room"}]}]
+30:["$","li","gallery-walls-and-mirror-sets",{"children":["$","a",null,{"href":"#gallery-walls-and-mirror-sets","children":"Gallery walls and mirror sets"}]}]
+31:["$","li","which-shape-suits-which-room",{"children":["$","a",null,{"href":"#which-shape-suits-which-room","children":"Which shape suits which room"}]}]
+32:["$","li","sizes-that-look-right",{"children":["$","a",null,{"href":"#sizes-that-look-right","children":"Sizes that look right"}]}]
+33:["$","li","how-high-to-hang-a-wall-mirror",{"children":["$","a",null,{"href":"#how-high-to-hang-a-wall-mirror","children":"How high to hang a wall mirror"}]}]
+34:["$","li","frames-and-finishes",{"children":["$","a",null,{"href":"#frames-and-finishes","children":"Frames and finishes"}]}]
+35:["$","li","full-wall-mirrors-and-tinted-glass",{"children":["$","a",null,{"href":"#full-wall-mirrors-and-tinted-glass","children":"Full wall mirrors and tinted glass"}]}]
+36:["$","li","lighting-a-mirror-wall",{"children":["$","a",null,{"href":"#lighting-a-mirror-wall","children":"Lighting a mirror wall"}]}]
+37:["$","li","mirror-walls-and-vastu-or-feng-shui",{"children":["$","a",null,{"href":"#mirror-walls-and-vastu-or-feng-shui","children":"Mirror walls and Vastu or Feng Shui"}]}]
+38:["$","li","fixing-a-mirror-to-a-pakistani-brick-wall",{"children":["$","a",null,{"href":"#fixing-a-mirror-to-a-pakistani-brick-wall","children":"Fixing a mirror to a Pakistani brick wall"}]}]
+39:["$","li","safety",{"children":["$","a",null,{"href":"#safety","children":"Safety"}]}]
+3a:["$","li","cleaning-and-caring-for-wall-mirrors",{"children":["$","a",null,{"href":"#cleaning-and-caring-for-wall-mirrors","children":"Cleaning and caring for wall mirrors"}]}]
+3b:["$","li","common-mistakes-to-avoid",{"children":["$","a",null,{"href":"#common-mistakes-to-avoid","children":"Common mistakes to avoid"}]}]
+3c:["$","li","mirror-ideas-for-small-flats-and-apartments",{"children":["$","a",null,{"href":"#mirror-ideas-for-small-flats-and-apartments","children":"Mirror ideas for small flats and apartments"}]}]
+3d:["$","li","mirror-walls-for-shops-offices-and-salons",{"children":["$","a",null,{"href":"#mirror-walls-for-shops-offices-and-salons","children":"Mirror walls for shops, offices and salons"}]}]
+3e:["$","li","room-by-room-checklist",{"children":["$","a",null,{"href":"#room-by-room-checklist","children":"Room-by-room checklist"}]}]
+3f:["$","li","glossary-of-mirror-terms",{"children":["$","a",null,{"href":"#glossary-of-mirror-terms","children":"Glossary of mirror terms"}]}]
+40:["$","li","wall-mirror-price-in-pakistan",{"children":["$","a",null,{"href":"#wall-mirror-price-in-pakistan","children":"Wall mirror price in Pakistan"}]}]
+41:["$","li","how-to-order-a-custom-wall-mirror",{"children":["$","a",null,{"href":"#how-to-order-a-custom-wall-mirror","children":"How to order a custom wall mirror"}]}]
+45:T748f,<p>A mirror is one of the cheapest ways to change how a room feels. Hang the right one in the right spot and a dark lounge gets brighter, a narrow corridor looks wider, and a plain wall behind the sofa finally looks finished. Hang the wrong one and it reflects the kitchen door or the AC unit all day.</p>
+<p>This guide covers everything we get asked about mirror wall design in Pakistani homes. It goes room by room, then through shapes, sizes, heights, frames, tinted glass, lighting, fixing to brick walls, safety, cleaning and cost. Use the contents list to jump to the part you need.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<p>If you only have a minute, these are the rules that matter most:</p>
+<ul>
+<li><strong>Placement:</strong> put the mirror beside or opposite a window so it reflects daylight, not a door or clutter.</li>
+<li><strong>Size over sofas and tables:</strong> about two-thirds the width of the furniture below it.</li>
+<li><strong>Height:</strong> the centre of a single mirror at about 57 to 60 inches from the floor, or the bottom edge 8 to 10 inches above furniture.</li>
+<li><strong>Shape:</strong> round and arch mirrors soften rooms full of straight lines; rectangles are best where you need to use the mirror every day.</li>
+<li><strong>Fixing:</strong> rawl plugs and screws or a cleat into brick. Never rely on adhesive alone for heavy glass on plaster.</li>
+<li><strong>Budget:</strong> decorative sets from Rs 2,199, LED wall mirrors from Rs 4,500, with larger framed and lit designs costing more by size.</li>
+</ul>
+<h2 id="why-mirror-walls-work-so-well-in-pakistani-homes">Why mirror walls work so well in Pakistani homes</h2>
+<p>Many houses and flats here are built deep and narrow, with the lounge in the middle and windows only at the front and back. Rooms in the centre of the house get little daylight. A mirror placed to catch light from a window or a door to the courtyard pushes that light further into the room.</p>
+<p>Mirrors also help with three problems that come up again and again:</p>
+<ol>
+<li><strong>Small rooms.</strong> Flats in Lahore, Karachi and Islamabad often have bedrooms of 10 × 12 feet or less. A large mirror makes the room look wider without knocking down a wall.</li>
+<li><strong>Plain walls.</strong> Painted walls with nothing on them make a new house feel unfinished. A mirror fills a wall for less than most art or panelling.</li>
+<li><strong>Low light in winter and during load-shedding.</strong> A mirror doubles whatever light you have, whether that is daylight or one LED bulb running on the UPS.</li>
+</ol>
+<h2 id="start-with-what-the-mirror-will-reflect">Start with what the mirror will reflect</h2>
+<p>Before choosing a shape or a frame, stand exactly where the mirror will go and look at the opposite wall. That view is what you will see every day.</p>
+<p>Good things to reflect:</p>
+<ul>
+<li>A window, especially one with a view of trees or sky.</li>
+<li>A painting, a calligraphy piece or a feature wall.</li>
+<li>A chandelier or a nice pendant light.</li>
+<li>Plants, a bookshelf or a styled console table.</li>
+</ul>
+<p>Things to avoid reflecting:</p>
+<ul>
+<li>The bathroom or kitchen door.</li>
+<li>The TV, which creates glare and a second screen in the corner of your eye.</li>
+<li>Shoe racks, laundry, storage or anything messy.</li>
+<li>Direct afternoon sun, which bounces glare straight into people&#39;s eyes.</li>
+</ul>
+<p>If the only free wall reflects something you do not like, angle the mirror slightly, choose a smaller mirror placed to the side, or pick a tinted glass, which reflects less sharply.</p>
+<h2 id="living-room-and-lounge-mirror-designs">Living room and lounge mirror designs</h2>
+<p>The living room is where most people want a statement mirror, because guests see it first.</p>
+<h3 id="above-the-sofa">Above the sofa</h3>
+<p>The wall above the sofa is the classic spot. For a standard 6 to 7 foot three-seater, a mirror 36 to 48 inches wide looks right. Leave 8 to 10 inches between the top of the sofa back and the bottom of the mirror, so people do not hit it with their heads when they lean back.</p>
+<p>A large round or arch mirror softens a room full of straight lines, such as box sofas, a rectangular coffee table and a TV unit. If your sofa is curved or the room already has round elements, a rectangle or a set of vertical panels balances it out.</p>
+<h3 id="above-a-console-table">Above a console table</h3>
+<p>A mirror over a <a href="/collections/console-table-mirrors">console table</a> makes a small, finished corner in a drawing room or entrance. The mirror should be a little narrower than the table, and its bottom edge 6 to 10 inches above the table top. A lamp or vase on one side and a tray on the other makes it look styled without much effort.</p>
+<h3 id="beside-a-window">Beside a window</h3>
+<p>Hanging a tall mirror on the wall next to a window, at a right angle to it, is the most effective way to bring daylight further into the room. The mirror catches light coming in at an angle and spreads it across the room.</p>
+<h3 id="facing-the-seating">Facing the seating</h3>
+<p>A mirror on the wall that faces the main seating can make the room look twice as deep. Be careful with this one: people sitting will see themselves, which some find distracting. A higher mirror, or a decorative set rather than one big sheet, reduces that effect.</p>
+<h3 id="living-room-ideas-by-style">Living room ideas by style</h3>
+<table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Mirror idea</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Modern</td>
+<td>Large frameless round with a backlight, or tall slim panels in a row</td>
+</tr>
+<tr>
+<td>Classic</td>
+<td>Gold or carved wooden frame over a console</td>
+</tr>
+<tr>
+<td>Minimal</td>
+<td>One big rectangle with a thin black frame, nothing else on the wall</td>
+</tr>
+<tr>
+<td>Traditional Pakistani</td>
+<td>Wooden frame with jharokha-style arches, or mirror mosaic accents</td>
+</tr>
+<tr>
+<td>Contemporary luxury</td>
+<td>Bronze or smoked mirror panels behind the sofa</td>
+</tr>
+</tbody></table>
+<h2 id="bedroom-mirror-designs">Bedroom mirror designs</h2>
+<p>In a bedroom, think about how you will use the mirror before thinking about looks.</p>
+<h3 id="if-you-dress-in-front-of-it">If you dress in front of it</h3>
+<p>You need a tall mirror that shows your full outfit. A full length wall mirror of at least 60 inches high beside the wardrobe is the most practical. If you cannot drill, or you want to move it, choose a <a href="/collections/standing-mirrors">standing mirror</a> with a back stand.</p>
+<p>Place the dressing mirror where there is good light on your face, ideally beside a window. A mirror in a dark corner is frustrating to use.</p>
+<h3 id="wardrobe-mirror-walls">Wardrobe mirror walls</h3>
+<p>Mirror panels on wardrobe doors are one of the most popular wall mirror designs for bedrooms here, especially in flats where there is no space for a separate full length mirror. They add a full length mirror without taking any floor space. Use mirror glass with safety backing on wardrobe doors, because doors get knocked and slammed.</p>
+<h3 id="above-the-dresser-or-side-table">Above the dresser or side table</h3>
+<p>A round, oval or arch mirror above a dresser or bedside table is mainly decorative. Size it to about two-thirds of the dresser width.</p>
+<h3 id="behind-the-bed">Behind the bed</h3>
+<p>A mirror above the headboard is a strong design feature. It is also the spot where a heavy mirror would do the most damage if it fell, so it must be fixed with a cleat or multiple screws into brick, and never hung on a single nail. Many people prefer a set of smaller mirrors here for safety.</p>
+<h3 id="facing-the-bed">Facing the bed</h3>
+<p>Many people avoid a mirror that faces the bed, for comfort or personal belief. There is also a practical reason: it catches light from the corridor or a phone screen at night. If the only spot faces the bed, a wardrobe mirror can be covered by opening a door, which solves the problem.</p>
+<h3 id="kids-rooms">Kids&#39; rooms</h3>
+<p>Use shatter-resistant mirrors with safety film, hung high enough to be out of reach of toddlers or fixed firmly with no gap behind them. A fun shape, such as a cloud or wavy outline, works well.</p>
+<h2 id="dressing-room-and-dressing-area">Dressing room and dressing area</h2>
+<p>A dedicated dressing area benefits most from a mirror wall. A few ideas:</p>
+<ul>
+<li><strong>Three-way mirror:</strong> a central mirror with two angled side mirrors lets you see the back of your outfit and hair.</li>
+<li><strong>Full wall mirror:</strong> one wall in mirror from floor to ceiling, opposite the wardrobe.</li>
+<li><strong>Lit dressing mirror:</strong> a front-lit or Hollywood mirror above the dressing table for makeup, with a full length mirror nearby for outfits. See our <a href="/collections/dressing-mirrors">dressing table mirrors</a>.</li>
+</ul>
+<p>For dressing mirrors, use clear silver mirror glass, not tinted, so colours look true.</p>
+<h2 id="entrance-foyer-and-corridor">Entrance, foyer and corridor</h2>
+<h3 id="at-the-main-entrance">At the main entrance</h3>
+<p>A mirror near the door is useful for a last check before you go out. It also makes the first space guests see feel bigger and brighter. A round or arch mirror over a small console or shoe cabinet is common and practical.</p>
+<h3 id="in-a-corridor">In a corridor</h3>
+<p>In a narrow corridor, hang a tall mirror on the long side wall, not at the end. A mirror at the end of a corridor makes it look longer; a mirror on the side makes it look wider, which is usually what you want.</p>
+<p>A backlit LED mirror is very good in a dark corridor. It works as a night light, so nobody needs to turn on the main light at 3am.</p>
+<h3 id="on-the-staircase-wall">On the staircase wall</h3>
+<p>Stair walls are tall and awkward to decorate. A set of mirrors stepped up in line with the slope of the stairs, or one large arch at the landing, fills the space well. Keep the bottom of each mirror at least 60 inches above the step it sits over, so nobody brushes against it.</p>
+<h2 id="dining-room">Dining room</h2>
+<p>A mirror on the dining room wall makes the table look bigger and reflects the light over it. It is especially useful in flats where the dining table is in a corner of the lounge. Hang it so the bottom edge is above head height of seated diners, about 36 inches above the table top, so people do not watch themselves eat.</p>
+<h2 id="gallery-walls-and-mirror-sets">Gallery walls and mirror sets</h2>
+<p>A group of smaller mirrors in different shapes makes a feature wall without one big expensive piece. It is also easier to carry up stairs and safer, because each mirror is light.</p>
+<h3 id="how-to-plan-a-gallery-wall">How to plan a gallery wall</h3>
+<ol>
+<li>Cut paper templates the exact size of each mirror.</li>
+<li>Stick them on the wall with masking tape and move them around until the gaps look even, about 2 to 3 inches apart.</li>
+<li>Keep the centre of the whole group at about 60 inches from the floor, or centred above the furniture below it.</li>
+<li>Mark the hook or screw position on each paper template, then drill through the paper.</li>
+<li>Remove the paper and hang the mirrors.</li>
+</ol>
+<h3 id="layout-ideas">Layout ideas</h3>
+<ul>
+<li><strong>Grid:</strong> identical square or round mirrors in a 2 × 2 or 3 × 3 grid. Calm and modern.</li>
+<li><strong>Cluster:</strong> different shapes and sizes grouped around one larger mirror. Relaxed and decorative.</li>
+<li><strong>Line:</strong> three to five mirrors in a straight row above a long sofa or bench.</li>
+<li><strong>Sunburst:</strong> a central round mirror with smaller pieces around it.</li>
+</ul>
+<p>Our Decorative Wall Mirror Set is designed for this and starts from Rs 2,199. It is the cheapest way to try a mirror wall before investing in a bigger piece.</p>
+<h3 id="circle-or-rhombus-set">Circle or rhombus set?</h3>
+<p>The <a href="/products/circle-decor-mirror-set">Circle Decor Mirror Set</a> is the easier one to arrange: small round framed mirrors clustered above a sofa, bed or console, where uneven spacing still looks deliberate. The <a href="/products/rhombus-decor-mirror-set">Rhombus Decor Mirror Set</a> makes a geometric pattern, so mark the layout on the wall before you fix anything.</p>
+<p>Both cost the same: Rs 2,199 for 2 pieces, Rs 3,999 for 4, Rs 5,499 for 6 and Rs 8,000 for 9.</p>
+<h2 id="which-shape-suits-which-room">Which shape suits which room</h2>
+<table>
+<thead>
+<tr>
+<th>Shape</th>
+<th>Best room</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Round</td>
+<td>Lounge, entrance, above a basin</td>
+<td>Softens straight furniture lines</td>
+</tr>
+<tr>
+<td>Arch</td>
+<td>Bedroom, dressing area, entrance</td>
+<td>Looks like a window and adds height</td>
+</tr>
+<tr>
+<td>Rectangle</td>
+<td>Bathroom, dressing table, wardrobe</td>
+<td>Most practical for daily use</td>
+</tr>
+<tr>
+<td>Oval</td>
+<td>Bathroom, small bedrooms</td>
+<td>Gentler than a rectangle, takes less width</td>
+</tr>
+<tr>
+<td>Square</td>
+<td>Twin basins, grids, small walls</td>
+<td>Balanced and easy to group</td>
+</tr>
+<tr>
+<td>Irregular / wavy</td>
+<td>Feature walls, modern lounges</td>
+<td>A design piece, best lit from behind</td>
+</tr>
+<tr>
+<td>Set of small mirrors</td>
+<td>Long walls, stairs, corridors</td>
+<td>Fills space for a lower cost</td>
+</tr>
+</tbody></table>
+<p>Browse shapes on our <a href="/led-mirrors/round">round mirrors</a>, <a href="/collections/oval-mirrors">oval mirrors</a> and <a href="/collections/arch-mirrors">arch mirrors</a> pages.</p>
+<h2 id="sizes-that-look-right">Sizes that look right</h2>
+<p>The most common mistake is a mirror that is too small for the wall. Use these as starting points:</p>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Suggested mirror size</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Above a 6 to 7 ft sofa</td>
+<td>36 to 48 in wide</td>
+</tr>
+<tr>
+<td>Above a console or dresser</td>
+<td>24 to 36 in wide</td>
+</tr>
+<tr>
+<td>Entrance wall</td>
+<td>At least 20 × 30 in, or full length</td>
+</tr>
+<tr>
+<td>Bedroom dressing mirror</td>
+<td>At least 18 × 60 in</td>
+</tr>
+<tr>
+<td>Above a single basin</td>
+<td>20 to 30 in wide</td>
+</tr>
+<tr>
+<td>Above a double vanity</td>
+<td>48 to 60 in wide, or two mirrors</td>
+</tr>
+<tr>
+<td>Stair landing</td>
+<td>30 × 48 in arch or a set</td>
+</tr>
+</tbody></table>
+<p>If your wall needs an in-between size, we cut every mirror to order. See the <a href="/custom-size">custom size</a> page for how to measure.</p>
+<h2 id="how-high-to-hang-a-wall-mirror">How high to hang a wall mirror</h2>
+<ul>
+<li><strong>Single decorative mirror:</strong> centre at about 57 to 60 inches from the floor, which is eye level for most adults.</li>
+<li><strong>Above furniture:</strong> bottom edge 8 to 10 inches above the sofa back, console or dresser.</li>
+<li><strong>Full length mirror:</strong> bottom edge 4 to 12 inches off the floor, so you can see your shoes.</li>
+<li><strong>Above a basin:</strong> bottom edge 5 to 10 inches above the tap, and the centre at the eye level of the tallest regular user.</li>
+</ul>
+<p>If people of very different heights use the mirror, choose a taller mirror rather than trying to find one perfect height.</p>
+<h2 id="frames-and-finishes">Frames and finishes</h2>
+<h3 id="frameless-mirrors">Frameless mirrors</h3>
+<p>A frameless mirror with a polished edge looks clean and modern. It suits minimal rooms, bathrooms and anywhere you want the mirror to feel part of the wall. A bevelled edge, a sloping border ground into the glass, adds a subtle sparkle and makes a frameless mirror look more expensive.</p>
+<h3 id="wooden-wall-mirror-designs">Wooden wall mirror designs</h3>
+<p>Wooden wall mirror designs are one of the most searched styles in Pakistan. A carved or plain wooden frame suits traditional drawing rooms and goes well with sheesham furniture. Wood also softens a room with lots of tiles and glass. Choose wood that matches or contrasts clearly with your furniture; a &quot;nearly matching&quot; brown usually looks like a mistake.</p>
+<h3 id="metal-frames">Metal frames</h3>
+<p>Thin black, gold or brass metal frames are the modern standard. Black frames look sharp against white or grey walls. Gold suits warmer rooms with beige, cream or green walls. Our <a href="/collections/aluminium-frame-mirrors">aluminium frame mirrors</a> are light and do not warp in humid rooms.</p>
+<h3 id="painted-and-pvc-frames">Painted and PVC frames</h3>
+<p>PVC frames are lighter and cheaper than wood and do not swell in damp areas. They suit kids&#39; rooms, rentals and bathrooms. Our <a href="/led-mirrors/framed-decor">framed decor mirrors</a> include gold, black and PVC frames.</p>
+<h2 id="full-wall-mirrors-and-tinted-glass">Full wall mirrors and tinted glass</h2>
+<p>A full wall mirror, covering a whole wall from floor to ceiling, is popular in dressing rooms, gyms, salons and narrow lounges. It needs more planning than a single mirror.</p>
+<ul>
+<li><strong>Joints:</strong> glass sheets have a maximum size, so a full wall usually needs two or more panels. Plan where the joints fall, ideally in line with furniture or a door frame, so they do not cut through your reflection at face height.</li>
+<li><strong>A flat wall:</strong> any bump in the plaster shows up as a wave in the mirror. The wall may need levelling or a backing board first.</li>
+<li><strong>Thickness:</strong> large panels on a wall need stiff glass so they stay flat. Read our <a href="/guides/mirror-thickness-guide">mirror thickness guide</a> before ordering.</li>
+<li><strong>Sockets and switches:</strong> plan cut-outs for switches and sockets before the glass is cut. They cannot be added later.</li>
+<li><strong>Tinted options:</strong> bronze, grey and smoked mirror glass give a softer, more decorative reflection than clear silver. They suit lounges and feature walls better than dressing areas, where you want true colour.</li>
+</ul>
+<h3 id="clear-vs-tinted-mirror">Clear vs tinted mirror</h3>
+<table>
+<thead>
+<tr>
+<th>Glass</th>
+<th>Look</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Clear silver</td>
+<td>True colour, brightest</td>
+<td>Dressing, bathrooms, small rooms</td>
+</tr>
+<tr>
+<td>Bronze</td>
+<td>Warm, golden tone</td>
+<td>Living rooms, dining rooms, warm colour schemes</td>
+</tr>
+<tr>
+<td>Grey</td>
+<td>Cool, soft reflection</td>
+<td>Modern lounges, bedrooms</td>
+</tr>
+<tr>
+<td>Smoked / dark</td>
+<td>Dramatic, low reflection</td>
+<td>Feature walls, cabinet doors, bars</td>
+</tr>
+<tr>
+<td>Antique</td>
+<td>Aged, speckled look</td>
+<td>Classic or vintage rooms</td>
+</tr>
+</tbody></table>
+<h2 id="lighting-a-mirror-wall">Lighting a mirror wall</h2>
+<p>Light changes how a mirror wall looks at night. A plain mirror goes dark when the room lights are off. An LED mirror with a backlight throws a soft glow onto the wall, which looks good in a lounge or hallway in the evening.</p>
+<ul>
+<li><strong>Warm white (3000K)</strong> suits living rooms and bedrooms.</li>
+<li><strong>Neutral white (4000K)</strong> is best where you need true colour, such as a dressing area.</li>
+<li><strong>Cool white (6000K)</strong> is bright and crisp, good for bathrooms and task areas.</li>
+</ul>
+<p>GlowGlass LED mirrors have a touch dimmer and three colours in one. Read more in <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit mirrors</a>, or browse all of our <a href="/collections/mirrors-with-lights">mirrors with lights</a>.</p>
+<p>Plan a power point near the mirror before the wall is painted, so there are no loose wires. Most LED mirrors use very little electricity and run on a UPS during load-shedding.</p>
+<h2 id="mirror-walls-and-vastu-or-feng-shui">Mirror walls and Vastu or Feng Shui</h2>
+<p>Some families follow Vastu or Feng Shui when placing mirrors. Common suggestions include placing mirrors on north or east walls, avoiding mirrors facing the main door, and not placing mirrors facing the bed. Whether you follow these or not, several of them match practical design advice: a mirror facing the front door reflects people walking in, and one facing the bed catches light at night. If it matters to your family, decide the wall first and then choose the shape and size.</p>
+<h2 id="fixing-a-mirror-to-a-pakistani-brick-wall">Fixing a mirror to a Pakistani brick wall</h2>
+<p>Most walls here are brick with plaster, which holds screws well if you drill properly.</p>
+<table>
+<thead>
+<tr>
+<th>Mirror weight / size</th>
+<th>Fixing method</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small, under 2 × 2 ft</td>
+<td>Two screws with rawl plugs, or a strong D-ring hanger</td>
+</tr>
+<tr>
+<td>Medium, up to 3 × 4 ft</td>
+<td>Two or three screws into brick, or a hanging cleat</td>
+</tr>
+<tr>
+<td>Large or full length</td>
+<td>French cleat along the top plus bottom clips or support</td>
+</tr>
+<tr>
+<td>Full wall panels</td>
+<td>Mirror clips or channels, plus adhesive suited to mirrors, onto a flat surface</td>
+</tr>
+</tbody></table>
+<p>Tips:</p>
+<ul>
+<li>Drill through the plaster into the brick behind it. Screws held only in plaster can pull out.</li>
+<li>Use a level. A mirror a few millimetres off is very noticeable.</li>
+<li>In rooms with damp walls, leave a small gap behind the mirror for air to move, or the backing can be damaged.</li>
+<li>Do not use ordinary silicone or construction glue on the back of a mirror; it can eat through the silver backing. Use adhesive made for mirrors.</li>
+<li>Never hang a heavy mirror over a sofa or bed on a single nail.</li>
+</ul>
+<h2 id="safety">Safety</h2>
+<ul>
+<li><strong>Safety film:</strong> mirrors in homes with children, low mirrors and leaning mirrors should have safety backing film. If the glass breaks, the film holds the pieces together.</li>
+<li><strong>Leaning mirrors:</strong> a large mirror resting on the floor should still be tied to the wall with a bracket. Children pull on them.</li>
+<li><strong>Earthquake areas:</strong> in northern cities, choose secure clips and cleats over hooks, and avoid heavy mirrors above beds.</li>
+<li><strong>Bathrooms:</strong> use mirrors with sealed edges and LED mirrors made for bathroom use, kept away from direct water spray.</li>
+</ul>
+<h2 id="cleaning-and-caring-for-wall-mirrors">Cleaning and caring for wall mirrors</h2>
+<ul>
+<li>Spray glass cleaner onto a microfibre cloth, not straight onto the mirror. Liquid running down to the edges can get behind the backing and cause black spots.</li>
+<li>Wipe in an S pattern from top to bottom.</li>
+<li>For framed mirrors, clean wood frames with a dry or slightly damp cloth only.</li>
+<li>For LED mirrors, switch off before cleaning and never spray near the touch sensor.</li>
+<li>Lahore dust settles fast. A quick dry wipe twice a week keeps mirrors clear and means less scrubbing later.</li>
+</ul>
+<h2 id="common-mistakes-to-avoid">Common mistakes to avoid</h2>
+<ol>
+<li><strong>Too small.</strong> A small mirror on a big wall looks lost. Size up.</li>
+<li><strong>Hung too high.</strong> Mirrors hung near the ceiling look like they are floating away and only reflect the ceiling.</li>
+<li><strong>Reflecting clutter.</strong> Always check what is opposite before drilling.</li>
+<li><strong>Ignoring joints on mirror walls.</strong> A joint at eye level cuts your face in half in the reflection.</li>
+<li><strong>Weak fixings.</strong> Adhesive alone, or nails into plaster, cause most falls.</li>
+<li><strong>Mixing too many styles.</strong> On a gallery wall, keep one thing consistent: the frame colour, the shape or the size.</li>
+</ol>
+<h2 id="mirror-ideas-for-small-flats-and-apartments">Mirror ideas for small flats and apartments</h2>
+<p>Flats in Pakistani cities often have small rooms, low ceilings and one window per room. Mirrors are the easiest way to fight all three.</p>
+<ul>
+<li><strong>Low ceilings:</strong> use tall, narrow mirrors or vertical panels. Vertical lines draw the eye up and make the ceiling feel higher. Avoid wide, short mirrors that emphasise the low height.</li>
+<li><strong>One window:</strong> put the biggest mirror on the wall at a right angle to the window, not opposite it, to spread light across the room rather than bounce it back.</li>
+<li><strong>Open lounge and dining:</strong> one mirror on the wall that both areas share ties them together and makes the open space feel planned.</li>
+<li><strong>No storage space:</strong> mirror-fronted cabinets or a mirror with a shelf give you a mirror and storage in one.</li>
+<li><strong>Renting:</strong> if the landlord does not allow drilling, use a leaning or standing mirror secured with a small bracket, or a lightweight set hung on picture hooks made for rental walls.</li>
+</ul>
+<h2 id="mirror-walls-for-shops-offices-and-salons">Mirror walls for shops, offices and salons</h2>
+<p>Mirror walls are not only for homes. Business owners in Lahore order them for:</p>
+<ul>
+<li><strong>Clothing shops and boutiques:</strong> a full length mirror in every trial area and a mirror wall near the till, so customers see the outfit with good light. Use clear glass for true colour.</li>
+<li><strong>Salons and parlours:</strong> a mirror at each station with front light for the stylist to see the client&#39;s face clearly. Our <a href="/guides/salon-mirror-design-guide">salon mirror design guide</a> covers station sizes and lighting.</li>
+<li><strong>Gyms and studios:</strong> floor-to-ceiling mirror walls so people can check their form. Use thick, stiff glass with safety film, fixed with clips and a bottom channel.</li>
+<li><strong>Offices and reception areas:</strong> a single large framed mirror or a backlit design behind reception makes a small space feel bigger and more premium.</li>
+<li><strong>Restaurants and cafés:</strong> bronze or antique mirror panels on one wall double the look of the room without the glare of clear glass.</li>
+</ul>
+<p>For businesses, plan for heavier use: sealed edges, safety film and fixings that can take knocks.</p>
+<h2 id="room-by-room-checklist">Room-by-room checklist</h2>
+<p>Use this before you order:</p>
+<table>
+<thead>
+<tr>
+<th>Room</th>
+<th>Shape</th>
+<th>Size</th>
+<th>Glass</th>
+<th>Lights?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Living room</td>
+<td>Round or arch</td>
+<td>36–48 in wide</td>
+<td>Clear or bronze</td>
+<td>Optional backlight</td>
+</tr>
+<tr>
+<td>Bedroom (dressing)</td>
+<td>Rectangle</td>
+<td>18–24 × 60+ in</td>
+<td>Clear</td>
+<td>Optional front light</td>
+</tr>
+<tr>
+<td>Bedroom (decor)</td>
+<td>Round, oval, arch</td>
+<td>24–36 in</td>
+<td>Clear or grey</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>Dressing table</td>
+<td>Rectangle or Hollywood</td>
+<td>Table width minus a little</td>
+<td>Clear</td>
+<td>Front-lit</td>
+</tr>
+<tr>
+<td>Entrance</td>
+<td>Round or arch</td>
+<td>20–30 in</td>
+<td>Clear</td>
+<td>Backlit works well</td>
+</tr>
+<tr>
+<td>Corridor</td>
+<td>Tall rectangle</td>
+<td>18–24 × 48–60 in</td>
+<td>Clear</td>
+<td>Backlit</td>
+</tr>
+<tr>
+<td>Dining</td>
+<td>Rectangle or set</td>
+<td>Two-thirds of table length</td>
+<td>Bronze or clear</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Bathroom</td>
+<td>Rectangle, round, capsule</td>
+<td>Basin width or slightly less</td>
+<td>Clear, sealed</td>
+<td>Front-lit with anti-fog</td>
+</tr>
+</tbody></table>
+<h2 id="glossary-of-mirror-terms">Glossary of mirror terms</h2>
+<ul>
+<li><strong>Bevel:</strong> a sloping border ground around the edge of the glass.</li>
+<li><strong>Polished edge:</strong> a smooth, flat finished edge with no bevel.</li>
+<li><strong>Desilvering:</strong> black spots at the edges where moisture has damaged the silver coating.</li>
+<li><strong>Safety backing film:</strong> a film stuck to the back of the mirror that holds pieces together if it breaks.</li>
+<li><strong>French cleat:</strong> two interlocking angled strips, one on the wall and one on the mirror, that carry heavy weight evenly.</li>
+<li><strong>Backlit:</strong> LEDs behind the mirror shining onto the wall.</li>
+<li><strong>Front-lit:</strong> LEDs shining through a frosted band on the mirror face.</li>
+<li><strong>Colour temperature (K):</strong> how warm or cool light looks. 3000K is warm, 4000K neutral, 6000K cool.</li>
+</ul>
+<h2 id="wall-mirror-price-in-pakistan">Wall mirror price in Pakistan</h2>
+<p>On our <a href="/collections/wall-mirrors">wall mirror designs</a> page, prices start from Rs 2,199 for decorative sets. LED wall mirrors start from Rs 4,500 for small sizes, standard bathroom LED sizes cost about Rs 9,000 to Rs 26,500, and large framed, full length or Hollywood designs run to about Rs 41,600. Every size is priced on its product page, and our <a href="/collections/mirror-price-in-pakistan">mirror price in Pakistan</a> page lists them all together.</p>
+<p>What changes the price:</p>
+<ul>
+<li><strong>Size:</strong> price rises with area.</li>
+<li><strong>Shape:</strong> round, arch and wavy shapes take longer to cut and polish than rectangles.</li>
+<li><strong>Lights:</strong> LED, anti-fog and extras add to the cost.</li>
+<li><strong>Frame:</strong> wood, metal and gold frames add to a frameless price.</li>
+<li><strong>Glass type:</strong> tinted and bevelled glass cost more than clear polished glass.</li>
+</ul>
+<p>All GlowGlass mirrors are made to order in about 7 days. Full payment is in advance. Delivery in Lahore and insured courier elsewhere in Pakistan are arranged with charges confirmed in your quote, and installation is discussed once the mirror is ready.</p>
+<h2 id="how-to-order-a-custom-wall-mirror">How to order a custom wall mirror</h2>
+<ol>
+<li>Measure the wall space: width and height in inches.</li>
+<li>Decide the shape, frame and whether you want lights.</li>
+<li>Take a photo of the wall.</li>
+<li>Send the size, photo and your choices on WhatsApp for a quote.</li>
+<li>Once paid, your mirror is made in about 7 days and delivered.</li>
+</ol>
+42:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$45"}}]
+46:T921,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Where is the best place to put a wall mirror?","acceptedAnswer":{"@type":"Answer","text":"Beside or opposite a window, so it reflects daylight into the room. Avoid spots where it faces a door, a TV or clutter."}},{"@type":"Question","name":"What size mirror should go above a sofa?","acceptedAnswer":{"@type":"Answer","text":"About two-thirds the width of the sofa, usually 36 to 48 inches wide for a standard three-seater."}},{"@type":"Question","name":"How high should a wall mirror be hung?","acceptedAnswer":{"@type":"Answer","text":"The centre should be around 57 to 60 inches from the floor, or the bottom edge 8 to 10 inches above furniture below it."}},{"@type":"Question","name":"Do mirrors make a room look bigger?","acceptedAnswer":{"@type":"Answer","text":"Yes. A large mirror reflects light and space, which makes small or dark rooms feel more open."}},{"@type":"Question","name":"What is the cheapest way to decorate a wall with mirrors?","acceptedAnswer":{"@type":"Answer","text":"A decorative set of small mirrors, which starts from Rs 2,199 at GlowGlass."}},{"@type":"Question","name":"Is a round or rectangle mirror better for a living room?","acceptedAnswer":{"@type":"Answer","text":"Round mirrors usually suit living rooms better because they soften the straight lines of sofas and tables."}},{"@type":"Question","name":"What is the best mirror wall design for a small living room?","acceptedAnswer":{"@type":"Answer","text":"One large mirror beside the window, or a full wall mirror on the longest side wall, makes a small living room feel wider."}},{"@type":"Question","name":"Which wall mirror design is best for a bedroom?","acceptedAnswer":{"@type":"Answer","text":"A full length mirror beside the wardrobe for dressing, or mirror panels on wardrobe doors if floor space is tight."}},{"@type":"Question","name":"How do I hang a heavy mirror on a brick wall?","acceptedAnswer":{"@type":"Answer","text":"Drill into the brick, not just the plaster, and use rawl plugs with screws or a French cleat. Do not rely on adhesive alone."}},{"@type":"Question","name":"Can you make a wall mirror in a custom size?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send the width and height in inches and we will quote for it."}}]}43:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","Where is the best place to put a wall mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"Where is the best place to put a wall mirror?"}],["$","p",null,{"children":"Beside or opposite a window, so it reflects daylight into the room. Avoid spots where it faces a door, a TV or clutter."}]]}],["$","details","What size mirror should go above a sofa?",{"className":"$undefined","children":[["$","summary",null,{"children":"What size mirror should go above a sofa?"}],["$","p",null,{"children":"About two-thirds the width of the sofa, usually 36 to 48 inches wide for a standard three-seater."}]]}],["$","details","How high should a wall mirror be hung?",{"className":"$undefined","children":[["$","summary",null,{"children":"How high should a wall mirror be hung?"}],["$","p",null,{"children":"The centre should be around 57 to 60 inches from the floor, or the bottom edge 8 to 10 inches above furniture below it."}]]}],["$","details","Do mirrors make a room look bigger?",{"className":"$undefined","children":[["$","summary",null,{"children":"Do mirrors make a room look bigger?"}],["$","p",null,{"children":"Yes. A large mirror reflects light and space, which makes small or dark rooms feel more open."}]]}],["$","details","What is the cheapest way to decorate a wall with mirrors?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is the cheapest way to decorate a wall with mirrors?"}],["$","p",null,{"children":"A decorative set of small mirrors, which starts from Rs 2,199 at GlowGlass."}]]}],["$","details","Is a round or rectangle mirror better for a living room?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is a round or rectangle mirror better for a living room?"}],["$","p",null,{"children":"Round mirrors usually suit living rooms better because they soften the straight lines of sofas and tables."}]]}],["$","details","What is the best mirror wall design for a small living room?",{"className":"faq-extra","children":[["$","summary",null,{"children":"What is the best mirror wall design for a small living room?"}],["$","p",null,{"children":"One large mirror beside the window, or a full wall mirror on the longest side wall, makes a small living room feel wider."}]]}],["$","details","Which wall mirror design is best for a bedroom?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Which wall mirror design is best for a bedroom?"}],["$","p",null,{"children":"A full length mirror beside the wardrobe for dressing, or mirror panels on wardrobe doors if floor space is tight."}]]}],["$","details","How do I hang a heavy mirror on a brick wall?",{"className":"faq-extra","children":[["$","summary",null,{"children":"How do I hang a heavy mirror on a brick wall?"}],["$","p",null,{"children":"Drill into the brick, not just the plaster, and use rawl plugs with screws or a French cleat. Do not rely on adhesive alone."}]]}],["$","details","Can you make a wall mirror in a custom size?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can you make a wall mirror in a custom size?"}],["$","p",null,{"children":"Yes. Send the width and height in inches and we will quote for it."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$46"}}]]}]
+44:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","backlit-vs-front-lit-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/backlit-vs-front-lit-mirror-guide","children":"Backlit vs front-lit LED mirrors: which light mirror suits your room"}]}],["$","li","glass-stair-railing-guide",{"children":["$","$L2",null,{"href":"/guides/glass-stair-railing-guide","children":"Glass stair railing guide: designs, glass thickness and price in Pakistan"}]}],["$","li","mirror-thickness-guide",{"children":["$","$L2",null,{"href":"/guides/mirror-thickness-guide","children":"Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price"}]}],["$","li","shower-cabin-buying-guide",{"children":["$","$L2",null,{"href":"/guides/shower-cabin-buying-guide","children":"Shower cabin buying guide: types, sizes and price in Pakistan"}]}]]}]]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+47:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Mirror Wall Design Ideas for Living Rooms & Bedrooms"}],["$","meta","1",{"name":"description","content":"The complete guide to mirror wall design in Pakistani homes: room-by-room ideas, shapes, sizes, heights, frames, tinted glass, lighting, fixing, safety, care and prices in Pakistan."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/wall-mirror-decor-ideas"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Mirror Wall Design Ideas for Living Rooms & Bedrooms"}],["$","meta","8",{"property":"og:description","content":"The complete guide to mirror wall design in Pakistani homes: room-by-room ideas, shapes, sizes, heights, frames, tinted glass, lighting, fixing, safety, care and prices in Pakistan."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/wall-mirror-decor-ideas"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/decorative-wall-mirror-set.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Mirror Wall Design Ideas for Living Rooms & Bedrooms"}],["$","meta","16",{"name":"twitter:description","content":"The complete guide to mirror wall design in Pakistani homes: room-by-room ideas, shapes, sizes, heights, frames, tinted glass, lighting, fixing, safety, care and prices in Pakistan."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/decorative-wall-mirror-set.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L47","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"
