@@ -1,0 +1,345 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","mirror-thickness-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","mirror-thickness-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","mirror-thickness-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4f4,[{"@context":"https://schema.org","@type":"Article","headline":"Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price","description":"Which mirror thickness to choose for a bathroom, wardrobe, wall or LED mirror, how thickness changes the price per square foot in Pakistan, and what to ask your glass shop.","url":"https://glowglass.pk/guides/mirror-thickness-guide","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/compact-rectangle-led-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/mirror-thickness-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price","item":"https://glowglass.pk/guides/mirror-thickness-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price"]}],["$","h1",null,{"className":"section-title","children":"Mirror thickness guide: 4mm, 5mm or 6mm, and what it does to the price"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","18 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/compact-rectangle-led-mirror-sm.webp","alt":"Compact Rectangle LED Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Compact Rectangle LED Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 6,400"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/compact-rectangle-led-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","what-mm-means-on-a-mirror",{"children":["$","a",null,{"href":"#what-mm-means-on-a-mirror","children":"What \"mm\" means on a mirror"}]}],["$","li","which-thickness-for-which-job",{"children":["$","a",null,{"href":"#which-thickness-for-which-job","children":"Which thickness for which job"}]}],["$","li","types-of-mirror-glass",{"children":["$","a",null,{"href":"#types-of-mirror-glass","children":"Types of mirror glass"}]}],["$","li","how-to-check-mirror-quality-in-the-shop",{"children":["$","a",null,{"href":"#how-to-check-mirror-quality-in-the-shop","children":"How to check mirror quality in the shop"}]}],["$","li","weight-by-thickness",{"children":["$","a",null,{"href":"#weight-by-thickness","children":"Weight by thickness"}]}],["$","li","mirror-sizes-and-glass-sheet-limits",{"children":["$","a",null,{"href":"#mirror-sizes-and-glass-sheet-limits","children":"Mirror sizes and glass sheet limits"}]}],["$","li","how-thickness-affects-the-price-per-square-foot",{"children":["$","a",null,{"href":"#how-thickness-affects-the-price-per-square-foot","children":"How thickness affects the price per square foot"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42"]}]]}],"$L43"]}]]}],"$L44","$L45"]
+2f:["$","li","what-we-use-in-glowglass-led-mirrors",{"children":["$","a",null,{"href":"#what-we-use-in-glowglass-led-mirrors","children":"What we use in GlowGlass LED mirrors"}]}]
+30:["$","li","silver-quality-matters-as-much-as-thickness",{"children":["$","a",null,{"href":"#silver-quality-matters-as-much-as-thickness","children":"Silver quality matters as much as thickness"}]}]
+31:["$","li","edge-finishes-and-what-they-cost",{"children":["$","a",null,{"href":"#edge-finishes-and-what-they-cost","children":"Edge finishes and what they cost"}]}]
+32:["$","li","cutting-holes-and-cut-outs",{"children":["$","a",null,{"href":"#cutting-holes-and-cut-outs","children":"Cutting, holes and cut-outs"}]}]
+33:["$","li","mirror-thickness-for-furniture-and-wardrobes",{"children":["$","a",null,{"href":"#mirror-thickness-for-furniture-and-wardrobes","children":"Mirror thickness for furniture and wardrobes"}]}]
+34:["$","li","mirror-thickness-for-gyms-salons-and-studios",{"children":["$","a",null,{"href":"#mirror-thickness-for-gyms-salons-and-studios","children":"Mirror thickness for gyms, salons and studios"}]}]
+35:["$","li","safety-when-to-use-backing-film",{"children":["$","a",null,{"href":"#safety-when-to-use-backing-film","children":"Safety: when to use backing film"}]}]
+36:["$","li","fixing-a-mirror-to-a-pakistani-brick-wall",{"children":["$","a",null,{"href":"#fixing-a-mirror-to-a-pakistani-brick-wall","children":"Fixing a mirror to a Pakistani brick wall"}]}]
+37:["$","li","how-long-does-a-mirror-last",{"children":["$","a",null,{"href":"#how-long-does-a-mirror-last","children":"How long does a mirror last?"}]}]
+38:["$","li","which-thickness-should-you-buy",{"children":["$","a",null,{"href":"#which-thickness-should-you-buy","children":"Which thickness should you buy?"}]}]
+39:["$","li","mirror-price-per-square-foot-how-to-compare-quotes",{"children":["$","a",null,{"href":"#mirror-price-per-square-foot-how-to-compare-quotes","children":"Mirror price per square foot: how to compare quotes"}]}]
+3a:["$","li","how-area-is-calculated",{"children":["$","a",null,{"href":"#how-area-is-calculated","children":"How area is calculated"}]}]
+3b:["$","li","plain-mirror-vs-led-mirror-per-square-foot",{"children":["$","a",null,{"href":"#plain-mirror-vs-led-mirror-per-square-foot","children":"Plain mirror vs LED mirror per square foot"}]}]
+3c:["$","li","mirror-thickness-and-distortion-explained",{"children":["$","a",null,{"href":"#mirror-thickness-and-distortion-explained","children":"Mirror thickness and distortion explained"}]}]
+3d:["$","li","clear-float-glass-vs-mirror-glass",{"children":["$","a",null,{"href":"#clear-float-glass-vs-mirror-glass","children":"Clear float glass vs mirror glass"}]}]
+3e:["$","li","thickness-for-shaped-and-bevelled-mirrors",{"children":["$","a",null,{"href":"#thickness-for-shaped-and-bevelled-mirrors","children":"Thickness for shaped and bevelled mirrors"}]}]
+3f:["$","li","transporting-thick-mirrors",{"children":["$","a",null,{"href":"#transporting-thick-mirrors","children":"Transporting thick mirrors"}]}]
+40:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+41:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+42:["$","li","ordering-a-custom-size",{"children":["$","a",null,{"href":"#ordering-a-custom-size","children":"Ordering a custom size"}]}]
+46:T4310,<p>When you ask a glass shop in Lahore for a mirror rate per square foot, the first question back is usually &quot;kitni mm?&quot; Thickness is the biggest single thing that changes how a mirror looks, how safe it is and what it costs. Most buyers never think about it until the mirror is on the wall and the reflection looks wavy, or a corner chips during fitting.</p>
+<p>This guide explains what 4mm, 5mm and 6mm mirror glass are each good for, how thickness affects the price per square foot, and what we use in our own LED mirrors.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>4mm:</strong> wardrobe doors, framed mirrors, small wall mirrors.</li>
+<li><strong>5mm:</strong> bathroom, dressing table and LED mirrors, framed full length mirrors.</li>
+<li><strong>6mm:</strong> large frameless mirrors, gym and salon walls.</li>
+<li><strong>Price:</strong> thicker glass costs more per square foot and weighs more.</li>
+<li><strong>Our LED mirrors:</strong> 5mm silver-backed glass with polished edges.</li>
+</ul>
+<h2 id="what-mm-means-on-a-mirror">What &quot;mm&quot; means on a mirror</h2>
+<p>The number is the thickness of the glass sheet before the silver coating and backing paint go on. A 6mm mirror feels noticeably heavier and stiffer when you lift it.</p>
+<p>Thicker glass bends less. That matters because a mirror that flexes, even slightly, distorts the reflection. On a small mirror you will not notice. On a 5 or 6 foot mirror you will: your face looks stretched in one spot and squashed in another, like a funfair mirror but subtler.</p>
+<h2 id="which-thickness-for-which-job">Which thickness for which job</h2>
+<table>
+<thead>
+<tr>
+<th>Thickness</th>
+<th>Best for</th>
+<th>Avoid for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3mm</td>
+<td>Small decorative pieces, mirror mosaics, craft frames</td>
+<td>Anything larger than about 2 × 2 ft</td>
+</tr>
+<tr>
+<td>4mm</td>
+<td>Wardrobe doors, framed wall mirrors, small bathroom mirrors</td>
+<td>Tall frameless mirrors, leaning mirrors</td>
+</tr>
+<tr>
+<td>5mm</td>
+<td>Bathroom, dressing table and LED mirrors, framed full length mirrors</td>
+<td>Very large unsupported wall cladding</td>
+</tr>
+<tr>
+<td>6mm</td>
+<td>Gym and salon walls, large frameless pieces held by clips</td>
+<td>Lightweight doors and cabinets</td>
+</tr>
+</tbody></table>
+<p>A simple rule: the bigger and less supported the mirror, the thicker the glass should be. A mirror inside a wooden wardrobe door is supported on all sides, so 4mm is fine. A frameless 6 foot mirror held by four clips needs the stiffness of 6mm.</p>
+<h2 id="types-of-mirror-glass">Types of mirror glass</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it is</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Silver mirror</td>
+<td>Glass with a silver coating and protective paint</td>
+<td>All standard mirrors</td>
+</tr>
+<tr>
+<td>Copper-free / lead-safe mirror</td>
+<td>Modern backing paint that resists corrosion</td>
+<td>Bathrooms and humid rooms</td>
+</tr>
+<tr>
+<td>Aluminium mirror</td>
+<td>Aluminium coating instead of silver</td>
+<td>Cheap decorative uses; less bright</td>
+</tr>
+<tr>
+<td>Tinted mirror</td>
+<td>Bronze, grey or smoked glass with silver backing</td>
+<td>Feature walls, furniture</td>
+</tr>
+<tr>
+<td>Antique mirror</td>
+<td>Glass treated to look aged and speckled</td>
+<td>Vintage decor</td>
+</tr>
+<tr>
+<td>Safety-backed mirror</td>
+<td>Any mirror with safety film on the back</td>
+<td>Homes with children, wardrobes</td>
+</tr>
+<tr>
+<td>Acrylic mirror</td>
+<td>Plastic with a reflective coating</td>
+<td>Kids&#39; rooms, light uses; scratches and bends</td>
+</tr>
+</tbody></table>
+<p>Silver mirrors reflect more light and look brighter than aluminium mirrors. If two mirrors of the same thickness have very different prices, the coating may be the reason.</p>
+<h2 id="how-to-check-mirror-quality-in-the-shop">How to check mirror quality in the shop</h2>
+<ol>
+<li><strong>Look at a straight line:</strong> stand back and look at the reflection of a door frame or tile line. It should stay straight across the whole mirror.</li>
+<li><strong>Check the back:</strong> the backing paint should be even, with no scratches or bare patches.</li>
+<li><strong>Look at the edges:</strong> polished edges should be smooth to touch, with no chips.</li>
+<li><strong>Hold it to the light:</strong> pinholes in the coating show as tiny bright dots.</li>
+<li><strong>Ask for the thickness in writing.</strong></li>
+</ol>
+<h2 id="weight-by-thickness">Weight by thickness</h2>
+<p>Thicker glass is heavier, which matters for fixing:</p>
+<table>
+<thead>
+<tr>
+<th>Thickness</th>
+<th>Approximate weight per square foot</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4mm</td>
+<td>About 2 lb (0.9 kg)</td>
+</tr>
+<tr>
+<td>5mm</td>
+<td>About 2.6 lb (1.2 kg)</td>
+</tr>
+<tr>
+<td>6mm</td>
+<td>About 3.1 lb (1.4 kg)</td>
+</tr>
+</tbody></table>
+<p>So a 3 × 6 foot mirror (18 sq ft) in 6mm glass weighs roughly 56 lb (25 kg) before any frame. That is why large mirrors need a cleat or several screws into brick, not a single hook.</p>
+<h2 id="mirror-sizes-and-glass-sheet-limits">Mirror sizes and glass sheet limits</h2>
+<p>Mirror glass comes in large sheets from the factory. Very large mirrors may be bigger than one sheet, in which case two pieces are joined. For most home mirrors up to about 6 × 4 feet, one sheet is enough. For full walls, plan joints in sensible places, as explained in our <a href="/guides/wall-mirror-decor-ideas">mirror wall design guide</a>.</p>
+<h2 id="how-thickness-affects-the-price-per-square-foot">How thickness affects the price per square foot</h2>
+<p>Glass is sold by area, and thicker glass costs more for every square foot. Going from 4mm to 6mm adds a clear jump to the rate, and the extra weight also raises the cost of handling, packing and delivery.</p>
+<p>Rates for plain mirror glass change with the dollar and with the glass factory, so any number you see online goes out of date quickly. Ask your shop for three things in the quote: the thickness, the brand or source of the glass, and whether edge polishing is included. Two quotes that look different are often just different thicknesses.</p>
+<p>For our finished LED mirrors, the price works out at very roughly Rs 1,500 to Rs 2,500 per square foot. That includes the glass, the LED strip, the driver, the touch sensor, the frame or backing and the 1-year LED warranty. You can see every size priced on our <a href="/collections/mirror-price-in-pakistan">mirror price in Pakistan</a> page.</p>
+<h2 id="what-we-use-in-glowglass-led-mirrors">What we use in GlowGlass LED mirrors</h2>
+<p>LED mirrors need stiff glass because the light shows up any waviness. A slight bend that you would never notice on a plain mirror becomes obvious when a band of light runs along the edge.</p>
+<p>Our LED mirrors use 5mm silver-backed glass with polished edges, cut and finished to order. Because the mirror sits on a backing frame, 5mm stays flat even on full length sizes.</p>
+<h2 id="silver-quality-matters-as-much-as-thickness">Silver quality matters as much as thickness</h2>
+<p>Thickness is only half the story. Cheap mirrors use a thin silver layer with poor backing paint. In a Pakistani bathroom, with hot showers and steam every day, the edges start to show black spots within a year or two. This is called desilvering, and once it starts you cannot repair it.</p>
+<p>Signs of a good mirror:</p>
+<ul>
+<li>The back paint is even, with no thin patches when you hold it to the light.</li>
+<li>The edges are polished smooth, not just cut.</li>
+<li>The reflection of a straight line, like a door frame, stays straight across the whole mirror.</li>
+</ul>
+<h2 id="edge-finishes-and-what-they-cost">Edge finishes and what they cost</h2>
+<p>The edge also changes the price. A straight polished edge is the standard. A bevelled edge, where a slanted border is ground around the mirror, costs more per running foot and works best on 5mm and 6mm glass, because 4mm is too thin to take a wide bevel. Shaped mirrors, such as round, arch or wavy designs, cost more again because the cutting and polishing take longer.</p>
+<h2 id="cutting-holes-and-cut-outs">Cutting, holes and cut-outs</h2>
+<ul>
+<li>Mirror glass can be cut to any shape before installation.</li>
+<li>Holes for sockets, switches or taps must be planned and cut before fitting.</li>
+<li>Bevelled edges and shaped cuts cost more than straight polished edges.</li>
+<li>Once a mirror is fixed, it cannot easily be trimmed, so measure carefully.</li>
+</ul>
+<p>See our <a href="/custom-size">custom size</a> page for how to measure.</p>
+<h2 id="mirror-thickness-for-furniture-and-wardrobes">Mirror thickness for furniture and wardrobes</h2>
+<ul>
+<li><strong>Wardrobe doors:</strong> 4mm with safety backing film, fixed to the door panel.</li>
+<li><strong>Dressing table mirrors:</strong> 4 to 5mm, depending on size.</li>
+<li><strong>Table tops:</strong> use toughened clear glass, not mirror, for tops that are leaned on.</li>
+<li><strong>Cabinet doors:</strong> 4mm, or tinted 4mm for a softer look.</li>
+</ul>
+<h2 id="mirror-thickness-for-gyms-salons-and-studios">Mirror thickness for gyms, salons and studios</h2>
+<p>Commercial mirror walls are knocked by people, weights and equipment. Use 6mm glass with safety backing film, a bottom channel to carry the weight, and clips along the top and sides. Avoid adhesive-only fixing in gyms.</p>
+<h2 id="safety-when-to-use-backing-film">Safety: when to use backing film</h2>
+<p>Any mirror in a home with children, or any mirror that sits low or leans on the floor, should have safety backing film. If the mirror breaks, the film holds the pieces together instead of letting them fall. It adds a little to the cost and is worth it for full length and standing mirrors.</p>
+<p>For the same reason, avoid 4mm glass for leaning or standing mirrors. Choose 5mm or 6mm glass on a backing board, or one of our <a href="/collections/standing-mirrors">standing mirror</a> designs, which are built with a frame and a back stand.</p>
+<h2 id="fixing-a-mirror-to-a-pakistani-brick-wall">Fixing a mirror to a Pakistani brick wall</h2>
+<p>Most walls in Lahore homes are brick with plaster. For mirrors up to 5mm and about 3 × 2 ft, two strong rawl plugs and screws, or a hanging cleat, are enough. For full length and 6mm mirrors, use four or more fixing points or a French cleat along the top. Mirror adhesive on its own is not enough for heavy glass on plaster. If the plaster is old or hollow it can pull away.</p>
+<p>Keep the mirror at least half an inch off a wall that gets damp, so air can move behind it.</p>
+<h2 id="how-long-does-a-mirror-last">How long does a mirror last?</h2>
+<p>A good silver mirror in a dry room lasts for decades. In a bathroom, the edges are the weak point. Polished, sealed edges, good backing paint and gentle cleaning keep a mirror clear for many years. Once black spots appear at the edges, they slowly spread and cannot be repaired.</p>
+<h2 id="which-thickness-should-you-buy">Which thickness should you buy?</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Size</th>
+<th>Thickness</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small decorative</td>
+<td>Under 2 × 2 ft</td>
+<td>3 to 4mm</td>
+</tr>
+<tr>
+<td>Wardrobe door</td>
+<td>Any, fixed to the door</td>
+<td>4mm with safety film</td>
+</tr>
+<tr>
+<td>Framed wall mirror</td>
+<td>Up to 3 × 4 ft</td>
+<td>4 to 5mm</td>
+</tr>
+<tr>
+<td>Bathroom mirror</td>
+<td>Basin size</td>
+<td>5mm</td>
+</tr>
+<tr>
+<td>LED mirror</td>
+<td>Any</td>
+<td>5mm</td>
+</tr>
+<tr>
+<td>Full length, framed or backed</td>
+<td>5 to 6 ft tall</td>
+<td>5mm</td>
+</tr>
+<tr>
+<td>Large frameless or clip-mounted</td>
+<td>Over 4 × 6 ft</td>
+<td>6mm</td>
+</tr>
+<tr>
+<td>Gym or salon wall</td>
+<td>Floor to ceiling</td>
+<td>6mm with safety film</td>
+</tr>
+</tbody></table>
+<h2 id="mirror-price-per-square-foot-how-to-compare-quotes">Mirror price per square foot: how to compare quotes</h2>
+<p>Two quotes for &quot;a mirror per square foot&quot; can mean very different things. When you compare:</p>
+<ol>
+<li><strong>Thickness:</strong> 4mm, 5mm or 6mm.</li>
+<li><strong>Glass quality and coating:</strong> silver or aluminium; brand or source.</li>
+<li><strong>Edge finish:</strong> plain cut, polished or bevelled.</li>
+<li><strong>Shape:</strong> rectangles are cheapest; round, arch and custom shapes cost more.</li>
+<li><strong>Holes and cut-outs:</strong> each adds to the price.</li>
+<li><strong>Safety film:</strong> included or extra.</li>
+<li><strong>Fixing:</strong> clips, adhesive and installation included or extra.</li>
+<li><strong>Delivery:</strong> large mirrors need careful transport.</li>
+</ol>
+<p>Ask for each of these in writing. The cheapest per-square-foot price often leaves out edge polishing or fixing.</p>
+<h2 id="how-area-is-calculated">How area is calculated</h2>
+<p>Mirror price per square foot is based on the area of the glass:</p>
+<ul>
+<li>Width (inches) × height (inches) ÷ 144 = square feet.</li>
+<li>Example: a 24 × 36 inch mirror is 864 ÷ 144 = 6 square feet.</li>
+<li>A 30 × 72 inch full length mirror is 2,160 ÷ 144 = 15 square feet.</li>
+</ul>
+<p>Round and shaped mirrors are usually priced on the rectangle they are cut from, because the off-cut is wasted.</p>
+<h2 id="plain-mirror-vs-led-mirror-per-square-foot">Plain mirror vs LED mirror per square foot</h2>
+<p>A plain mirror&#39;s price is mainly the glass and edge work. An LED mirror adds the LED strip, the driver, the touch sensor, often an anti-fog pad, the backing frame and a warranty. That is why our LED mirrors work out at roughly Rs 1,500 to Rs 2,500 per square foot, while plain glass costs much less. Compare finished LED mirrors with other finished LED mirrors, not with plain glass rates. See every size and price on our <a href="/collections/mirror-price-in-pakistan">mirror price in Pakistan</a> page.</p>
+<h2 id="mirror-thickness-and-distortion-explained">Mirror thickness and distortion explained</h2>
+<p>Distortion happens for two reasons:</p>
+<ol>
+<li><strong>The glass bends.</strong> Thin glass held at a few points sags or twists slightly, especially on big mirrors.</li>
+<li><strong>The glass was not flat to begin with.</strong> Lower-quality glass has small waves from manufacturing.</li>
+</ol>
+<p>Thicker glass fixes the first problem. Better glass fixes the second. A well-supported 5mm mirror made from good glass gives a flat reflection even at full length.</p>
+<h2 id="clear-float-glass-vs-mirror-glass">Clear float glass vs mirror glass</h2>
+<p>Mirror glass starts as clear float glass, the flat glass used in windows. A silver layer and protective paint are added to one side. The quality of the float glass, its flatness and clarity, decides how sharp the reflection will be. Tinted mirrors start from tinted float glass in bronze, grey or other colours.</p>
+<h2 id="thickness-for-shaped-and-bevelled-mirrors">Thickness for shaped and bevelled mirrors</h2>
+<ul>
+<li><strong>Round and oval:</strong> 4 to 5mm for small sizes, 5mm or more for large.</li>
+<li><strong>Arch and irregular:</strong> 5mm, because the cuts weaken thin glass.</li>
+<li><strong>Bevelled edges:</strong> at least 5mm, so the bevel has depth.</li>
+<li><strong>Holes for fittings:</strong> need thicker glass and a safe distance from the edge.</li>
+</ul>
+<h2 id="transporting-thick-mirrors">Transporting thick mirrors</h2>
+<p>Heavier mirrors are harder to carry and more likely to crack if dropped at a corner. Always carry large mirrors upright, by two people, with the corners protected. We deliver in protective packing and remake any mirror broken in delivery.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Using 4mm for a tall frameless mirror:</strong> it bends and distorts.</li>
+<li><strong>Comparing quotes with different thicknesses:</strong> always compare like with like.</li>
+<li><strong>Ignoring weight when fixing:</strong> heavy mirrors need strong fixings.</li>
+<li><strong>Using ordinary silicone on the back:</strong> it can damage the backing; use mirror adhesive.</li>
+<li><strong>Spraying cleaner straight onto the glass:</strong> liquid runs to the edges and damages the silver.</li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>mm:</strong> millimetres of glass thickness.</li>
+<li><strong>Silvering:</strong> the reflective silver layer on the back of the glass.</li>
+<li><strong>Desilvering:</strong> black spots where the silver layer has corroded.</li>
+<li><strong>Bevel:</strong> a sloped border ground around the edge.</li>
+<li><strong>Safety backing film:</strong> film that holds broken glass together.</li>
+<li><strong>Cut-out:</strong> a hole cut in the mirror for a socket, switch or tap.</li>
+</ul>
+<h2 id="ordering-a-custom-size">Ordering a custom size</h2>
+<p>If your wall needs an unusual size, measure the width and height in inches and send them to us. We cut every LED mirror to order, and the <a href="/custom-size">custom size</a> page shows how to measure and what details to send. Mirrors are made to order in about 7 days. Delivery in Lahore and insured courier elsewhere in Pakistan are arranged with charges confirmed in your quote, and full payment is in advance.</p>
+43:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$46"}}]
+47:T954,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which mirror thickness is best for a bathroom?","acceptedAnswer":{"@type":"Answer","text":"5mm is a good choice for most bathroom mirrors. Use 4mm only for small mirrors or mirrors inside a cabinet door."}},{"@type":"Question","name":"Is 4mm mirror good enough?","acceptedAnswer":{"@type":"Answer","text":"Yes, for wardrobe doors, framed mirrors and small wall mirrors. It is too thin for large frameless or leaning mirrors."}},{"@type":"Question","name":"Why is 6mm mirror more expensive per square foot?","acceptedAnswer":{"@type":"Answer","text":"It uses more glass per square foot and weighs more, which also adds to cutting, handling and delivery costs."}},{"@type":"Question","name":"What is the mirror rate per square foot in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Plain glass rates change often, so ask your shop for a current quote with the thickness written on it. Our finished LED mirrors work out at roughly Rs 1,500 to Rs 2,500 per square foot."}},{"@type":"Question","name":"Does thickness change the reflection?","acceptedAnswer":{"@type":"Answer","text":"Yes, on large mirrors. Thin glass flexes, which makes the reflection wavy. Thicker glass stays flat."}},{"@type":"Question","name":"What thickness should a full length mirror be?","acceptedAnswer":{"@type":"Answer","text":"5mm works well when the mirror has a frame or backing board. Choose 6mm for a large frameless mirror held only by clips."}},{"@type":"Question","name":"Why do mirror edges turn black?","acceptedAnswer":{"@type":"Answer","text":"Moisture gets under the backing paint and damages the silver layer. Good backing paint and polished, sealed edges slow this down."}},{"@type":"Question","name":"Can a mirror be cut to any size?","acceptedAnswer":{"@type":"Answer","text":"Yes, within the size of the glass sheet. Very large mirrors may need two pieces joined in a frame."}},{"@type":"Question","name":"Is a bevelled mirror thicker?","acceptedAnswer":{"@type":"Answer","text":"A bevel needs at least 5mm glass so the slanted edge has enough depth to grind."}},{"@type":"Question","name":"Do LED mirrors need thicker glass?","acceptedAnswer":{"@type":"Answer","text":"They need flat, good-quality glass, because light shows up any bend. Ours use 5mm silver-backed glass on a backing frame."}}]}44:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","Which mirror thickness is best for a bathroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which mirror thickness is best for a bathroom?"}],["$","p",null,{"children":"5mm is a good choice for most bathroom mirrors. Use 4mm only for small mirrors or mirrors inside a cabinet door."}]]}],["$","details","Is 4mm mirror good enough?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is 4mm mirror good enough?"}],["$","p",null,{"children":"Yes, for wardrobe doors, framed mirrors and small wall mirrors. It is too thin for large frameless or leaning mirrors."}]]}],["$","details","Why is 6mm mirror more expensive per square foot?",{"className":"$undefined","children":[["$","summary",null,{"children":"Why is 6mm mirror more expensive per square foot?"}],["$","p",null,{"children":"It uses more glass per square foot and weighs more, which also adds to cutting, handling and delivery costs."}]]}],["$","details","What is the mirror rate per square foot in Pakistan?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is the mirror rate per square foot in Pakistan?"}],["$","p",null,{"children":"Plain glass rates change often, so ask your shop for a current quote with the thickness written on it. Our finished LED mirrors work out at roughly Rs 1,500 to Rs 2,500 per square foot."}]]}],["$","details","Does thickness change the reflection?",{"className":"$undefined","children":[["$","summary",null,{"children":"Does thickness change the reflection?"}],["$","p",null,{"children":"Yes, on large mirrors. Thin glass flexes, which makes the reflection wavy. Thicker glass stays flat."}]]}],["$","details","What thickness should a full length mirror be?",{"className":"$undefined","children":[["$","summary",null,{"children":"What thickness should a full length mirror be?"}],["$","p",null,{"children":"5mm works well when the mirror has a frame or backing board. Choose 6mm for a large frameless mirror held only by clips."}]]}],["$","details","Why do mirror edges turn black?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Why do mirror edges turn black?"}],["$","p",null,{"children":"Moisture gets under the backing paint and damages the silver layer. Good backing paint and polished, sealed edges slow this down."}]]}],["$","details","Can a mirror be cut to any size?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can a mirror be cut to any size?"}],["$","p",null,{"children":"Yes, within the size of the glass sheet. Very large mirrors may need two pieces joined in a frame."}]]}],["$","details","Is a bevelled mirror thicker?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is a bevelled mirror thicker?"}],["$","p",null,{"children":"A bevel needs at least 5mm glass so the slanted edge has enough depth to grind."}]]}],["$","details","Do LED mirrors need thicker glass?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Do LED mirrors need thicker glass?"}],["$","p",null,{"children":"They need flat, good-quality glass, because light shows up any bend. Ours use 5mm silver-backed glass on a backing frame."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$47"}}]]}]
+45:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}]]}]]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+48:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Mirror Thickness Guide: 4mm vs 5mm vs 6mm (Pakistan)"}],["$","meta","1",{"name":"description","content":"Which mirror thickness to choose for a bathroom, wardrobe, wall or LED mirror, how thickness changes the price per square foot in Pakistan, and what to ask your glass shop."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/mirror-thickness-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Mirror Thickness Guide: 4mm vs 5mm vs 6mm (Pakistan)"}],["$","meta","8",{"property":"og:description","content":"Which mirror thickness to choose for a bathroom, wardrobe, wall or LED mirror, how thickness changes the price per square foot in Pakistan, and what to ask your glass shop."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/mirror-thickness-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/compact-rectangle-led-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Mirror Thickness Guide: 4mm vs 5mm vs 6mm (Pakistan)"}],["$","meta","16",{"name":"twitter:description","content":"Which mirror thickness to choose for a bathroom, wardrobe, wall or LED mirror, how thickness changes the price per square foot in Pakistan, and what to ask your glass shop."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/compact-rectangle-led-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L48","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

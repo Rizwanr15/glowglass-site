@@ -1,0 +1,489 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","irregular-mirror-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","irregular-mirror-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","irregular-mirror-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4d8,[{"@context":"https://schema.org","@type":"Article","headline":"Irregular and fancy mirrors: how to choose the shape, size and spot","description":"A guide to irregular, wavy, cloud, pond and kids' mirrors in Pakistan: which shape suits which room, sizes, lighting, hanging on brick walls and prices.","url":"https://glowglass.pk/guides/irregular-mirror-guide","datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/pond-wall-irregular-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/irregular-mirror-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Irregular and fancy mirrors: how to choose the shape, size and spot","item":"https://glowglass.pk/guides/irregular-mirror-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Irregular and fancy mirrors: how to choose the shape, size and spot"]}],["$","h1",null,{"className":"section-title","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","23 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/pond-wall-irregular-mirror-sm.webp","alt":"Pond Wall Irregular Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Pond Wall Irregular Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 32,500"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/pond-wall-irregular-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","what-counts-as-an-irregular-mirror",{"children":["$","a",null,{"href":"#what-counts-as-an-irregular-mirror","children":"What counts as an irregular mirror?"}]}],["$","li","eight-mirrors-compared",{"children":["$","a",null,{"href":"#eight-mirrors-compared","children":"Eight mirrors compared"}]}],["$","li","why-people-choose-an-irregular-mirror",{"children":["$","a",null,{"href":"#why-people-choose-an-irregular-mirror","children":"Why people choose an irregular mirror"}]}],["$","li","when-an-irregular-mirror-is-the-wrong-choice",{"children":["$","a",null,{"href":"#when-an-irregular-mirror-is-the-wrong-choice","children":"When an irregular mirror is the wrong choice"}]}],["$","li","which-shape-suits-which-room",{"children":["$","a",null,{"href":"#which-shape-suits-which-room","children":"Which shape suits which room"}]}],["$","li","sizes-how-big-should-an-irregular-mirror-be",{"children":["$","a",null,{"href":"#sizes-how-big-should-an-irregular-mirror-be","children":"Sizes: how big should an irregular mirror be?"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40"]}]]}],"$L41"]}]]}],"$L42","$L43"]
+2f:["$","li","portrait-landscape-or-tilted",{"children":["$","a",null,{"href":"#portrait-landscape-or-tilted","children":"Portrait, landscape or tilted?"}]}]
+30:["$","li","lighting-backlit-or-edge-lit",{"children":["$","a",null,{"href":"#lighting-backlit-or-edge-lit","children":"Lighting: backlit or edge-lit?"}]}]
+31:["$","li","the-wall-behind-matters-more-than-usual",{"children":["$","a",null,{"href":"#the-wall-behind-matters-more-than-usual","children":"The wall behind matters more than usual"}]}]
+32:["$","li","irregular-mirrors-in-bathrooms",{"children":["$","a",null,{"href":"#irregular-mirrors-in-bathrooms","children":"Irregular mirrors in bathrooms"}]}]
+33:["$","li","irregular-mirrors-for-children-s-rooms",{"children":["$","a",null,{"href":"#irregular-mirrors-for-children-s-rooms","children":"Irregular mirrors for children's rooms"}]}]
+34:["$","li","irregular-mirrors-in-lounges-and-entrances",{"children":["$","a",null,{"href":"#irregular-mirrors-in-lounges-and-entrances","children":"Irregular mirrors in lounges and entrances"}]}]
+35:["$","li","full-length-irregular-mirrors",{"children":["$","a",null,{"href":"#full-length-irregular-mirrors","children":"Full length irregular mirrors"}]}]
+36:["$","li","fancy-mirrors-for-dressing-tables",{"children":["$","a",null,{"href":"#fancy-mirrors-for-dressing-tables","children":"Fancy mirrors for dressing tables"}]}]
+37:["$","li","mixing-an-irregular-mirror-with-other-decor",{"children":["$","a",null,{"href":"#mixing-an-irregular-mirror-with-other-decor","children":"Mixing an irregular mirror with other decor"}]}]
+38:["$","li","can-you-make-my-own-shape",{"children":["$","a",null,{"href":"#can-you-make-my-own-shape","children":"Can you make my own shape?"}]}]
+39:["$","li","how-to-hang-an-irregular-mirror-on-a-brick-wall",{"children":["$","a",null,{"href":"#how-to-hang-an-irregular-mirror-on-a-brick-wall","children":"How to hang an irregular mirror on a brick wall"}]}]
+3a:["$","li","safety",{"children":["$","a",null,{"href":"#safety","children":"Safety"}]}]
+3b:["$","li","cleaning-curved-edges",{"children":["$","a",null,{"href":"#cleaning-curved-edges","children":"Cleaning curved edges"}]}]
+3c:["$","li","irregular-mirror-price-in-pakistan",{"children":["$","a",null,{"href":"#irregular-mirror-price-in-pakistan","children":"Irregular mirror price in Pakistan"}]}]
+3d:["$","li","buying-checklist",{"children":["$","a",null,{"href":"#buying-checklist","children":"Buying checklist"}]}]
+3e:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+3f:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+40:["$","li","how-to-order",{"children":["$","a",null,{"href":"#how-to-order","children":"How to order"}]}]
+44:T5a3f,<p>A fancy mirror is one where the outline is the point. Instead of a rectangle or a circle, the edge waves, bulges or curves like a pebble, a cloud or a pond. When the mirror is lit from behind, that outline is drawn on the wall in light, and the mirror becomes the feature of the room.</p>
+<p>Irregular mirrors are easy to get wrong. The shape needs space around it, the size has to suit what you actually use the mirror for, and hanging an asymmetric shape level takes a little more care. This guide covers the main shapes, which room suits each one, sizes, lighting, fixing and prices.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Small budget or small wall:</strong> an 18 × 24 inch Cloud, Petal, Almond or Asymmetric mirror at Rs 4,500.</li>
+<li><strong>Main bathroom basin:</strong> a Pebble from 24 × 36 inches, or a 24 × 36 Cloud or Petal.</li>
+<li><strong>Lounge or entrance statement:</strong> the Pond Wall Irregular Mirror, 36 × 72 inches.</li>
+<li><strong>Full length dressing:</strong> the Pond Full Length LED Mirror, 36 × 72 or 36 × 84 inches.</li>
+<li><strong>Children&#39;s bathroom or bedroom:</strong> the Teddy Kids LED Mirror, from 24 × 24 inches.</li>
+<li><strong>A softer round:</strong> the Wavy Circle, 24 to 36 inches across.</li>
+<li><strong>Price range:</strong> Rs 4,500 to Rs 34,500 for the eight mirrors in this guide.</li>
+</ul>
+<h2 id="what-counts-as-an-irregular-mirror">What counts as an irregular mirror?</h2>
+<p>Shops use &quot;irregular&quot;, &quot;organic&quot;, &quot;asymmetric&quot;, &quot;wavy&quot; and &quot;fancy&quot; for overlapping things. A useful way to sort them:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Outline</th>
+<th>Example in our range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organic or pebble</td>
+<td>One smooth, flowing curve with no straight lines</td>
+<td>Pebble</td>
+</tr>
+<tr>
+<td>Pond</td>
+<td>A larger, longer organic shape, like the edge of water</td>
+<td>Pond Wall, Pond Full Length</td>
+</tr>
+<tr>
+<td>Petal</td>
+<td>One long curve and one short curve</td>
+<td>Petal</td>
+</tr>
+<tr>
+<td>Cloud</td>
+<td>A row of rounded bumps along the edge</td>
+<td>Cloud</td>
+</tr>
+<tr>
+<td>Asymmetric</td>
+<td>One side fuller or taller than the other</td>
+<td>Asymmetric</td>
+</tr>
+<tr>
+<td>Wavy or scalloped</td>
+<td>A regular shape with a rippled edge</td>
+<td>Wavy Circle</td>
+</tr>
+<tr>
+<td>Novelty</td>
+<td>A recognisable outline, such as ears</td>
+<td>Teddy Kids</td>
+</tr>
+</tbody></table>
+<p>Shapes that are close to an oval, such as almond and eclipse, are covered in our <a href="/guides/oval-mirror-guide">oval mirror guide</a>.</p>
+<h2 id="eight-mirrors-compared">Eight mirrors compared</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Sizes (inches)</th>
+<th>Price</th>
+<th>Light</th>
+<th>Extras</th>
+<th>Who it suits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/pond-wall-irregular-mirror">Pond Wall Irregular Mirror</a></td>
+<td>36 × 72</td>
+<td>Rs 32,500</td>
+<td>Backlit, warm, cool or 3-in-1</td>
+<td>Touch dimmer, Bluetooth</td>
+<td>Lounge or entrance feature wall</td>
+</tr>
+<tr>
+<td><a href="/products/pond-full-length-led-mirror">Pond Full Length LED Mirror</a></td>
+<td>36 × 72, 36 × 84</td>
+<td>Rs 32,500 to Rs 34,500</td>
+<td>Backlit, warm, cool or 3-in-1</td>
+<td>Touch dimmer, Bluetooth</td>
+<td>Bedroom or dressing room</td>
+</tr>
+<tr>
+<td><a href="/products/pebble-irregular-led-mirror">Pebble Irregular LED Mirror</a></td>
+<td>24 × 36 to 36 × 72 (8 sizes)</td>
+<td>Rs 13,499 to Rs 25,499</td>
+<td>Backlit, 3000K, 4000K, 6000K</td>
+<td>Touch dimmer, anti-fog, Bluetooth option</td>
+<td>Main bathroom vanity</td>
+</tr>
+<tr>
+<td><a href="/products/cloud-led-mirror">Cloud LED Mirror</a></td>
+<td>18 × 24, 24 × 30, 24 × 36, 30 × 36</td>
+<td>Rs 4,500 to Rs 11,250</td>
+<td>Backlit, warm, cool or 3-in-1</td>
+<td>Touch dimmer, anti-fog option</td>
+<td>Kids&#39; bathrooms, dressing corners</td>
+</tr>
+<tr>
+<td><a href="/products/petal-irregular-led-mirror">Petal Irregular LED Mirror</a></td>
+<td>18 × 24, 24 × 30, 24 × 36, 30 × 36</td>
+<td>Rs 4,500 to Rs 11,250</td>
+<td>Backlit, warm, cool or 3-in-1</td>
+<td>Touch dimmer, anti-fog option</td>
+<td>Powder rooms, stone basins</td>
+</tr>
+<tr>
+<td><a href="/products/asymmetric-led-mirror">Asymmetric LED Mirror</a></td>
+<td>18 × 24, 24 × 30, 24 × 36, 30 × 36</td>
+<td>Rs 4,500 to Rs 11,250</td>
+<td>Edge light: white, golden or both</td>
+<td>Bluetooth option</td>
+<td>Dressing tables, powder rooms</td>
+</tr>
+<tr>
+<td><a href="/products/wavy-circle-led-mirror">Wavy Circle LED Mirror</a></td>
+<td>24, 30, 36 across</td>
+<td>Rs 6,000 to Rs 12,500</td>
+<td>Edge light: white, golden or both</td>
+<td>Bluetooth option</td>
+<td>Dressing tables, hallways</td>
+</tr>
+<tr>
+<td><a href="/products/teddy-kids-led-mirror">Teddy Kids LED Mirror</a></td>
+<td>24 × 24 to 48 × 48 (5 sizes)</td>
+<td>Rs 8,499 to Rs 20,499</td>
+<td>Backlit, warm, cool or 3-in-1</td>
+<td>Touch dimmer, anti-fog option, Bluetooth</td>
+<td>Children&#39;s rooms and bathrooms</td>
+</tr>
+</tbody></table>
+<p>All of them use 5mm silver-backed glass with polished edges. Browse them together on our <a href="/collections/irregular-mirrors">irregular and organic mirrors</a> page.</p>
+<h2 id="why-people-choose-an-irregular-mirror">Why people choose an irregular mirror</h2>
+<p>Most rooms in Pakistani homes are full of straight lines: tiles, cabinets, doors, windows, beds and wardrobes. One curved, uneven outline breaks that up more than any other single change. It also photographs well, which is why these mirrors show up so often on Instagram walls and in salon selfie corners.</p>
+<p>The other reason is that an irregular mirror looks deliberate. A plain rectangle can look like it came with the flat. A pebble or pond shape tells visitors someone chose it.</p>
+<h2 id="when-an-irregular-mirror-is-the-wrong-choice">When an irregular mirror is the wrong choice</h2>
+<ul>
+<li><strong>You need to see your whole face and shoulders every day, and the wall is small.</strong> An irregular outline loses some usable glass compared with a rectangle of the same width. Go up a size or choose a rectangle.</li>
+<li><strong>The wall is already busy.</strong> Patterned tiles, shelves and a cabinet all compete with the outline. The shape needs a plain background.</li>
+<li><strong>You want a pair over twin basins.</strong> Two identical organic shapes can look odd side by side. Ovals or capsules pair better.</li>
+<li><strong>Formal, traditional rooms.</strong> Carved wooden furniture and heavy curtains often suit an arch or an oval better. See the <a href="/guides/arch-mirror-guide">arch mirror guide</a>.</li>
+</ul>
+<h2 id="which-shape-suits-which-room">Which shape suits which room</h2>
+<table>
+<thead>
+<tr>
+<th>Room</th>
+<th>Good shapes</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Main bathroom</td>
+<td>Pebble, Cloud, Petal</td>
+<td>Enough glass for daily use; anti-fog available</td>
+</tr>
+<tr>
+<td>Powder room or guest WC</td>
+<td>Petal, Asymmetric, Cloud in 18 × 24</td>
+<td>Small, cheap and makes a good first impression</td>
+</tr>
+<tr>
+<td>Children&#39;s bathroom</td>
+<td>Cloud, Teddy</td>
+<td>Playful outline, gentle glow as a night light</td>
+</tr>
+<tr>
+<td>Children&#39;s bedroom</td>
+<td>Teddy, Cloud</td>
+<td>A mirror they want to use; glow helps at bedtime</td>
+</tr>
+<tr>
+<td>Dressing table</td>
+<td>Wavy Circle, Asymmetric, Petal</td>
+<td>Compact sizes that sit above a table</td>
+</tr>
+<tr>
+<td>Lounge</td>
+<td>Pond Wall</td>
+<td>Large statement piece above a sofa or console</td>
+</tr>
+<tr>
+<td>Entrance</td>
+<td>Pond Wall, Pebble</td>
+<td>A last check before you leave, and a strong first impression</td>
+</tr>
+<tr>
+<td>Bedroom dressing area</td>
+<td>Pond Full Length</td>
+<td>Head-to-toe view with a decorative outline</td>
+</tr>
+<tr>
+<td>Salon selfie corner</td>
+<td>Cloud, Pebble</td>
+<td>The lit outline reads well in photos</td>
+</tr>
+</tbody></table>
+<h2 id="sizes-how-big-should-an-irregular-mirror-be">Sizes: how big should an irregular mirror be?</h2>
+<p>With irregular mirrors, the listed size is the outer box the shape fits inside. The usable glass is smaller than a rectangle of the same size, because the curves cut into the corners.</p>
+<ul>
+<li><strong>Above a basin:</strong> choose a width a little narrower than the basin or vanity, as with any mirror. For a 24 inch basin, an 18 or 24 inch wide shape works.</li>
+<li><strong>If you shave or do makeup at it:</strong> pick the size where the widest part of the glass sits at your face height. For most people a 24 × 36 inch shape hung over a basin does this.</li>
+<li><strong>As decor only:</strong> go bigger than you think. A small organic mirror on a large wall looks lost. On a lounge wall, the Pond at 36 × 72 inches is a good scale.</li>
+<li><strong>Full length:</strong> 72 inches tall shows most adults head to toe. The 84 inch Pond suits tall users and high ceilings.</li>
+</ul>
+<h3 id="size-guide-by-use">Size guide by use</h3>
+<table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Suggested size</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Powder room, small basin</td>
+<td>18 × 24 in</td>
+</tr>
+<tr>
+<td>Standard single basin</td>
+<td>24 × 30 or 24 × 36 in</td>
+</tr>
+<tr>
+<td>Wide vanity</td>
+<td>30 × 36 in, or a Pebble 36 × 42 in</td>
+</tr>
+<tr>
+<td>Tall bathroom wall</td>
+<td>Pebble 24 × 48 to 24 × 60 in</td>
+</tr>
+<tr>
+<td>Dressing table</td>
+<td>24 in Wavy Circle, or 24 × 30 in</td>
+</tr>
+<tr>
+<td>Children&#39;s bathroom</td>
+<td>Teddy 24 × 24 or 30 × 30 in</td>
+</tr>
+<tr>
+<td>Lounge or entrance feature</td>
+<td>Pond Wall 36 × 72 in</td>
+</tr>
+<tr>
+<td>Full length</td>
+<td>Pond Full Length 36 × 72 or 36 × 84 in</td>
+</tr>
+</tbody></table>
+<p>If none of these fit, we make mirrors to custom sizes. Send the width and height in inches through our <a href="/custom-size">custom size page</a>.</p>
+<h2 id="portrait-landscape-or-tilted">Portrait, landscape or tilted?</h2>
+<p>Many irregular shapes look different depending on how you turn them. A Pebble hung tall reads as calm and elegant. Turned sideways, it looks more relaxed and works over a wide vanity or a sofa.</p>
+<p>Before you drill, cut a piece of cardboard or newspaper to the mirror&#39;s outline, tape it to the wall and look at it from the doorway in each direction. This takes ten minutes and saves a second set of holes.</p>
+<h2 id="lighting-backlit-or-edge-lit">Lighting: backlit or edge-lit?</h2>
+<p>Most of the mirrors in this guide are backlit. The LEDs sit behind the glass and shine onto the wall, so the outline glows. This is what makes an irregular shape stand out at night, and it gives a soft mood light.</p>
+<p>The Asymmetric and Wavy Circle have an LED edge light instead, in white, golden, or warm white and golden together.</p>
+<p>Backlight is gentle on your face. If you need strong light for makeup or shaving, add a ceiling light above the mirror, or choose a front-lit design. Our <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit guide</a> explains the difference in detail.</p>
+<h3 id="light-colour">Light colour</h3>
+<ul>
+<li><strong>Warm white (about 3000K):</strong> cosy, flattering, good for bedrooms and lounges.</li>
+<li><strong>Natural (about 4000K):</strong> the most accurate for makeup and clothes.</li>
+<li><strong>Cool white (about 6000K):</strong> crisp and bright, suits white bathrooms.</li>
+</ul>
+<p>Mirrors with the 3-in-1 option let you switch between all three with the touch sensor.</p>
+<h2 id="the-wall-behind-matters-more-than-usual">The wall behind matters more than usual</h2>
+<p>Because a backlit irregular mirror throws light onto the wall, the wall itself is part of the look.</p>
+<ul>
+<li><strong>Plain painted walls</strong> in white or soft colours show the glow most evenly.</li>
+<li><strong>Dark tiles or paint</strong> make the outline look sharper and more dramatic.</li>
+<li><strong>Glossy tiles</strong> reflect the LEDs as hot spots. Matt finishes give a smoother halo.</li>
+<li><strong>Textured paint or exposed brick</strong> gives an interesting shadowed glow, but shows every bump.</li>
+<li><strong>Uneven plaster</strong> shows in the halo, so get the wall smooth before you fix the mirror.</li>
+</ul>
+<h2 id="irregular-mirrors-in-bathrooms">Irregular mirrors in bathrooms</h2>
+<p>Most of the bathroom shapes here offer an optional anti-fog pad, a thin heater behind the glass that keeps it clear after a hot shower. It is fitted during production, so choose it when you order. See our <a href="/collections/anti-fog-mirrors">anti-fog mirrors</a> for the full range.</p>
+<p>Keep any LED mirror out of direct shower spray, and plan the power point before tiling. Our <a href="/guides/bathroom-mirror-design-guide">bathroom mirror design guide</a> covers bathroom styles in more depth, and the <a href="/guides/led-bathroom-mirror-guide">LED bathroom mirror guide</a> covers sizes and installation.</p>
+<h2 id="irregular-mirrors-for-children-s-rooms">Irregular mirrors for children&#39;s rooms</h2>
+<p>Children use a mirror more happily when it looks fun. The Teddy has a rounded body and two small ears on top, lit from behind so the outline glows. The Cloud has a soft, bumpy edge. Both double as a gentle night light with the dimmer turned down.</p>
+<p>Things to plan:</p>
+<ul>
+<li><strong>Height:</strong> hang it low enough for your child now. A larger size (30 × 30 inches or more) still works as they grow.</li>
+<li><strong>Light colour:</strong> warm white is calmer at bedtime.</li>
+<li><strong>Fixing:</strong> use proper wall fixings, never adhesive alone, and keep the mirror away from climbing furniture such as bunk-bed ladders.</li>
+<li><strong>Switch:</strong> the touch sensor is on the glass; mount the mirror where small hands can reach it, or higher if you would rather they did not.</li>
+</ul>
+<h2 id="irregular-mirrors-in-lounges-and-entrances">Irregular mirrors in lounges and entrances</h2>
+<p>A lounge or entrance is where the Pond Wall mirror earns its price. At 36 × 72 inches it is large enough to anchor a wall above a sofa, a console or a shoe cabinet, and the backlight works as an accent light in the evening.</p>
+<ul>
+<li><strong>Above a sofa:</strong> leave 8 to 10 inches between the sofa back and the lowest part of the mirror.</li>
+<li><strong>Above a console:</strong> the mirror should be narrower than the table, or the table should be at least two-thirds of the mirror&#39;s width.</li>
+<li><strong>Entrance:</strong> hang it where you can see yourself from a step or two inside the door, not right behind the door&#39;s swing.</li>
+<li><strong>Bluetooth:</strong> the Pond Wall has a built-in speaker, which is handy for music in a lounge.</li>
+</ul>
+<p>For a mirror over a console specifically, see the <a href="/guides/console-table-mirror-guide">console table and mirror guide</a>.</p>
+<h2 id="full-length-irregular-mirrors">Full length irregular mirrors</h2>
+<p>The Pond Full Length is our tallest organic shape, at 36 × 72 or 36 × 84 inches. It can be wall-mounted or leaned against the wall.</p>
+<ul>
+<li><strong>Leaning:</strong> stand it on a non-slip pad and fix the top to the wall with a safety bracket. A leaning mirror can slide or tip, especially in homes with children.</li>
+<li><strong>Wall-mounted:</strong> keep the bottom 4 to 12 inches above the floor.</li>
+<li><strong>Space:</strong> you need about 6 to 8 feet of clear floor in front to see yourself fully.</li>
+</ul>
+<p>More on tall mirrors in the <a href="/guides/full-length-mirror-guide">full length mirror guide</a>.</p>
+<h2 id="fancy-mirrors-for-dressing-tables">Fancy mirrors for dressing tables</h2>
+<p>For a dressing table, the outline has to share the wall with the table, jewellery and cosmetics. Compact shapes work best:</p>
+<ul>
+<li><strong>Wavy Circle, 24 inches:</strong> fits most dressing tables and softens a plain wall.</li>
+<li><strong>Asymmetric, 24 × 30 inches:</strong> a playful shape at an entry price.</li>
+<li><strong>Petal, 24 × 30 inches:</strong> a hand-drawn look that pairs with marble and stone tops.</li>
+</ul>
+<p>Hang the mirror so its centre is close to your eye level when seated, usually 10 to 15 inches above the table top. Our <a href="/guides/dressing-table-wall-mirror-guide">dressing table wall mirror guide</a> has a full size chart.</p>
+<h2 id="mixing-an-irregular-mirror-with-other-decor">Mixing an irregular mirror with other decor</h2>
+<ul>
+<li><strong>Keep one statement.</strong> An organic mirror plus a busy wallpaper plus a patterned rug is too much.</li>
+<li><strong>Echo the curves.</strong> A round basin, a curved vanity or rounded light fittings tie the room to the mirror.</li>
+<li><strong>Natural materials suit organic shapes.</strong> Stone, terrazzo, wood and rattan all work well with pebble and petal outlines.</li>
+<li><strong>Plants:</strong> a tall plant beside a Pond mirror softens the corner and is reflected in the glass.</li>
+<li><strong>Metals:</strong> match taps and handles to each other; frameless irregular mirrors do not need to match any metal.</li>
+</ul>
+<p>For full wall layouts and mirror sets, see our <a href="/guides/wall-mirror-decor-ideas">mirror wall design ideas</a>.</p>
+<h2 id="can-you-make-my-own-shape">Can you make my own shape?</h2>
+<p>Yes. Send a sketch or a reference picture with the overall width and height in inches, and we will confirm whether it can be cut and lit, and quote it. Very tight curves and sharp inside corners are harder to cut and light evenly, so we may suggest small changes. Order through the <a href="/custom-size">custom size page</a>.</p>
+<h2 id="how-to-hang-an-irregular-mirror-on-a-brick-wall">How to hang an irregular mirror on a brick wall</h2>
+<p>Pakistani walls are usually brick with cement plaster, which holds rawl plugs and screws well.</p>
+<ol>
+<li><strong>Find the centre.</strong> Irregular shapes do not always balance at their visual middle. Use the fixing points on the back, not the outline, to decide where the holes go.</li>
+<li><strong>Mark with a template.</strong> Trace the outline and fixing points on paper, tape it up, check it from across the room, then mark through the paper.</li>
+<li><strong>Check for pipes and wires.</strong> Avoid drilling in line with sockets, switches and taps.</li>
+<li><strong>Drill and plug.</strong> Use a masonry bit and rawl plugs suited to the mirror&#39;s weight.</li>
+<li><strong>Level the fixings, not the shape.</strong> Put a spirit level across the fixing points. An organic outline can look tilted even when it is level; trust the level.</li>
+<li><strong>Power for LED mirrors:</strong> plan a socket or a wire behind the mirror before you fix it. If you want light during load-shedding, ask your electrician to put that circuit on the UPS.</li>
+</ol>
+<p>For tiles, use a tile bit, drill slowly without hammer action, and go through into the brick behind.</p>
+<h2 id="safety">Safety</h2>
+<ul>
+<li>Never rely on adhesive alone to hold a mirror on tiles or plaster.</li>
+<li>Keep leaning mirrors fixed at the top.</li>
+<li>Keep LED mirrors out of direct water spray.</li>
+<li>Switch the mirror off before cleaning.</li>
+</ul>
+<h2 id="cleaning-curved-edges">Cleaning curved edges</h2>
+<p>Irregular mirrors have more edge than rectangles, and that edge is where dust and water marks collect.</p>
+<ul>
+<li>Spray glass cleaner onto a microfibre cloth, not onto the mirror.</li>
+<li>Wipe the face in an S pattern, then run a dry cloth around the whole outline.</li>
+<li>Keep liquid away from the touch sensor.</li>
+<li>Dust the wall behind backlit mirrors now and then, because dust shows in the glow.</li>
+<li>For hard water spots, use a cloth dampened with a little diluted white vinegar, then dry it. Do not let it run to the edges.</li>
+</ul>
+<h2 id="irregular-mirror-price-in-pakistan">Irregular mirror price in Pakistan</h2>
+<table>
+<thead>
+<tr>
+<th>Price band</th>
+<th>Mirrors</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Rs 4,500 to Rs 11,250</td>
+<td>Cloud, Petal, Asymmetric (18 × 24 to 30 × 36)</td>
+</tr>
+<tr>
+<td>Rs 6,000 to Rs 12,500</td>
+<td>Wavy Circle (24 to 36 in)</td>
+</tr>
+<tr>
+<td>Rs 8,499 to Rs 20,499</td>
+<td>Teddy Kids (24 × 24 to 48 × 48)</td>
+</tr>
+<tr>
+<td>Rs 13,499 to Rs 25,499</td>
+<td>Pebble (24 × 36 to 36 × 72)</td>
+</tr>
+<tr>
+<td>Rs 32,500 to Rs 34,500</td>
+<td>Pond Wall and Pond Full Length</td>
+</tr>
+</tbody></table>
+<p>What changes the price:</p>
+<ul>
+<li><strong>Size:</strong> bigger glass and more LED strip.</li>
+<li><strong>Features:</strong> anti-fog and Bluetooth add to the cost. Extras such as a Bluetooth speaker are charged separately and confirmed in your quote.</li>
+<li><strong>Custom outlines:</strong> quoted separately.</li>
+<li><strong>Delivery:</strong> Lahore delivery and insured courier elsewhere in Pakistan, with charges confirmed in the quote.</li>
+</ul>
+<h2 id="buying-checklist">Buying checklist</h2>
+<ol>
+<li>Measure the wall, and the basin or furniture below it.</li>
+<li>Decide whether the mirror is for daily use or mainly decor.</li>
+<li>Make a paper template of the outline and test it on the wall.</li>
+<li>Choose backlit or edge-lit, and a light colour.</li>
+<li>For a bathroom, add anti-fog.</li>
+<li>Plan the power point and, if you want, the UPS circuit.</li>
+<li>Confirm sizes, extras and delivery charges in the quote.</li>
+</ol>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li>Buying a small organic mirror for a large wall, so it looks lost.</li>
+<li>Hanging it on a busy tiled wall where the outline disappears.</li>
+<li>Levelling by eye instead of using the fixing points.</li>
+<li>Forgetting the socket until the mirror arrives.</li>
+<li>Choosing a backlit mirror as the only light for makeup.</li>
+<li>Leaning a tall mirror without fixing the top.</li>
+</ul>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Organic shape:</strong> a free-flowing outline with no straight lines.</li>
+<li><strong>Asymmetric:</strong> one side differs from the other.</li>
+<li><strong>Scalloped:</strong> an edge made of small, regular curves.</li>
+<li><strong>Backlit:</strong> LEDs behind the glass light the wall around the mirror.</li>
+<li><strong>Edge-lit:</strong> light shines from the edge of the glass.</li>
+<li><strong>Anti-fog pad:</strong> a thin heater behind the glass that stops steam forming.</li>
+<li><strong>Silver-backed glass:</strong> glass with a silver coating on the back, the standard for good mirrors.</li>
+</ul>
+<h2 id="how-to-order">How to order</h2>
+<p>Every mirror is made to order in about 7 days in Lahore. Payment is in full in advance. We deliver in Lahore and by insured courier elsewhere in Pakistan, with charges confirmed in your quote, and any mirror broken in delivery is remade at no cost. Installation is not included in the price; it is discussed after you order, once the mirror is ready to deliver. LED parts carry a 1-year warranty.</p>
+<p>Choose a design from our <a href="/collections/irregular-mirrors">irregular mirrors</a> or <a href="/collections/fancy-mirrors">fancy mirrors</a>, or send your own shape through the <a href="/custom-size">custom size page</a>.</p>
+41:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$44"}}]
+42:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What is a fancy mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is a fancy mirror?"}],["$","p",null,{"children":"A fancy mirror is a decorative mirror with an unusual outline or finish, such as a wavy, cloud, pond or pebble shape. Ours are lit from behind so the outline glows on the wall."}]]}],["$","details","What is the price of an irregular mirror in Pakistan?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is the price of an irregular mirror in Pakistan?"}],["$","p",null,{"children":"Our irregular and fancy mirrors cost Rs 4,500 to Rs 34,500. Small Cloud, Petal and Asymmetric mirrors start at Rs 4,500, and the large Pond mirrors are Rs 32,500 to Rs 34,500."}]]}],["$","details","Are irregular mirrors good for daily use?",{"className":"$undefined","children":[["$","summary",null,{"children":"Are irregular mirrors good for daily use?"}],["$","p",null,{"children":"Yes, if you choose a size large enough. The curves reduce usable glass compared with a rectangle, so go one size up if you shave or do makeup at the mirror."}]]}],["$","details","Can I use an irregular mirror in the bathroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can I use an irregular mirror in the bathroom?"}],["$","p",null,{"children":"Yes. The Pebble, Cloud, Petal and Teddy offer an optional anti-fog pad. Keep the mirror out of direct shower spray."}]]}],["$","details","Which irregular mirror is best for a kids' room?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which irregular mirror is best for a kids' room?"}],["$","p",null,{"children":"The Teddy Kids LED Mirror, with its bear-ear outline, or the Cloud. Both glow softly as a night light, and warm white is calmest at bedtime."}]]}],["$","details","How do I hang an irregular mirror straight?",{"className":"$undefined","children":[["$","summary",null,{"children":"How do I hang an irregular mirror straight?"}],["$","p",null,{"children":"Level the fixing points on the back with a spirit level, not the outline. An organic shape can look tilted even when it is fixed correctly."}]]}],["$","details","Can you make a custom shape?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can you make a custom shape?"}],["$","p",null,{"children":"Yes. Send a sketch or picture with the overall width and height in inches, and we will confirm whether it can be cut and lit and quote it."}]]}],["$","details","Do irregular mirrors come in full length?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Do irregular mirrors come in full length?"}],["$","p",null,{"children":"Yes. The Pond Full Length LED Mirror comes in 36 × 72 and 36 × 84 inches, with a Bluetooth speaker."}]]}],["$","details","Is installation included?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is installation included?"}],["$","p",null,{"children":"No. Installation is not included in the price. It is discussed after you order, once the mirror is ready to deliver."}]]}],["$","details","How long does an irregular mirror take to make?",{"className":"faq-extra","children":[["$","summary",null,{"children":"How long does an irregular mirror take to make?"}],["$","p",null,{"children":"About 7 days from order. Delivery in Lahore or by insured courier elsewhere in Pakistan follows, with charges confirmed in the quote."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":["$L45","$L46"]}]]}],"$L47"]}]
+43:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}],["$","li","bathroom-mirror-cabinet-guide",{"children":["$","$L2",null,{"href":"/guides/bathroom-mirror-cabinet-guide","children":"Bathroom mirror cabinet or mirror with shelf: how to choose"}]}]]}]]}]
+45:["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}]
+46:["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]
+48:Ta3c,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a fancy mirror?","acceptedAnswer":{"@type":"Answer","text":"A fancy mirror is a decorative mirror with an unusual outline or finish, such as a wavy, cloud, pond or pebble shape. Ours are lit from behind so the outline glows on the wall."}},{"@type":"Question","name":"What is the price of an irregular mirror in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our irregular and fancy mirrors cost Rs 4,500 to Rs 34,500. Small Cloud, Petal and Asymmetric mirrors start at Rs 4,500, and the large Pond mirrors are Rs 32,500 to Rs 34,500."}},{"@type":"Question","name":"Are irregular mirrors good for daily use?","acceptedAnswer":{"@type":"Answer","text":"Yes, if you choose a size large enough. The curves reduce usable glass compared with a rectangle, so go one size up if you shave or do makeup at the mirror."}},{"@type":"Question","name":"Can I use an irregular mirror in the bathroom?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Pebble, Cloud, Petal and Teddy offer an optional anti-fog pad. Keep the mirror out of direct shower spray."}},{"@type":"Question","name":"Which irregular mirror is best for a kids' room?","acceptedAnswer":{"@type":"Answer","text":"The Teddy Kids LED Mirror, with its bear-ear outline, or the Cloud. Both glow softly as a night light, and warm white is calmest at bedtime."}},{"@type":"Question","name":"How do I hang an irregular mirror straight?","acceptedAnswer":{"@type":"Answer","text":"Level the fixing points on the back with a spirit level, not the outline. An organic shape can look tilted even when it is fixed correctly."}},{"@type":"Question","name":"Can you make a custom shape?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send a sketch or picture with the overall width and height in inches, and we will confirm whether it can be cut and lit and quote it."}},{"@type":"Question","name":"Do irregular mirrors come in full length?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Pond Full Length LED Mirror comes in 36 × 72 and 36 × 84 inches, with a Bluetooth speaker."}},{"@type":"Question","name":"Is installation included?","acceptedAnswer":{"@type":"Answer","text":"No. Installation is not included in the price. It is discussed after you order, once the mirror is ready to deliver."}},{"@type":"Question","name":"How long does an irregular mirror take to make?","acceptedAnswer":{"@type":"Answer","text":"About 7 days from order. Delivery in Lahore or by insured courier elsewhere in Pakistan follows, with charges confirmed in the quote."}}]}47:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$48"}}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+49:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Irregular & Fancy Mirror Guide: Shapes, Sizes & Where to Hang"}],["$","meta","1",{"name":"description","content":"A guide to irregular, wavy, cloud, pond and kids' mirrors in Pakistan: which shape suits which room, sizes, lighting, hanging on brick walls and prices."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/irregular-mirror-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Irregular & Fancy Mirror Guide: Shapes, Sizes & Where to Hang"}],["$","meta","8",{"property":"og:description","content":"A guide to irregular, wavy, cloud, pond and kids' mirrors in Pakistan: which shape suits which room, sizes, lighting, hanging on brick walls and prices."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/irregular-mirror-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/pond-wall-irregular-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Irregular & Fancy Mirror Guide: Shapes, Sizes & Where to Hang"}],["$","meta","16",{"name":"twitter:description","content":"A guide to irregular, wavy, cloud, pond and kids' mirrors in Pakistan: which shape suits which room, sizes, lighting, hanging on brick walls and prices."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/pond-wall-irregular-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L49","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

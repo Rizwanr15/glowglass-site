@@ -1,0 +1,327 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","backlit-vs-front-lit-mirror-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","backlit-vs-front-lit-mirror-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","backlit-vs-front-lit-mirror-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4fb,[{"@context":"https://schema.org","@type":"Article","headline":"Backlit vs front-lit LED mirrors: which light mirror suits your room","description":"Backlit, front-lit, dual-lit and Hollywood light mirrors compared: light quality, best rooms, light colours, power, prices in Pakistan and how to choose.","url":"https://glowglass.pk/guides/backlit-vs-front-lit-mirror-guide","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/framed-backlit-led-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/backlit-vs-front-lit-mirror-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Backlit vs front-lit LED mirrors: which light mirror suits your room","item":"https://glowglass.pk/guides/backlit-vs-front-lit-mirror-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Backlit vs front-lit LED mirrors: which light mirror suits your room"]}],["$","h1",null,{"className":"section-title","children":"Backlit vs front-lit LED mirrors: which light mirror suits your room"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","18 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/framed-backlit-led-mirror-sm.webp","alt":"Framed Backlit LED Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Framed Backlit LED Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 14,700"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/framed-backlit-led-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","what-light-mirror-means",{"children":["$","a",null,{"href":"#what-light-mirror-means","children":"What \"light mirror\" means"}]}],["$","li","how-each-type-works",{"children":["$","a",null,{"href":"#how-each-type-works","children":"How each type works"}]}],["$","li","backlit-mirrors",{"children":["$","a",null,{"href":"#backlit-mirrors","children":"Backlit mirrors"}]}],["$","li","front-lit-mirrors",{"children":["$","a",null,{"href":"#front-lit-mirrors","children":"Front-lit mirrors"}]}],["$","li","dual-lit-the-best-of-both",{"children":["$","a",null,{"href":"#dual-lit-the-best-of-both","children":"Dual-lit: the best of both"}]}],["$","li","other-light-mirror-types",{"children":["$","a",null,{"href":"#other-light-mirror-types","children":"Other light mirror types"}]}],["$","li","light-quality-what-makes-a-good-light-mirror",{"children":["$","a",null,{"href":"#light-quality-what-makes-a-good-light-mirror","children":"Light quality: what makes a good light mirror"}]}],["$","li","brightness-how-bright-should-a-light-mirror-be",{"children":"$L2f"}],"$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41"]}]]}],"$L42"]}]]}],"$L43","$L44"]
+2f:["$","a",null,{"href":"#brightness-how-bright-should-a-light-mirror-be","children":"Brightness: how bright should a light mirror be?"}]
+30:["$","li","light-colours-and-brightness",{"children":["$","a",null,{"href":"#light-colours-and-brightness","children":"Light colours and brightness"}]}]
+31:["$","li","which-light-mirror-for-which-room",{"children":["$","a",null,{"href":"#which-light-mirror-for-which-room","children":"Which light mirror for which room"}]}]
+32:["$","li","backlit-mirrors-in-bedrooms-and-lounges",{"children":["$","a",null,{"href":"#backlit-mirrors-in-bedrooms-and-lounges","children":"Backlit mirrors in bedrooms and lounges"}]}]
+33:["$","li","front-lit-mirrors-on-dressing-tables",{"children":["$","a",null,{"href":"#front-lit-mirrors-on-dressing-tables","children":"Front-lit mirrors on dressing tables"}]}]
+34:["$","li","how-light-mirrors-are-wired",{"children":["$","a",null,{"href":"#how-light-mirrors-are-wired","children":"How light mirrors are wired"}]}]
+35:["$","li","power-and-load-shedding",{"children":["$","a",null,{"href":"#power-and-load-shedding","children":"Power and load-shedding"}]}]
+36:["$","li","price-in-pakistan",{"children":["$","a",null,{"href":"#price-in-pakistan","children":"Price in Pakistan"}]}]
+37:["$","li","cleaning-a-light-mirror",{"children":["$","a",null,{"href":"#cleaning-a-light-mirror","children":"Cleaning a light mirror"}]}]
+38:["$","li","which-light-mirror-should-you-buy",{"children":["$","a",null,{"href":"#which-light-mirror-should-you-buy","children":"Which light mirror should you buy?"}]}]
+39:["$","li","light-mirror-price-examples",{"children":["$","a",null,{"href":"#light-mirror-price-examples","children":"Light mirror price examples"}]}]
+3a:["$","li","light-mirror-ideas-by-room",{"children":["$","a",null,{"href":"#light-mirror-ideas-by-room","children":"Light mirror ideas by room"}]}]
+3b:["$","li","how-the-light-affects-how-you-look",{"children":["$","a",null,{"href":"#how-the-light-affects-how-you-look","children":"How the light affects how you look"}]}]
+3c:["$","li","smart-features-on-light-mirrors",{"children":["$","a",null,{"href":"#smart-features-on-light-mirrors","children":"Smart features on light mirrors"}]}]
+3d:["$","li","light-mirrors-and-electricity-bills",{"children":["$","a",null,{"href":"#light-mirrors-and-electricity-bills","children":"Light mirrors and electricity bills"}]}]
+3e:["$","li","how-to-compare-light-mirror-quotes",{"children":["$","a",null,{"href":"#how-to-compare-light-mirror-quotes","children":"How to compare light mirror quotes"}]}]
+3f:["$","li","installing-a-backlit-mirror-so-the-glow-looks-even",{"children":["$","a",null,{"href":"#installing-a-backlit-mirror-so-the-glow-looks-even","children":"Installing a backlit mirror so the glow looks even"}]}]
+40:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+41:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+45:T44a0,<p>Every LED mirror lights up, but where the light comes from changes everything about how it works. A backlit mirror glows onto the wall behind it and lights the room. A front-lit mirror shines through the face of the glass and lights you. Buy the wrong one and you either get a beautiful glow that&#39;s useless for shaving or a bright makeup light that feels harsh in a bedroom at night.</p>
+<p>Here&#39;s how the main types of light mirror differ and which one fits each room.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Backlit:</strong> light glows onto the wall behind the mirror. Best for mood lighting, hallways and bedrooms.</li>
+<li><strong>Front-lit:</strong> light shines through a frosted band on the mirror, straight at your face. Best for makeup and shaving.</li>
+<li><strong>Dual-lit:</strong> both at once. Best for a family bathroom.</li>
+<li><strong>Hollywood:</strong> bulbs around the frame. Best for dressing tables and salons.</li>
+<li><strong>Price:</strong> our light mirrors start from Rs 4,500.</li>
+</ul>
+<h2 id="what-light-mirror-means">What &quot;light mirror&quot; means</h2>
+<p>People search for this in many ways: light mirror, lighting mirror, mirror with lights, mirror light, LED light mirror, lighted mirror and illuminated mirror. They all mean the same thing: a mirror with LEDs built in, so the light comes from the mirror rather than a separate fitting. The real differences are in where the light points and how strong it is, which is what this guide covers.</p>
+<h2 id="how-each-type-works">How each type works</h2>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Where the light comes from</th>
+<th>What it lights</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Backlit</td>
+<td>LED strip behind the glass, shining onto the wall</td>
+<td>The wall and room (a halo)</td>
+<td>Mood light, hallways, bedrooms</td>
+</tr>
+<tr>
+<td>Front-lit</td>
+<td>Frosted band on the face of the glass</td>
+<td>Your face, evenly</td>
+<td>Makeup, shaving, daily bathroom use</td>
+</tr>
+<tr>
+<td>Dual (front + back)</td>
+<td>Both at once</td>
+<td>You and the wall</td>
+<td>Main bathroom mirror</td>
+</tr>
+<tr>
+<td>Hollywood</td>
+<td>Round bulbs around the frame</td>
+<td>Your face, very brightly</td>
+<td>Dressing tables, salons</td>
+</tr>
+</tbody></table>
+<h2 id="backlit-mirrors">Backlit mirrors</h2>
+<p>A backlit mirror, or mirror with backlight, has an LED strip mounted behind the glass and set back from the edge. The light hits the wall and creates a soft halo around the mirror. The mirror itself looks like it is floating.</p>
+<p><strong>Good at:</strong> atmosphere. A backlit mirror in a hallway or bedroom works as a night light. In a bathroom it gives enough light for a late-night visit without switching on the bright main light.</p>
+<p><strong>Not so good at:</strong> lighting your face. Because the light goes backwards, it does little to remove shadows under your eyes and chin.</p>
+<p>Our <a href="/products/framed-backlit-led-mirror">framed backlit LED mirror</a> and the round halo designs are backlit.</p>
+<h2 id="front-lit-mirrors">Front-lit mirrors</h2>
+<p>A front-lit mirror has a frosted border or band etched into the mirror coating. The LEDs sit behind that band and shine forward through it, straight at your face.</p>
+<p><strong>Good at:</strong> task lighting. Even light from the front removes shadows, so you see your skin tone and makeup the way others will. It is the better choice for shaving, contact lenses and makeup.</p>
+<p><strong>Not so good at:</strong> mood. Front light is brighter and more direct, so it can feel harsh at night unless you dim it.</p>
+<h2 id="dual-lit-the-best-of-both">Dual-lit: the best of both</h2>
+<p>Many of our designs combine a front-lit band with a backlight. You get the halo on the wall and even light on your face. For a main family bathroom, this is usually the best choice, because different people use the mirror for different things. Our <a href="/products/duo-front-backlit-rectangle-mirror">duo front and backlit rectangle mirror</a> is an example.</p>
+<h2 id="other-light-mirror-types">Other light mirror types</h2>
+<h3 id="edge-lit-mirrors">Edge-lit mirrors</h3>
+<p>Light is fed into the edge of the glass and spreads across a frosted border. Edge-lit mirrors behave like front-lit mirrors: the light comes forward. They are slim and look clean.</p>
+<h3 id="etched-pattern-mirrors">Etched pattern mirrors</h3>
+<p>A design is etched into the mirror coating, such as lines, a circle or a geometric pattern, and the LEDs behind it make the pattern glow. They work as decorative lighting more than task lighting. See our <a href="/collections/etched-pattern-led-mirrors">etched pattern LED mirrors</a>.</p>
+<h3 id="ambient-lit-irregular-mirrors">Ambient-lit irregular mirrors</h3>
+<p>Wavy, pond-shaped and organic mirrors usually use a backlight, so the outline of the shape glows on the wall. They are design pieces for lounges and entrances.</p>
+<h3 id="hollywood-mirrors-in-detail">Hollywood mirrors in detail</h3>
+<p>A Hollywood mirror has round bulbs around the frame, like a film dressing room. The light is bright and comes from all sides, so there are almost no shadows on your face. This makes it the favourite for makeup artists and bridal makeup. See our <a href="/guides/hollywood-vanity-mirror-guide">Hollywood vanity mirror guide</a>.</p>
+<h2 id="light-quality-what-makes-a-good-light-mirror">Light quality: what makes a good light mirror</h2>
+<p>Not all LED light looks the same. Three things decide whether a light mirror flatters you or makes you look tired:</p>
+<ul>
+<li><strong>Even spread:</strong> no bright dots or dark gaps along the light band.</li>
+<li><strong>Colour accuracy:</strong> good LEDs show skin tones and clothes colours naturally. Cheap LEDs can make skin look grey or green.</li>
+<li><strong>No flicker:</strong> some cheap drivers make the light flicker at a speed you cannot see but can feel as eye strain.</li>
+</ul>
+<p>Ask any seller to show the light switched on, ideally on video, before you buy.</p>
+<h2 id="brightness-how-bright-should-a-light-mirror-be">Brightness: how bright should a light mirror be?</h2>
+<ul>
+<li><strong>Mood lighting (backlit):</strong> low to medium brightness. It should glow, not dazzle.</li>
+<li><strong>Bathroom daily use (front-lit):</strong> medium to high, dimmable.</li>
+<li><strong>Makeup and salons:</strong> high brightness, with neutral colour.</li>
+</ul>
+<p>The touch dimmer on our mirrors lets you set the brightness you want, so one mirror can serve as a bright task light in the morning and a soft night light later.</p>
+<h2 id="light-colours-and-brightness">Light colours and brightness</h2>
+<p>Every GlowGlass LED mirror has a touch sensor that dims the light, and most offer three colours:</p>
+<ul>
+<li><strong>Warm white (3000K):</strong> cosy and flattering, good for evenings and bedrooms.</li>
+<li><strong>Neutral (4000K):</strong> closest to daylight, best for makeup.</li>
+<li><strong>Cool white (6000K):</strong> brightest and sharpest, good for detail and shaving.</li>
+</ul>
+<p>With a backlit mirror, warm white looks best on most wall colours. With a front-lit mirror, neutral gives the truest skin tones.</p>
+<h2 id="which-light-mirror-for-which-room">Which light mirror for which room</h2>
+<ul>
+<li><strong>Bathroom:</strong> front-lit or dual-lit, with anti-fog. See our <a href="/led-mirrors/bathroom">bathroom LED mirrors</a>.</li>
+<li><strong>Bedroom:</strong> backlit for a soft glow, or a tall front-lit mirror if you dress in front of it.</li>
+<li><strong>Dressing table:</strong> front-lit or Hollywood, for makeup.</li>
+<li><strong>Hallway or entrance:</strong> backlit, as a night light and a design piece.</li>
+<li><strong>Salon:</strong> Hollywood or front-lit, at full brightness.</li>
+</ul>
+<p>All of our lit designs are on the <a href="/collections/mirrors-with-lights">mirrors with lights</a> page.</p>
+<h2 id="backlit-mirrors-in-bedrooms-and-lounges">Backlit mirrors in bedrooms and lounges</h2>
+<p>Backlit mirrors are no longer only for bathrooms. In a bedroom, a backlit mirror on warm light gives a calm glow for reading or getting ready for bed without the main light. In a lounge, a large round backlit mirror over a console becomes the main decorative light in the evening.</p>
+<p>Tips:</p>
+<ul>
+<li>Use warm white (3000K) in living spaces.</li>
+<li>Paint matters: a backlight on a white or light wall glows evenly; on dark walls the glow is softer and more dramatic.</li>
+<li>Plan the power point behind the mirror so no cable shows.</li>
+</ul>
+<h2 id="front-lit-mirrors-on-dressing-tables">Front-lit mirrors on dressing tables</h2>
+<p>On a dressing table, a front-lit mirror gives you even light for makeup. Keep the mirror close to face height when you are seated, and choose a size a little narrower than the table. For a full guide to sizes and placement, see our <a href="/guides/dressing-table-wall-mirror-guide">dressing table wall mirror guide</a>.</p>
+<h2 id="how-light-mirrors-are-wired">How light mirrors are wired</h2>
+<ul>
+<li><strong>Plug-in:</strong> a cable and plug run to a nearby socket. Easiest for bedrooms and dressing tables.</li>
+<li><strong>Hard-wired:</strong> the mirror connects to a wire in the wall behind it, controlled by the touch sensor or a wall switch. Neatest for bathrooms.</li>
+</ul>
+<p>Either way, the mirror runs on normal household power and on a UPS or inverter during load-shedding.</p>
+<h2 id="power-and-load-shedding">Power and load-shedding</h2>
+<p>LED mirrors use very little electricity, about as much as one or two household LED bulbs. They run on a normal socket or a fused spur behind the mirror, and work on a UPS or inverter during load-shedding. Plan the power point before tiling, so the cable is hidden behind the glass.</p>
+<h2 id="price-in-pakistan">Price in Pakistan</h2>
+<p>Light mirrors start from Rs 4,500 for small sizes. Standard bathroom sizes cost about Rs 9,000 to Rs 26,500, and large framed, full length or Hollywood designs run to about Rs 41,600. Dual-lit and shaped designs cost a little more than a simple front-lit rectangle of the same size.</p>
+<p>All mirrors are made to order in about 7 days, with a 1-year LED warranty. Full payment is in advance. Delivery in Lahore and insured courier elsewhere in Pakistan are arranged with charges confirmed in your quote. If you need an unusual size, see <a href="/custom-size">custom size</a>.</p>
+<h2 id="cleaning-a-light-mirror">Cleaning a light mirror</h2>
+<ul>
+<li>Switch off before cleaning.</li>
+<li>Spray cleaner onto the cloth, not the mirror, and keep moisture away from the touch sensor.</li>
+<li>Wipe the frosted light band gently; it is part of the mirror coating.</li>
+<li>Dust the wall behind a backlit mirror now and then, because dust shows in the halo.</li>
+</ul>
+<h2 id="which-light-mirror-should-you-buy">Which light mirror should you buy?</h2>
+<p>Answer three questions:</p>
+<ol>
+<li><strong>What will you do in front of it?</strong><ul>
+<li>Makeup, shaving, hijab, contact lenses: front-lit or Hollywood.</li>
+<li>Mainly decoration or a night light: backlit.</li>
+<li>Both: dual-lit.</li>
+</ul>
+</li>
+<li><strong>Which room?</strong><ul>
+<li>Main bathroom: front-lit or dual-lit with anti-fog.</li>
+<li>Guest bathroom or powder room: backlit is enough.</li>
+<li>Bedroom: backlit, or a tall front-lit mirror for dressing.</li>
+<li>Lounge or hallway: backlit.</li>
+</ul>
+</li>
+<li><strong>What is your budget?</strong><ul>
+<li>Small front-lit or backlit mirrors start from Rs 4,500.</li>
+<li>Standard bathroom sizes are about Rs 9,000 to Rs 26,500.</li>
+<li>Large framed and Hollywood designs go up to about Rs 41,600.</li>
+</ul>
+</li>
+</ol>
+<h2 id="light-mirror-price-examples">Light mirror price examples</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Light type</th>
+<th>Sizes</th>
+<th>Price range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/front-lit-round-led-mirror">Front-Lit Round LED Mirror</a></td>
+<td>Front-lit</td>
+<td>24 to 36 in</td>
+<td>Rs 7,750 to Rs 13,850</td>
+</tr>
+<tr>
+<td><a href="/products/halo-round-led-mirror">Halo Round LED Mirror</a></td>
+<td>Backlit</td>
+<td>24 to 60 in</td>
+<td>Rs 8,499 to Rs 32,499</td>
+</tr>
+<tr>
+<td><a href="/products/framed-backlit-led-mirror">Framed Backlit LED Mirror</a></td>
+<td>Backlit</td>
+<td>24 to 54 in</td>
+<td>Rs 14,700 to Rs 41,200</td>
+</tr>
+<tr>
+<td><a href="/products/runway-led-mirror">Runway LED Mirror</a></td>
+<td>Front-lit</td>
+<td>18 × 30 to 24 × 42</td>
+<td>Rs 6,000 to Rs 10,500</td>
+</tr>
+<tr>
+<td><a href="/products/hollywood-vanity-mirror">Hollywood Vanity Mirror</a></td>
+<td>Bulbs</td>
+<td>24 × 36 to 36 × 36</td>
+<td>Rs 28,500 to Rs 35,500</td>
+</tr>
+</tbody></table>
+<h2 id="light-mirror-ideas-by-room">Light mirror ideas by room</h2>
+<h3 id="bathroom">Bathroom</h3>
+<p>Use a front-lit or dual-lit mirror with anti-fog over the basin. Cool or neutral light works for the morning, and warm light at low brightness for night visits. Read the full <a href="/guides/led-bathroom-mirror-guide">LED bathroom mirror guide</a>.</p>
+<h3 id="bedroom">Bedroom</h3>
+<p>A backlit mirror on warm light gives a soft glow that works as a night light. If you dress in front of it, choose a tall front-lit mirror on neutral light.</p>
+<h3 id="dressing-table">Dressing table</h3>
+<p>Front-lit or Hollywood mirrors give even light for makeup. Keep the light at face height when seated.</p>
+<h3 id="lounge-and-drawing-room">Lounge and drawing room</h3>
+<p>A large backlit round or irregular mirror over a console becomes the main decorative light in the evening.</p>
+<h3 id="hallway-and-entrance">Hallway and entrance</h3>
+<p>Backlit mirrors work as gentle night lights and make dark corridors feel wider.</p>
+<h3 id="salons">Salons</h3>
+<p>Front-lit or Hollywood mirrors at full brightness, on neutral light, for colour and makeup work.</p>
+<h2 id="how-the-light-affects-how-you-look">How the light affects how you look</h2>
+<ul>
+<li><strong>Light from above only:</strong> shadows under the eyes, nose and chin. Makes you look tired.</li>
+<li><strong>Light from behind you:</strong> your face is dark, a silhouette.</li>
+<li><strong>Light from the front, evenly:</strong> the most accurate and flattering.</li>
+<li><strong>Light from both sides:</strong> the makeup artist&#39;s choice, with almost no shadows.</li>
+</ul>
+<p>This is why front-lit and Hollywood mirrors are better for grooming, while backlit mirrors are better for atmosphere.</p>
+<h2 id="smart-features-on-light-mirrors">Smart features on light mirrors</h2>
+<ul>
+<li><strong>Touch sensor:</strong> tap to switch on, hold to dim, tap to change colour.</li>
+<li><strong>Memory:</strong> many mirrors remember the last brightness and colour.</li>
+<li><strong>Anti-fog:</strong> a heated pad behind the glass that keeps it clear in a steamy bathroom.</li>
+<li><strong>Bluetooth speaker:</strong> available as an add-on and charged separately.</li>
+<li><strong>Motion sensor:</strong> turns the light on when you walk in. We do not offer this on our current range.</li>
+</ul>
+<h2 id="light-mirrors-and-electricity-bills">Light mirrors and electricity bills</h2>
+<p>An LED mirror uses about as much power as one or two LED bulbs. Even if it runs for several hours a day as a night light, the effect on your bill is small. It also runs on a UPS during load-shedding, which many families find useful for early mornings and late nights.</p>
+<h2 id="how-to-compare-light-mirror-quotes">How to compare light mirror quotes</h2>
+<ol>
+<li>Is the light front-lit, backlit or both?</li>
+<li>How many light colours, and is there a dimmer?</li>
+<li>Is anti-fog included?</li>
+<li>What glass thickness and backing?</li>
+<li>What warranty on the LEDs and driver? Ours is 1 year.</li>
+<li>Can you see a video of the actual mirror switched on?</li>
+<li>What are the delivery and installation charges?</li>
+</ol>
+<h2 id="installing-a-backlit-mirror-so-the-glow-looks-even">Installing a backlit mirror so the glow looks even</h2>
+<ul>
+<li>The wall behind should be flat and smooth; bumps show in the halo.</li>
+<li>Light, matt wall paint gives the most even glow.</li>
+<li>Tiles with strong patterns break up the halo; plain tiles work better.</li>
+<li>Keep the mirror level, because an uneven gap at the wall makes the glow uneven.</li>
+<li>Hide the cable behind the mirror before fixing.</li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Buying backlit for makeup:</strong> it looks beautiful but leaves your face in shadow.</li>
+<li><strong>Buying front-lit for mood:</strong> too bright and direct for a lounge.</li>
+<li><strong>Cool white in a bedroom:</strong> feels clinical at night.</li>
+<li><strong>No dimmer:</strong> one fixed brightness never suits every time of day.</li>
+<li><strong>Ignoring the power point:</strong> visible wires spoil a backlit mirror&#39;s floating look.</li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Backlit:</strong> LEDs behind the mirror shining onto the wall.</li>
+<li><strong>Front-lit / edge-lit:</strong> LEDs shining forward through a frosted band.</li>
+<li><strong>Dual-lit:</strong> front light and backlight combined.</li>
+<li><strong>Halo:</strong> the ring of light a backlit mirror throws on the wall.</li>
+<li><strong>Colour temperature (K):</strong> 3000K warm, 4000K neutral, 6000K cool.</li>
+<li><strong>Driver:</strong> the power unit that runs the LEDs.</li>
+<li><strong>Touch sensor:</strong> the touch-sensitive spot that switches, dims and changes colour.</li>
+</ul>
+42:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$45"}}]
+46:T8c4,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a backlit mirror?","acceptedAnswer":{"@type":"Answer","text":"A mirror with an LED strip behind the glass that shines onto the wall, creating a glowing halo around the mirror."}},{"@type":"Question","name":"Is a backlit or front-lit mirror better for makeup?","acceptedAnswer":{"@type":"Answer","text":"Front-lit. The light shines straight at your face and removes shadows. Backlit light is mainly for atmosphere."}},{"@type":"Question","name":"Can I get a mirror with both front light and backlight?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dual-lit mirrors combine a front-lit band with a backlight, and suit main bathrooms."}},{"@type":"Question","name":"Which light mirror is best for a bedroom?","acceptedAnswer":{"@type":"Answer","text":"A backlit mirror on warm light makes a soft glow. Choose a tall front-lit mirror if you dress in front of it."}},{"@type":"Question","name":"Do backlit mirrors need space behind them?","acceptedAnswer":{"@type":"Answer","text":"Yes, they stand slightly off the wall so the light can spread. This is built into the mirror's frame."}},{"@type":"Question","name":"What colour light is best for a light mirror?","acceptedAnswer":{"@type":"Answer","text":"Neutral (4000K) for makeup, warm white (3000K) for evenings and bedrooms, cool white (6000K) for detail."}},{"@type":"Question","name":"Do LED light mirrors use a lot of electricity?","acceptedAnswer":{"@type":"Answer","text":"No. They use about as much as one or two LED bulbs and run on a UPS during load-shedding."}},{"@type":"Question","name":"Can the brightness be changed?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hold the touch sensor to dim or brighten, and tap to change colour on 3-in-1 models."}},{"@type":"Question","name":"How long do mirror LEDs last?","acceptedAnswer":{"@type":"Answer","text":"Good LED strips are rated for tens of thousands of hours. Our LED parts carry a 1-year warranty."}},{"@type":"Question","name":"What is the price of a light mirror in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our light mirrors start from Rs 4,500. Standard bathroom sizes cost about Rs 9,000 to Rs 26,500."}}]}43:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What is a backlit mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is a backlit mirror?"}],["$","p",null,{"children":"A mirror with an LED strip behind the glass that shines onto the wall, creating a glowing halo around the mirror."}]]}],["$","details","Is a backlit or front-lit mirror better for makeup?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is a backlit or front-lit mirror better for makeup?"}],["$","p",null,{"children":"Front-lit. The light shines straight at your face and removes shadows. Backlit light is mainly for atmosphere."}]]}],["$","details","Can I get a mirror with both front light and backlight?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can I get a mirror with both front light and backlight?"}],["$","p",null,{"children":"Yes. Dual-lit mirrors combine a front-lit band with a backlight, and suit main bathrooms."}]]}],["$","details","Which light mirror is best for a bedroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which light mirror is best for a bedroom?"}],["$","p",null,{"children":"A backlit mirror on warm light makes a soft glow. Choose a tall front-lit mirror if you dress in front of it."}]]}],["$","details","Do backlit mirrors need space behind them?",{"className":"$undefined","children":[["$","summary",null,{"children":"Do backlit mirrors need space behind them?"}],["$","p",null,{"children":"Yes, they stand slightly off the wall so the light can spread. This is built into the mirror's frame."}]]}],["$","details","What colour light is best for a light mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"What colour light is best for a light mirror?"}],["$","p",null,{"children":"Neutral (4000K) for makeup, warm white (3000K) for evenings and bedrooms, cool white (6000K) for detail."}]]}],["$","details","Do LED light mirrors use a lot of electricity?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Do LED light mirrors use a lot of electricity?"}],["$","p",null,{"children":"No. They use about as much as one or two LED bulbs and run on a UPS during load-shedding."}]]}],["$","details","Can the brightness be changed?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can the brightness be changed?"}],["$","p",null,{"children":"Yes. Hold the touch sensor to dim or brighten, and tap to change colour on 3-in-1 models."}]]}],["$","details","How long do mirror LEDs last?",{"className":"faq-extra","children":[["$","summary",null,{"children":"How long do mirror LEDs last?"}],["$","p",null,{"children":"Good LED strips are rated for tens of thousands of hours. Our LED parts carry a 1-year warranty."}]]}],["$","details","What is the price of a light mirror in Pakistan?",{"className":"faq-extra","children":[["$","summary",null,{"children":"What is the price of a light mirror in Pakistan?"}],["$","p",null,{"children":"Our light mirrors start from Rs 4,500. Standard bathroom sizes cost about Rs 9,000 to Rs 26,500."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$46"}}]]}]
+44:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}]]}]]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+47:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Backlit vs Front-Lit LED Mirror: Which Light Mirror to Buy"}],["$","meta","1",{"name":"description","content":"Backlit, front-lit, dual-lit and Hollywood light mirrors compared: light quality, best rooms, light colours, power, prices in Pakistan and how to choose."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/backlit-vs-front-lit-mirror-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Backlit vs Front-Lit LED Mirror: Which Light Mirror to Buy"}],["$","meta","8",{"property":"og:description","content":"Backlit, front-lit, dual-lit and Hollywood light mirrors compared: light quality, best rooms, light colours, power, prices in Pakistan and how to choose."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/backlit-vs-front-lit-mirror-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/framed-backlit-led-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Backlit vs Front-Lit LED Mirror: Which Light Mirror to Buy"}],["$","meta","16",{"name":"twitter:description","content":"Backlit, front-lit, dual-lit and Hollywood light mirrors compared: light quality, best rooms, light colours, power, prices in Pakistan and how to choose."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/framed-backlit-led-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L47","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

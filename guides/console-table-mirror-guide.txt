@@ -1,0 +1,510 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","console-table-mirror-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","console-table-mirror-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","console-table-mirror-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4e4,[{"@context":"https://schema.org","@type":"Article","headline":"Console table and mirror: what size to buy and how high to hang it","description":"How to pair a console table and mirror in an entrance or lounge: mirror width for every console size, hanging height, shapes, lighting and prices in Pakistan.","url":"https://glowglass.pk/guides/console-table-mirror-guide","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/semi-circle-led-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/console-table-mirror-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Console table and mirror: what size to buy and how high to hang it","item":"https://glowglass.pk/guides/console-table-mirror-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Console table and mirror: what size to buy and how high to hang it"]}],["$","h1",null,{"className":"section-title","children":"Console table and mirror: what size to buy and how high to hang it"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","20 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/semi-circle-led-mirror-sm.webp","alt":"Semi Circle LED Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Semi Circle LED Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 6,000"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/semi-circle-led-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","what-size-mirror-goes-above-a-console-table",{"children":["$","a",null,{"href":"#what-size-mirror-goes-above-a-console-table","children":"What size mirror goes above a console table?"}]}],["$","li","how-high-should-a-mirror-be-above-a-console-table",{"children":["$","a",null,{"href":"#how-high-should-a-mirror-be-above-a-console-table","children":"How high should a mirror be above a console table?"}]}],["$","li","why-a-half-circle-suits-a-console",{"children":["$","a",null,{"href":"#why-a-half-circle-suits-a-console","children":"Why a half circle suits a console"}]}],["$","li","console-mirror-designs-compared",{"children":["$","a",null,{"href":"#console-mirror-designs-compared","children":"Console mirror designs compared"}]}],["$","li","choosing-a-shape-by-the-shape-of-the-table",{"children":["$","a",null,{"href":"#choosing-a-shape-by-the-shape-of-the-table","children":"Choosing a shape by the shape of the table"}]}],["$","li","choosing-a-finish-by-the-material-of-the-table",{"children":"$L2f"}],"$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40"]}]]}],"$L41"]}]]}],"$L42","$L43"]
+2f:["$","a",null,{"href":"#choosing-a-finish-by-the-material-of-the-table","children":"Choosing a finish by the material of the table"}]
+30:["$","li","buying-a-set-or-buying-separately",{"children":["$","a",null,{"href":"#buying-a-set-or-buying-separately","children":"Buying a set or buying separately?"}]}]
+31:["$","li","where-to-put-a-console-and-mirror-in-the-entrance",{"children":["$","a",null,{"href":"#where-to-put-a-console-and-mirror-in-the-entrance","children":"Where to put a console and mirror in the entrance"}]}]
+32:["$","li","consoles-and-mirrors-in-other-rooms",{"children":["$","a",null,{"href":"#consoles-and-mirrors-in-other-rooms","children":"Consoles and mirrors in other rooms"}]}]
+33:["$","li","should-a-console-mirror-have-light",{"children":["$","a",null,{"href":"#should-a-console-mirror-have-light","children":"Should a console mirror have light?"}]}]
+34:["$","li","hiding-the-wire",{"children":["$","a",null,{"href":"#hiding-the-wire","children":"Hiding the wire"}]}]
+35:["$","li","how-to-hang-a-mirror-above-a-console-table",{"children":["$","a",null,{"href":"#how-to-hang-a-mirror-above-a-console-table","children":"How to hang a mirror above a console table"}]}]
+36:["$","li","round-arch-oval-or-rectangle-how-to-choose",{"children":["$","a",null,{"href":"#round-arch-oval-or-rectangle-how-to-choose","children":"Round, arch, oval or rectangle: how to choose"}]}]
+37:["$","li","using-two-mirrors-or-a-set",{"children":["$","a",null,{"href":"#using-two-mirrors-or-a-set","children":"Using two mirrors or a set"}]}]
+38:["$","li","styling-the-table-so-the-mirror-can-be-seen",{"children":["$","a",null,{"href":"#styling-the-table-so-the-mirror-can-be-seen","children":"Styling the table so the mirror can be seen"}]}]
+39:["$","li","small-entrances-and-flats",{"children":["$","a",null,{"href":"#small-entrances-and-flats","children":"Small entrances and flats"}]}]
+3a:["$","li","what-a-mirror-should-reflect",{"children":["$","a",null,{"href":"#what-a-mirror-should-reflect","children":"What a mirror should reflect"}]}]
+3b:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+3c:["$","li","safety-and-care",{"children":["$","a",null,{"href":"#safety-and-care","children":"Safety and care"}]}]
+3d:["$","li","console-mirror-prices-in-pakistan",{"children":["$","a",null,{"href":"#console-mirror-prices-in-pakistan","children":"Console mirror prices in Pakistan"}]}]
+3e:["$","li","measuring-checklist-before-you-order",{"children":["$","a",null,{"href":"#measuring-checklist-before-you-order","children":"Measuring checklist before you order"}]}]
+3f:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+40:["$","li","how-to-order",{"children":["$","a",null,{"href":"#how-to-order","children":"How to order"}]}]
+44:T63e3,<p>A console table and mirror is the pair most Pakistani homes put near the front door. The table takes keys, post and a vase. The mirror brings light into a part of the house that rarely has a window, and gives you a last look before you go out.</p>
+<p>The pair goes wrong in predictable ways: a mirror too small for the table, hung too high, with a lamp covering half of it. This guide gives you the width and height to aim for, the shapes that suit each kind of console, and how to fix the mirror to a brick wall. We make mirrors and not console tables, so everything here starts from the table you already have or plan to buy.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Mirror width:</strong> two-thirds to three-quarters of the console&#39;s width.</li>
+<li><strong>Gap above the table:</strong> 6 to 10 inches for most mirrors, 4 to 6 inches for a half circle with a flat base.</li>
+<li><strong>48 inch console:</strong> a mirror 32 to 36 inches wide.</li>
+<li><strong>Low ceiling or a shelf above:</strong> a half circle, which has width without much height.</li>
+<li><strong>Narrow console:</strong> a tall arch or oval.</li>
+<li><strong>Dark entrance:</strong> choose an LED mirror, and plan the wire before painting.</li>
+<li><strong>Price:</strong> half circle LED mirrors cost Rs 6,000 to Rs 12,500. Framed mirrors without light start from Rs 10,400.</li>
+</ul>
+<h2 id="what-size-mirror-goes-above-a-console-table">What size mirror goes above a console table?</h2>
+<p>Measure the table top from end to end, then multiply by 0.66 for the smallest width that looks right and 0.75 for the largest.</p>
+<table>
+<thead>
+<tr>
+<th>Console width</th>
+<th>Mirror width to aim for</th>
+<th>Standard sizes that fit</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30 inches</td>
+<td>20 to 22 inches</td>
+<td>18 inch arch or oval, or a custom width</td>
+</tr>
+<tr>
+<td>36 inches</td>
+<td>24 to 27 inches</td>
+<td>24 inch round, half circle or arch</td>
+</tr>
+<tr>
+<td>42 inches</td>
+<td>28 to 32 inches</td>
+<td>30 inch round or half circle</td>
+</tr>
+<tr>
+<td>48 inches</td>
+<td>32 to 36 inches</td>
+<td>36 inch round or half circle</td>
+</tr>
+<tr>
+<td>54 inches</td>
+<td>36 to 40 inches</td>
+<td>36 inch round, or 36 × 48 rectangle</td>
+</tr>
+<tr>
+<td>60 inches</td>
+<td>40 to 45 inches</td>
+<td>42 inch round</td>
+</tr>
+<tr>
+<td>72 inches</td>
+<td>48 to 54 inches</td>
+<td>48 inch round, or a landscape rectangle</td>
+</tr>
+</tbody></table>
+<p>A mirror the same width as the table looks heavy. A mirror wider than the table looks as if it belongs to a different piece of furniture. One that is less than half the table&#39;s width leaves two empty patches of wall that people then try to fill with small frames.</p>
+<p>The rule has one useful exception. A tall, narrow mirror can be thinner than two-thirds if it is off-centre on purpose, with a lamp or tall plant balancing the other side.</p>
+<h2 id="how-high-should-a-mirror-be-above-a-console-table">How high should a mirror be above a console table?</h2>
+<p>There are two measurements, and the mirror has to satisfy both.</p>
+<p><strong>The gap.</strong> Leave 6 to 10 inches between the table top and the bottom of the mirror. The two then read as one group, with enough room for a tray or a low bowl. A half circle has a flat base that lines up with the table edge, so it looks better closer, at 4 to 6 inches.</p>
+<p><strong>Eye level.</strong> The middle of the mirror should end up roughly 58 to 65 inches from the floor, so most adults see their face without bending or stretching.</p>
+<p>Console tables are usually somewhere around 30 to 34 inches high. This is how it works out with a 32 inch table and an 8 inch gap, which puts the bottom edge 40 inches from the floor:</p>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Bottom edge</th>
+<th>Middle</th>
+<th>Top edge</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>30 inch round</td>
+<td>40 in</td>
+<td>55 in</td>
+<td>70 in</td>
+</tr>
+<tr>
+<td>36 inch round</td>
+<td>40 in</td>
+<td>58 in</td>
+<td>76 in</td>
+</tr>
+<tr>
+<td>24 × 42 inch arch or oval</td>
+<td>40 in</td>
+<td>61 in</td>
+<td>82 in</td>
+</tr>
+<tr>
+<td>30 × 48 inch, portrait</td>
+<td>40 in</td>
+<td>64 in</td>
+<td>88 in</td>
+</tr>
+</tbody></table>
+<p>The 30 inch round ends up a little low for tall people. If that is your size, use a 10 inch gap, or choose a taller shape. In a tall family, the 24 × 42 or 30 × 48 sizes are more comfortable.</p>
+<p>Your own table may be lower or higher, so measure it. Add the gap, then half the mirror&#39;s height, and you have the height of the middle.</p>
+<h2 id="why-a-half-circle-suits-a-console">Why a half circle suits a console</h2>
+<p>Most mirrors float above a console. A half circle sits on it. The <a href="/products/semi-circle-led-mirror">Semi Circle LED Mirror</a> has a straight base that runs parallel to the table top, and a curve above, so the two pieces look planned together even when they were bought separately.</p>
+<table>
+<thead>
+<tr>
+<th>Detail</th>
+<th>Semi Circle LED Mirror</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Widths</td>
+<td>24, 30 and 36 inches across the base</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>Rs 6,000, Rs 8,500 and Rs 12,500</td>
+</tr>
+<tr>
+<td>Light</td>
+<td>LED along the curve, in white, golden, or warm white and golden</td>
+</tr>
+<tr>
+<td>Glass</td>
+<td>5 mm silver-backed</td>
+</tr>
+<tr>
+<td>Fixing</td>
+<td>Wall-mounted</td>
+</tr>
+<tr>
+<td>Option</td>
+<td>Bluetooth speaker, charged separately</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>Needs a power point or a wire behind it</td>
+</tr>
+</tbody></table>
+<p>It earns its place in these spots:</p>
+<ul>
+<li>Under a staircase, where the ceiling slopes and a round mirror would hit it.</li>
+<li>Below a wall clock, a framed calligraphy piece or a high window.</li>
+<li>In an entrance with a low false ceiling.</li>
+<li>Above a wide, low sideboard, where you want width and not height.</li>
+</ul>
+<p>It is the wrong mirror if you want to check your whole outfit. For that, hang a full length mirror on a side wall and let the console mirror handle your face and collar.</p>
+<p>Larger half circles can be made to order. When you ask for a price, ask us to confirm the finished height as well as the width, because you need both to mark the wall.</p>
+<h2 id="console-mirror-designs-compared">Console mirror designs compared</h2>
+<table>
+<thead>
+<tr>
+<th>Design</th>
+<th>Looks like</th>
+<th>Best console</th>
+<th>Light</th>
+<th>Sizes and price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/semi-circle-led-mirror">Semi Circle LED</a></td>
+<td>Sunrise resting on the table</td>
+<td>Slim modern, 36 to 54 inches</td>
+<td>Along the curve</td>
+<td>24 to 36 in, Rs 6,000 to Rs 12,500</td>
+</tr>
+<tr>
+<td><a href="/products/round-framed-mirror">Round Framed</a></td>
+<td>Metal ring</td>
+<td>Wood or metal, 36 to 54 inches</td>
+<td>None</td>
+<td>24 to 36 in, Rs 10,400 to Rs 15,600</td>
+</tr>
+<tr>
+<td><a href="/products/halo-round-led-mirror">Halo Round LED</a></td>
+<td>Glowing circle</td>
+<td>Floating or minimal console</td>
+<td>Backlight</td>
+<td>24 to 60 in, Rs 8,499 to Rs 32,499</td>
+</tr>
+<tr>
+<td><a href="/products/arch-window-framed-mirror">Arch Window Framed</a></td>
+<td>Small window</td>
+<td>Narrow console, classic homes</td>
+<td>None</td>
+<td>18 × 30 to 24 × 42, Rs 10,400 to Rs 14,300</td>
+</tr>
+<tr>
+<td><a href="/products/oval-framed-mirror">Oval Framed</a></td>
+<td>Soft classic portrait</td>
+<td>Carved or curved-leg table</td>
+<td>None</td>
+<td>18 × 30 to 24 × 42, Rs 10,400 to Rs 14,300</td>
+</tr>
+<tr>
+<td><a href="/products/framed-rectangle-mirror">Framed Rectangle</a></td>
+<td>Formal, straight</td>
+<td>Long console or sideboard</td>
+<td>None</td>
+<td>24 × 36 to 36 × 60, Rs 18,500 to Rs 32,500</td>
+</tr>
+<tr>
+<td><a href="/products/half-moon-led-mirror">Half Moon LED</a></td>
+<td>Tall lit doorway</td>
+<td>Grand entrance, high ceiling</td>
+<td>Backlight</td>
+<td>30 × 48 to 36 × 72, Rs 20,000 to Rs 32,000</td>
+</tr>
+<tr>
+<td><a href="/products/circle-decor-mirror-set">Circle Decor Set</a></td>
+<td>Cluster of small circles</td>
+<td>Any, as decoration</td>
+<td>None</td>
+<td>2 to 9 pieces, Rs 2,199 to Rs 8,000</td>
+</tr>
+</tbody></table>
+<p>You can see all of them together on the <a href="/collections/console-table-mirrors">console table mirrors</a> page.</p>
+<h2 id="choosing-a-shape-by-the-shape-of-the-table">Choosing a shape by the shape of the table</h2>
+<p>Contrast usually works better than repetition. A rectangular table under a rectangular mirror can look stiff, while a curve above a straight edge feels relaxed.</p>
+<ul>
+<li><strong>Straight rectangular console:</strong> round, half circle or arch.</li>
+<li><strong>Half-round (demilune) console:</strong> a rectangle, oval or arch. A half circle above a half-round table looks like a circle cut in two, which is either charming or odd depending on the room. Test it with paper first.</li>
+<li><strong>Console with curved or carved legs:</strong> oval, or a framed arch.</li>
+<li><strong>Floating shelf console:</strong> a backlit round. Both seem to hover.</li>
+<li><strong>Glass-topped console:</strong> a framed mirror. Glass on glass needs a firm outline somewhere.</li>
+<li><strong>Long, low sideboard:</strong> a landscape rectangle or a wide half circle.</li>
+</ul>
+<h2 id="choosing-a-finish-by-the-material-of-the-table">Choosing a finish by the material of the table</h2>
+<table>
+<thead>
+<tr>
+<th>Console material</th>
+<th>Mirror finish that works</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sheesham or dark carved wood</td>
+<td>Gold or champagne frame</td>
+</tr>
+<tr>
+<td>Light wood or cane</td>
+<td>Black frame, or frameless with warm light</td>
+</tr>
+<tr>
+<td>Black metal</td>
+<td>Black frame, or frameless LED</td>
+</tr>
+<tr>
+<td>Gold metal with marble top</td>
+<td>Gold frame</td>
+</tr>
+<tr>
+<td>White or painted</td>
+<td>Rose gold, silver or frameless</td>
+</tr>
+<tr>
+<td>Mirrored console</td>
+<td>Frameless, or a plain round. Avoid a busy frame</td>
+</tr>
+<tr>
+<td>Concrete or stone</td>
+<td>Frameless backlit</td>
+</tr>
+</tbody></table>
+<p>Wooden console tables with a matching wooden mirror are sold as sets, and they suit a traditional drawing room. When you buy the two separately, do not try to match the wood. Two slightly different browns side by side look like a mistake. A metal frame that picks up the table&#39;s handles or lamp base is safer. Our <a href="/guides/mirror-frame-design-guide">mirror frame design guide</a> covers colours in more detail.</p>
+<h2 id="buying-a-set-or-buying-separately">Buying a set or buying separately?</h2>
+<p>A ready-made set saves a decision, and the sizes are meant to go together. Buying separately costs you ten minutes with a measuring tape and gives you more:</p>
+<ul>
+<li>The mirror can be sized to your wall and not to a showroom.</li>
+<li>You can keep a family table you already own.</li>
+<li>You can add LED light, which most furniture sets do not have.</li>
+<li>If one piece is damaged, you replace only that one.</li>
+</ul>
+<p>Check the glass on any set before paying. Furniture makers choose the mirror last, and thin glass in a large frame can distort your reflection. The <a href="/guides/mirror-thickness-guide">mirror thickness guide</a> shows how to check.</p>
+<h2 id="where-to-put-a-console-and-mirror-in-the-entrance">Where to put a console and mirror in the entrance</h2>
+<p>The entrance is the commonest place for the pair, so it helps to walk through your own front door and look.</p>
+<p><strong>On the side wall.</strong> This is the most practical position. You pass it on the way out, and the mirror reflects the opposite wall, not the street. It also avoids the door opening into the table.</p>
+<p><strong>On the wall facing the door.</strong> It looks impressive and brings the most light in, but visitors see themselves the moment the door opens. Some families avoid it for reasons of belief or privacy. If you are unsure, use the side wall.</p>
+<p><strong>At the end of a corridor.</strong> The mirror makes the corridor look longer. Check what it reflects first, because it will double whatever sits at the other end.</p>
+<p><strong>Under the stairs.</strong> A slim console with a half circle uses a corner that otherwise collects shoes.</p>
+<p>Leave enough space to walk past. In a narrow corridor, choose the shallowest table that will hold what you need, and remember that two people carrying shopping have to get by. A floating shelf 8 to 10 inches deep often does the same job as a full table.</p>
+<h2 id="consoles-and-mirrors-in-other-rooms">Consoles and mirrors in other rooms</h2>
+<h3 id="living-room-and-lounge">Living room and lounge</h3>
+<p>A console behind the sofa or on an empty side wall gives lamps a home. A round or arch mirror above it breaks up the straight lines of the sofa and the TV unit. Keep it off the wall facing the television, or you will see the screen twice.</p>
+<h3 id="drawing-room">Drawing room</h3>
+<p>Formal rooms suit a larger mirror with a frame. A gold oval or a framed rectangle above a carved console fits with classic sofas. If there is a chandelier, place the mirror where it catches it.</p>
+<h3 id="dining-room">Dining room</h3>
+<p>A sideboard holds crockery, and the mirror above it doubles the light over the table. A landscape rectangle follows the line of the furniture.</p>
+<h3 id="bedroom">Bedroom</h3>
+<p>A console 48 inches wide can work as a slim dressing table when there is no space for a proper one. In that case you sit in front of it, so the mirror has to hang lower. Use the heights in our <a href="/guides/dressing-table-wall-mirror-guide">dressing table wall mirror guide</a> instead of the ones on this page.</p>
+<h3 id="landing-and-corridor">Landing and corridor</h3>
+<p>The wall at the top of the stairs is often bare. A narrow table and a tall arch fill it without blocking the way.</p>
+<h2 id="should-a-console-mirror-have-light">Should a console mirror have light?</h2>
+<p>Lights are worth paying for in an entrance more than in most rooms, because few entrances have a window.</p>
+<p><strong>Choose LED when:</strong></p>
+<ul>
+<li>There is no daylight in the entrance.</li>
+<li>You want a soft light on in the evening without switching on the main fitting.</li>
+<li>You want the mirror to be noticed from the gate or the lounge.</li>
+</ul>
+<p><strong>Choose an unlit framed mirror when:</strong></p>
+<ul>
+<li>There is already a good pendant or a pair of wall lights.</li>
+<li>There is no power point and the wall is finished.</li>
+<li>The mirror is mainly decoration.</li>
+</ul>
+<p>For light colour, golden and warm tones suit wood, brass and cream walls. White looks cleaner in a modern grey and white entrance. The Semi Circle is also made with a mix of warm white and golden.</p>
+<p>If you use a lamp on the table as well, choose a shade that hides the bulb. A bare bulb next to a mirror is seen twice.</p>
+<h2 id="hiding-the-wire">Hiding the wire</h2>
+<p>A cable hanging behind a console is easy to hide, which makes this one of the simpler places to fit an LED mirror. You have three options:</p>
+<ol>
+<li><strong>A wire behind the mirror.</strong> The neatest result. An electrician brings a wire out of the wall at the mirror&#39;s position, linked to a wall switch. Do this before painting.</li>
+<li><strong>A socket behind the table.</strong> The cable drops from the mirror to a socket hidden by the console. A slim white conduit along the wall makes it tidy.</li>
+<li><strong>A socket beside the table.</strong> This works, but run the cable along the skirting so nobody trips over it.</li>
+</ol>
+<p>In an entrance, a wall switch by the door is more convenient than reaching over the table. If load-shedding leaves your entrance dark, ask the electrician to put that point on the UPS circuit. An LED mirror draws little power.</p>
+<h2 id="how-to-hang-a-mirror-above-a-console-table">How to hang a mirror above a console table</h2>
+<p>Most walls in Pakistan are plastered brick, which holds a mirror well when the screw reaches the brick.</p>
+<ol>
+<li><strong>Put the table in place first.</strong> Mark its centre on the wall with a pencil or masking tape.</li>
+<li><strong>Mark the bottom of the mirror.</strong> Measure up from the table top: 4 to 6 inches for a half circle, 6 to 10 for other shapes.</li>
+<li><strong>Make a paper template.</strong> Trace the mirror on newspaper, mark the hanging points on it and tape it to the wall. Step back to the door and look.</li>
+<li><strong>Check for hidden wires and pipes.</strong> Cables usually run straight up or down from switches and sockets, so avoid drilling directly above one.</li>
+<li><strong>Drill through the plaster into the brick.</strong> Use a masonry bit that matches your rawl plugs. If the dust changes from white to red, you have reached brick.</li>
+<li><strong>Push the rawl plugs in flush</strong> and drive the screws, leaving the heads out as far as the hanger needs.</li>
+<li><strong>Move the table away and hang the mirror with two people.</strong> Reaching over a table with a sheet of glass is how mirrors get dropped.</li>
+<li><strong>Check the level.</strong> A flat base above a flat table shows the smallest tilt. Measure the gap at both ends and adjust until the two match.</li>
+<li><strong>Connect the light</strong> with the power off at the main board.</li>
+</ol>
+<p>On a gypsum partition, rawl plugs alone are not enough. Use cavity anchors or fix into a stud.</p>
+<p>Every mirror comes with wall fixings and a fitting guide. In other cities, we can talk your carpenter or electrician through it on a WhatsApp video call.</p>
+<h2 id="round-arch-oval-or-rectangle-how-to-choose">Round, arch, oval or rectangle: how to choose</h2>
+<p>Start from the space above the table and not from a photo.</p>
+<ul>
+<li>Measure from the table top to the ceiling, false ceiling or cornice. If it is less than about 45 inches, a half circle or a small round leaves some wall showing above.</li>
+<li>If it is more than 60 inches, a tall arch or portrait rectangle stops the wall from looking empty.</li>
+<li>If the table is against a wall with a door or window beside it, line up the top of the mirror with the top of the door frame where you can. A shared line makes the wall look planned.</li>
+<li>If the wall has panelling, keep the mirror inside one panel.</li>
+</ul>
+<p>For full detail on two of these shapes, see the <a href="/guides/round-led-mirror-buying-guide">round LED mirror buying guide</a> and the <a href="/guides/arch-mirror-guide">arch mirror guide</a>.</p>
+<h2 id="using-two-mirrors-or-a-set">Using two mirrors or a set</h2>
+<p>One mirror is the usual choice, but a long console can take more.</p>
+<p><strong>A pair.</strong> Two arches or two ovals side by side suit a console of 60 inches or more. Keep 4 to 8 inches between them and treat the pair as one shape when you measure the width.</p>
+<p><strong>A cluster.</strong> Small round or rhombus mirrors can spread over the wall. They start from Rs 2,199 for a set of two. They are decoration, and you will not be able to check your dupatta in them.</p>
+<p><strong>One mirror and art.</strong> Hang the mirror off-centre above one end and a framed print above the other. It takes more trial and error than a centred mirror.</p>
+<h2 id="styling-the-table-so-the-mirror-can-be-seen">Styling the table so the mirror can be seen</h2>
+<ul>
+<li>Keep the tallest item to one side, so it overlaps the edge of the mirror and not the middle.</li>
+<li>Use odd numbers: a lamp, a bowl and a plant.</li>
+<li>Put a tray or bowl where your hand lands when you walk in. Keys then stop collecting in five places.</li>
+<li>Leave about a third of the table empty.</li>
+<li>A vase with tall stems should be lower than the middle of the mirror, or placed beside it.</li>
+<li>Use a basket or two small stools under the table to fill the gap and hide shoes.</li>
+</ul>
+<p>For Eid or a wedding in the house, change the flowers and the tray and leave the rest. The mirror doubles candles and fairy lights, so you need fewer of them.</p>
+<h2 id="small-entrances-and-flats">Small entrances and flats</h2>
+<p>In a flat, the front door often opens straight into the lounge. A console and mirror can mark out an entrance without building a wall.</p>
+<ul>
+<li>Use a wall-mounted shelf instead of a table with legs. The floor stays clear and the space looks larger.</li>
+<li>Choose a 24 inch half circle or an 18 × 36 inch arch.</li>
+<li>Place it beside the door on the handle side, so the door does not cover it when open.</li>
+<li>Choose light over ornament. One lit mirror does the work of a mirror and a lamp.</li>
+</ul>
+<p>If you have no space for even a shelf, the <a href="/products/led-mirror-with-shelf">LED Mirror with Shelf</a> has a slim shelf attached along the bottom edge, which holds keys and a phone.</p>
+<h2 id="what-a-mirror-should-reflect">What a mirror should reflect</h2>
+<p>A mirror repeats whatever faces it, so check this before you drill. Hold a small mirror at the planned height, or use your phone&#39;s camera on selfie mode.</p>
+<p>Good things to reflect: a window, a plant, a painting, a tidy lounge, a chandelier.</p>
+<p>Things to avoid: the washroom door, a shoe rack, a tangle of TV wires, the kitchen sink, or a very bright bulb at eye level.</p>
+<p>If you can see straight into a bedroom through the mirror when the door is open, move it along the wall by a foot or turn to a smaller size.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Sizing to the wall and ignoring the table.</strong> The mirror belongs to the furniture below it.</li>
+<li><strong>Hanging it at picture height.</strong> A big gap makes the two pieces look unrelated.</li>
+<li><strong>A mirror with a fussy frame above a carved table.</strong> Let one of them be the decorated one.</li>
+<li><strong>Leaning a large mirror on the table top.</strong> It can slide on polished wood, and children pull at things on tables. Fix it to the wall.</li>
+<li><strong>Deciding about LED after painting.</strong> The wire has to come first.</li>
+<li><strong>A lamp in the dead centre.</strong> It hides the part of the mirror you need.</li>
+<li><strong>Placing it where the door hits the table.</strong> Open the door fully and measure.</li>
+</ol>
+<h2 id="safety-and-care">Safety and care</h2>
+<ul>
+<li>Check that the screws are in brick and not only in plaster, especially near a front door that slams.</li>
+<li>If small children can climb on the table, move anything they could use as a step.</li>
+<li>Dust the top edge of the mirror when you dust the table. Dust settles there and shows against a backlit wall.</li>
+<li>Spray glass cleaner on a microfibre cloth and not on the mirror, to keep it off the furniture and away from the LED.</li>
+<li>Switch the light off before cleaning.</li>
+</ul>
+<h2 id="console-mirror-prices-in-pakistan">Console mirror prices in Pakistan</h2>
+<table>
+<thead>
+<tr>
+<th>Budget</th>
+<th>What you can buy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Under Rs 6,000</td>
+<td>A decorative set of 2, 4 or 6 small mirrors, Rs 2,199 to Rs 5,499</td>
+</tr>
+<tr>
+<td>Rs 6,000 to Rs 10,000</td>
+<td>Semi Circle LED at 24 or 30 inches, or a 24 inch Halo Round LED at Rs 8,499</td>
+</tr>
+<tr>
+<td>Rs 10,000 to Rs 15,000</td>
+<td>Semi Circle LED at 36 inches, framed arches and ovals, or a round framed mirror up to 30 inches</td>
+</tr>
+<tr>
+<td>Rs 15,000 to Rs 25,000</td>
+<td>Round framed at 36 inches, Halo Round LED from 36 to 48 inches, or a framed rectangle up to 30 × 48</td>
+</tr>
+<tr>
+<td>Over Rs 25,000</td>
+<td>Large framed rectangles, and the tallest Half Moon LED arches</td>
+</tr>
+</tbody></table>
+<p>A Bluetooth speaker or any other extra is charged separately and confirmed in your quote. If your console is an unusual width, ask for a <a href="/custom-size">custom size</a>.</p>
+<h2 id="measuring-checklist-before-you-order">Measuring checklist before you order</h2>
+<p>Write down these seven things, and you will have everything we need:</p>
+<ol>
+<li>Console width, and its height from the floor.</li>
+<li>Height from the table top to the ceiling or false ceiling.</li>
+<li>Distance to the nearest door, window or switch on each side.</li>
+<li>The height of the tallest lamp or vase you plan to keep there.</li>
+<li>Whether a power point or wire is available, and where.</li>
+<li>The wall type: brick, concrete or board.</li>
+<li>One photo taken straight on, and one from the front door.</li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Console table:</strong> a narrow table made to stand against a wall.</li>
+<li><strong>Demilune:</strong> a console with a half-round top.</li>
+<li><strong>Sideboard:</strong> a longer, lower cabinet, usually in a dining room.</li>
+<li><strong>Half circle mirror:</strong> a mirror with a flat base and a curved top, wider than it is tall.</li>
+<li><strong>Foyer:</strong> the entrance area just inside the front door.</li>
+<li><strong>Rawl plug:</strong> a plastic plug that grips the screw inside a drilled hole.</li>
+</ul>
+<h2 id="how-to-order">How to order</h2>
+<p>Send the photo and measurements on WhatsApp and tell us whether you want light. We confirm the size, finish and price in writing. Payment is made in full in advance, and the mirror is made to order in about 7 days.</p>
+<p>We deliver in Lahore, and send mirrors to other cities by insured courier. Charges are confirmed in your quote, and a mirror broken in delivery is remade at no cost. Installation is not included in the price, and we discuss it after you order, once the mirror is ready to deliver. LED parts have a 1-year warranty.</p>
+41:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$44"}}]
+42:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What size mirror should go above a console table?",{"className":"$undefined","children":[["$","summary",null,{"children":"What size mirror should go above a console table?"}],["$","p",null,{"children":"Aim for two-thirds to three-quarters of the table's width. For a 48 inch console, that is a mirror 32 to 36 inches wide."}]]}],["$","details","How high should a mirror be above a console table?",{"className":"$undefined","children":[["$","summary",null,{"children":"How high should a mirror be above a console table?"}],["$","p",null,{"children":"Leave 6 to 10 inches between the table top and the bottom of the mirror. A half circle with a flat base looks better at 4 to 6 inches."}]]}],["$","details","Which mirror shape is best for a console table?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which mirror shape is best for a console table?"}],["$","p",null,{"children":"Round, half circle and arch shapes soften a straight table. Ovals suit carved or curved-leg consoles, and a landscape rectangle suits a long sideboard."}]]}],["$","details","Can the mirror be wider than the console?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can the mirror be wider than the console?"}],["$","p",null,{"children":"It is better not to. A mirror wider than the table looks top-heavy, so keep it at least a few inches narrower on each side."}]]}],["$","details","Where should a console table and mirror go in an entrance?",{"className":"$undefined","children":[["$","summary",null,{"children":"Where should a console table and mirror go in an entrance?"}],["$","p",null,{"children":"A side wall close to the door is the most practical place. You use it on the way out, and the door does not open into the table."}]]}],["$","details","Is it all right to have a mirror facing the front door?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is it all right to have a mirror facing the front door?"}],["$","p",null,{"children":"It is a personal choice. It brings in light, but some families prefer a side wall for privacy or because of their beliefs."}]]}],["$","details","Do you sell console tables?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Do you sell console tables?"}],["$","p",null,{"children":"No, we make mirrors only. Send us the width and height of your table, and we will suggest a mirror to match."}]]}],["$","details","What does a console mirror cost in Pakistan?",{"className":"faq-extra","children":[["$","summary",null,{"children":"What does a console mirror cost in Pakistan?"}],["$","p",null,{"children":"Our Semi Circle LED Mirror costs Rs 6,000 to Rs 12,500. Framed mirrors without light start from Rs 10,400, and small decorative sets from Rs 2,199."}]]}],["$","details","Does a console mirror with lights need a socket?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Does a console mirror with lights need a socket?"}],["$","p",null,{"children":"Yes. It needs a socket or a wire behind the mirror. The console can hide a socket and the cable if the wall is already finished."}]]}],["$","details","Can I lean a mirror on a console table instead of hanging it?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can I lean a mirror on a console table instead of hanging it?"}],["$","p",null,{"children":"Only a small one, and not in a home with children. A wall-fixed mirror cannot slide off a polished table top."}]]}]]}],"$L45"]}],"$L46"]}]
+43:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}]]}]]}]
+45:["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]
+47:Ta1a,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What size mirror should go above a console table?","acceptedAnswer":{"@type":"Answer","text":"Aim for two-thirds to three-quarters of the table's width. For a 48 inch console, that is a mirror 32 to 36 inches wide."}},{"@type":"Question","name":"How high should a mirror be above a console table?","acceptedAnswer":{"@type":"Answer","text":"Leave 6 to 10 inches between the table top and the bottom of the mirror. A half circle with a flat base looks better at 4 to 6 inches."}},{"@type":"Question","name":"Which mirror shape is best for a console table?","acceptedAnswer":{"@type":"Answer","text":"Round, half circle and arch shapes soften a straight table. Ovals suit carved or curved-leg consoles, and a landscape rectangle suits a long sideboard."}},{"@type":"Question","name":"Can the mirror be wider than the console?","acceptedAnswer":{"@type":"Answer","text":"It is better not to. A mirror wider than the table looks top-heavy, so keep it at least a few inches narrower on each side."}},{"@type":"Question","name":"Where should a console table and mirror go in an entrance?","acceptedAnswer":{"@type":"Answer","text":"A side wall close to the door is the most practical place. You use it on the way out, and the door does not open into the table."}},{"@type":"Question","name":"Is it all right to have a mirror facing the front door?","acceptedAnswer":{"@type":"Answer","text":"It is a personal choice. It brings in light, but some families prefer a side wall for privacy or because of their beliefs."}},{"@type":"Question","name":"Do you sell console tables?","acceptedAnswer":{"@type":"Answer","text":"No, we make mirrors only. Send us the width and height of your table, and we will suggest a mirror to match."}},{"@type":"Question","name":"What does a console mirror cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our Semi Circle LED Mirror costs Rs 6,000 to Rs 12,500. Framed mirrors without light start from Rs 10,400, and small decorative sets from Rs 2,199."}},{"@type":"Question","name":"Does a console mirror with lights need a socket?","acceptedAnswer":{"@type":"Answer","text":"Yes. It needs a socket or a wire behind the mirror. The console can hide a socket and the cable if the wall is already finished."}},{"@type":"Question","name":"Can I lean a mirror on a console table instead of hanging it?","acceptedAnswer":{"@type":"Answer","text":"Only a small one, and not in a home with children. A wall-fixed mirror cannot slide off a polished table top."}}]}46:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$47"}}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+48:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Console Table and Mirror Guide: Size, Height & Designs"}],["$","meta","1",{"name":"description","content":"How to pair a console table and mirror in an entrance or lounge: mirror width for every console size, hanging height, shapes, lighting and prices in Pakistan."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/console-table-mirror-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Console Table and Mirror Guide: Size, Height & Designs"}],["$","meta","8",{"property":"og:description","content":"How to pair a console table and mirror in an entrance or lounge: mirror width for every console size, hanging height, shapes, lighting and prices in Pakistan."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/console-table-mirror-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/semi-circle-led-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Console Table and Mirror Guide: Size, Height & Designs"}],["$","meta","16",{"name":"twitter:description","content":"How to pair a console table and mirror in an entrance or lounge: mirror width for every console size, hanging height, shapes, lighting and prices in Pakistan."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/semi-circle-led-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L48","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

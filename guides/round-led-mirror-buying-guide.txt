@@ -1,0 +1,373 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","round-led-mirror-buying-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","round-led-mirror-buying-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","round-led-mirror-buying-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4d6,[{"@context":"https://schema.org","@type":"Article","headline":"Round LED mirror buying guide: size, price and hanging","description":"How to pick the right round mirror size for your basin or dressing table, what a round LED mirror costs in Pakistan, and how to hang one safely on a brick wall.","url":"https://glowglass.pk/guides/round-led-mirror-buying-guide","datePublished":"2026-12-07","dateModified":"2026-12-07","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/halo-round-led-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/round-led-mirror-buying-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Round LED mirror buying guide: size, price and hanging","item":"https://glowglass.pk/guides/round-led-mirror-buying-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Round LED mirror buying guide: size, price and hanging"]}],["$","h1",null,{"className":"section-title","children":"Round LED mirror buying guide: size, price and hanging"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","7 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/halo-round-led-mirror-sm.webp","alt":"Halo Round LED Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Halo Round LED Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 8,499"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/halo-round-led-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","why-people-choose-a-round-mirror",{"children":["$","a",null,{"href":"#why-people-choose-a-round-mirror","children":"Why people choose a round mirror"}]}],["$","li","what-size-round-mirror-should-you-buy",{"children":["$","a",null,{"href":"#what-size-round-mirror-should-you-buy","children":"What size round mirror should you buy?"}]}],["$","li","round-led-mirror-price-in-pakistan",{"children":["$","a",null,{"href":"#round-led-mirror-price-in-pakistan","children":"Round LED mirror price in Pakistan"}]}],["$","li","backlit-or-front-lit",{"children":["$","a",null,{"href":"#backlit-or-front-lit","children":"Backlit or front-lit?"}]}],["$","li","choosing-the-light-colour",{"children":["$","a",null,{"href":"#choosing-the-light-colour","children":"Choosing the light colour"}]}],["$","li","where-a-round-mirror-works-best-and-where-it-doesn-t",{"children":["$","a",null,{"href":"#where-a-round-mirror-works-best-and-where-it-doesn-t","children":"Where a round mirror works best (and where it doesn't)"}]}],["$","li","how-to-hang-a-round-mirror",{"children":["$","a",null,{"href":"#how-to-hang-a-round-mirror","children":"How to hang a round mirror"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42"]}]]}],"$L43"]}]]}],"$L44","$L45"]
+2f:["$","li","are-round-mirrors-still-in-style",{"children":["$","a",null,{"href":"#are-round-mirrors-still-in-style","children":"Are round mirrors still in style?"}]}]
+30:["$","li","round-mirror-price-list",{"children":["$","a",null,{"href":"#round-mirror-price-list","children":"Round mirror price list"}]}]
+31:["$","li","round-mirror-sizes-by-location",{"children":["$","a",null,{"href":"#round-mirror-sizes-by-location","children":"Round mirror sizes by location"}]}]
+32:["$","li","round-mirror-styles",{"children":["$","a",null,{"href":"#round-mirror-styles","children":"Round mirror styles"}]}]
+33:["$","li","round-vs-oval-vs-rectangle",{"children":["$","a",null,{"href":"#round-vs-oval-vs-rectangle","children":"Round vs oval vs rectangle"}]}]
+34:["$","li","round-mirrors-for-twin-basins",{"children":["$","a",null,{"href":"#round-mirrors-for-twin-basins","children":"Round mirrors for twin basins"}]}]
+35:["$","li","lighting-a-round-mirror",{"children":["$","a",null,{"href":"#lighting-a-round-mirror","children":"Lighting a round mirror"}]}]
+36:["$","li","hanging-a-round-mirror-straight",{"children":["$","a",null,{"href":"#hanging-a-round-mirror-straight","children":"Hanging a round mirror straight"}]}]
+37:["$","li","which-round-mirror-should-you-buy",{"children":["$","a",null,{"href":"#which-round-mirror-should-you-buy","children":"Which round mirror should you buy?"}]}]
+38:["$","li","round-mirror-design-ideas-by-room",{"children":["$","a",null,{"href":"#round-mirror-design-ideas-by-room","children":"Round mirror design ideas by room"}]}]
+39:["$","li","round-mirror-trends-in-pakistan",{"children":["$","a",null,{"href":"#round-mirror-trends-in-pakistan","children":"Round mirror trends in Pakistan"}]}]
+3a:["$","li","how-round-mirrors-are-measured",{"children":["$","a",null,{"href":"#how-round-mirrors-are-measured","children":"How round mirrors are measured"}]}]
+3b:["$","li","round-mirror-placement-rules",{"children":["$","a",null,{"href":"#round-mirror-placement-rules","children":"Round mirror placement rules"}]}]
+3c:["$","li","round-mirrors-in-small-bathrooms",{"children":["$","a",null,{"href":"#round-mirrors-in-small-bathrooms","children":"Round mirrors in small bathrooms"}]}]
+3d:["$","li","round-mirror-buying-checklist",{"children":["$","a",null,{"href":"#round-mirror-buying-checklist","children":"Round mirror buying checklist"}]}]
+3e:["$","li","round-mirror-care",{"children":["$","a",null,{"href":"#round-mirror-care","children":"Round mirror care"}]}]
+3f:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+40:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+41:["$","li","caring-for-an-led-mirror",{"children":["$","a",null,{"href":"#caring-for-an-led-mirror","children":"Caring for an LED mirror"}]}]
+42:["$","li","ready-to-order",{"children":["$","a",null,{"href":"#ready-to-order","children":"Ready to order?"}]}]
+46:T472d,<p>A round mirror is the easiest way to soften a room. Bathrooms in Pakistan are mostly straight lines: square tiles, a rectangular vanity, a boxy geyser pipe running up the corner. Put a circle on that wall and the whole space relaxes. Add a light behind the glass and it becomes the thing people notice first when they walk in.</p>
+<p>This guide covers what we tell customers who call us about round mirrors: which size to get, what you will pay, where a round LED mirror works and where it doesn&#39;t, and how to hang one so it stays put.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Most popular size:</strong> 24 to 30 inches over a single basin.</li>
+<li><strong>Light:</strong> backlit for a halo, front-lit for face light.</li>
+<li><strong>Price:</strong> our round LED mirrors start from Rs 7,750; framed round mirrors from Rs 10,400.</li>
+<li><strong>Best rooms:</strong> bathrooms, entrances and over console tables.</li>
+</ul>
+<h2 id="why-people-choose-a-round-mirror">Why people choose a round mirror</h2>
+<p>Most of our round mirror orders are for three places. The first is the bathroom, above a single wash basin. The second is the dressing table, where a round dressing table mirror is now more popular than the old tall rectangle. The third is the entrance or lounge, where a big round wall mirror above a console makes a small hallway feel wider.</p>
+<p>The appeal is simple. A circle has no corners to line up with the tiles, so it forgives walls that are slightly out of square, which is most walls. It also looks good from any angle, so you don&#39;t need to centre it perfectly above a basin that was fitted a little to one side.</p>
+<h2 id="what-size-round-mirror-should-you-buy">What size round mirror should you buy?</h2>
+<p>Size by diameter, and size against what sits under the mirror. The rule we use in the workshop: the mirror should be narrower than the vanity or table below it, by a few inches on each side.</p>
+<table>
+<thead>
+<tr>
+<th>What&#39;s below the mirror</th>
+<th>Good diameter</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small basin or 24-inch vanity</td>
+<td>24 inches</td>
+</tr>
+<tr>
+<td>30 to 36-inch vanity</td>
+<td>30 inches</td>
+</tr>
+<tr>
+<td>36 to 48-inch vanity or dressing table</td>
+<td>36 inches</td>
+</tr>
+<tr>
+<td>Console table or entrance wall</td>
+<td>42 to 48 inches</td>
+</tr>
+<tr>
+<td>Large empty wall, lounge or stairwell</td>
+<td>54 to 60 inches</td>
+</tr>
+</tbody></table>
+<p>So if you are asking what size round mirror suits a 36-inch vanity, the answer is usually 30 inches. A 36-inch mirror over a 36-inch vanity can work too, but it looks heavy unless the wall above is tall.</p>
+<p>Measure the wall as well, not only the basin. You want at least 4 to 5 inches of clear wall above the mirror and a gap from any light fitting or shelf. If your space falls between our standard sizes, we cut any diameter.</p>
+<h2 id="round-led-mirror-price-in-pakistan">Round LED mirror price in Pakistan</h2>
+<p>A round LED mirror costs more than plain glass because of the LED ring, the driver and the touch sensor fitted behind it. Our <a href="/products/halo-round-led-mirror">Halo Round LED Mirror</a> starts at Rs 8,499 for a 24-inch diameter and goes up to Rs 32,499 for 60 inches.</p>
+<p>What pushes the price up:</p>
+<ul>
+<li><strong>Diameter.</strong> This is the biggest factor. A 60-inch circle uses far more glass and LED strip than a 24-inch one.</li>
+<li><strong>Extras.</strong> A Bluetooth speaker is charged separately and confirmed in your quote.</li>
+<li><strong>A frame.</strong> If you want a gold or black ring around the glass, look at the <a href="/products/framed-backlit-led-mirror">Framed Backlit LED Mirror</a>, which costs a little more.</li>
+</ul>
+<p>Plain round mirrors without lights are cheaper, but you lose the glow on the wall and the touch dimmer, which is most of the reason people pick a round LED mirror in the first place.</p>
+<h2 id="backlit-or-front-lit">Backlit or front-lit?</h2>
+<p>This matters more than people expect. A backlit round mirror, like the Halo, has its LEDs behind the glass. The light spreads onto the wall and draws a soft glowing circle. It sets a mood, and it&#39;s flattering, but it doesn&#39;t throw much light straight at your face.</p>
+<p>A front-lit round mirror shines through a frosted band on the glass, towards you. That&#39;s better for makeup, shaving and threading your eyebrows at home. Our <a href="/products/front-lit-round-led-mirror">Front-Lit Round LED Mirror</a> is built that way.</p>
+<p>If you can only choose one, ask yourself what the mirror is for. Bathroom you share with the family and want to look good? Backlit. Dressing table where you do your makeup every morning? Front-lit, or a backlit mirror plus a decent ceiling light.</p>
+<h2 id="choosing-the-light-colour">Choosing the light colour</h2>
+<p>Every Halo comes with three light colours you switch with a double tap on the glass:</p>
+<ul>
+<li><strong>Warm 3000K:</strong> yellowish, cosy, good at night.</li>
+<li><strong>Natural 4000K:</strong> closest to daylight. The best setting for makeup.</li>
+<li><strong>Cool 6000K:</strong> crisp and white. Looks clean against grey or white marble.</li>
+</ul>
+<p>You don&#39;t have to commit to one. Most customers use natural light in the morning and warm light at night.</p>
+<h2 id="where-a-round-mirror-works-best-and-where-it-doesn-t">Where a round mirror works best (and where it doesn&#39;t)</h2>
+<p>A round LED mirror looks its best against a surface the light can show off: marble, textured tiles, wood cladding or a dark painted wall. On a plain white wall the glow is still nice, just quieter.</p>
+<p>It is less suited to a very wide double vanity. One round mirror over a 72-inch counter looks lost. Use two smaller circles, one above each basin, or switch to a wide rectangle.</p>
+<p>It also isn&#39;t a shower mirror. The Halo has an anti-fog pad and handles bathroom steam fine, but keep it out of the direct spray.</p>
+<h2 id="how-to-hang-a-round-mirror">How to hang a round mirror</h2>
+<p>Hanging is where things go wrong, so here is how we do it.</p>
+<ol>
+<li><strong>Check the power first.</strong> An LED mirror needs a power point or a wire coming out of the wall behind the mirror&#39;s centre. Get your electrician to do this before the mirror arrives. If the wire is off to one side, the mirror will hide it but the cable may not reach.</li>
+<li><strong>Mark the height.</strong> In a bathroom, leave about 5 to 10 inches between the top of the tap and the bottom of the mirror. Above a console or dressing table, the centre of the mirror is usually around 60 inches from the floor.</li>
+<li><strong>Drill into the wall properly.</strong> Most Pakistani homes have brick walls, which hold well with proper rawl plugs and screws. Plasterboard or gypsum walls need cavity anchors, or the bracket must go into a stud.</li>
+<li><strong>Use the bracket, not a nail.</strong> The Halo hangs on a hidden wall bracket so it sits flush. Never hang a heavy round mirror from a single picture nail or a wire.</li>
+<li><strong>Level it, then connect.</strong> Round mirrors don&#39;t show a tilt the way rectangles do, but the light ring does, so level the bracket before you lift the mirror onto it.</li>
+</ol>
+<p>Delivery charges are confirmed in your quote. Installation is discussed once your mirror is ready to deliver, and we show you the touch controls when it is handed over.</p>
+<h2 id="are-round-mirrors-still-in-style">Are round mirrors still in style?</h2>
+<p>Yes. Round mirrors went mainstream a few years ago and haven&#39;t faded, mainly because they fit almost any style: modern, Scandinavian, Mughal-inspired with brass taps, even a plain rented flat. A backlit circle is the version we sell the most, and it&#39;s our bestseller overall.</p>
+<p>What has changed is the size. People now buy bigger circles than they did, 30 or 36 inches over a basin rather than 24.</p>
+<h2 id="round-mirror-price-list">Round mirror price list</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Sizes (diameter)</th>
+<th>Price range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/front-lit-round-led-mirror">Front-Lit Round LED Mirror</a></td>
+<td>24 to 36 in</td>
+<td>Rs 7,750 to Rs 13,850</td>
+</tr>
+<tr>
+<td><a href="/products/halo-round-led-mirror">Halo Round LED Mirror</a></td>
+<td>24 to 60 in</td>
+<td>Rs 8,499 to Rs 32,499</td>
+</tr>
+<tr>
+<td><a href="/products/round-framed-mirror">Round Framed Mirror</a></td>
+<td>24 to 36 in</td>
+<td>Rs 10,400 to Rs 15,600</td>
+</tr>
+<tr>
+<td><a href="/products/framed-backlit-led-mirror">Framed Backlit LED Mirror</a></td>
+<td>24 to 54 in</td>
+<td>Rs 14,700 to Rs 41,200</td>
+</tr>
+</tbody></table>
+<h2 id="round-mirror-sizes-by-location">Round mirror sizes by location</h2>
+<table>
+<thead>
+<tr>
+<th>Location</th>
+<th>Diameter</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small powder room basin</td>
+<td>20 to 24 in</td>
+</tr>
+<tr>
+<td>Standard single basin</td>
+<td>24 to 30 in</td>
+</tr>
+<tr>
+<td>Wide basin or vanity</td>
+<td>30 to 36 in</td>
+</tr>
+<tr>
+<td>Over a console table</td>
+<td>30 to 36 in</td>
+</tr>
+<tr>
+<td>Over a sofa</td>
+<td>36 to 48 in</td>
+</tr>
+<tr>
+<td>Statement entrance wall</td>
+<td>42 to 60 in</td>
+</tr>
+</tbody></table>
+<p>A round mirror should usually be a little narrower than the furniture or basin below it.</p>
+<h2 id="round-mirror-styles">Round mirror styles</h2>
+<ul>
+<li><strong>Frameless with a halo backlight:</strong> modern and minimal.</li>
+<li><strong>Thin metal frame in gold or black:</strong> the most popular decorative look.</li>
+<li><strong>Wide wooden or rattan frame:</strong> warmer, suits traditional and boho rooms.</li>
+<li><strong>Front-lit ring:</strong> a frosted ring on the glass that lights your face.</li>
+<li><strong>Sunburst frame:</strong> a decorative frame with rays, mainly for lounges.</li>
+<li><strong>Half-moon or semi-circle:</strong> a round mirror cut flat at the bottom, good over consoles. See our <a href="/products/semi-circle-led-mirror">semi-circle LED mirror</a>.</li>
+</ul>
+<h2 id="round-vs-oval-vs-rectangle">Round vs oval vs rectangle</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Round</th>
+<th>Oval</th>
+<th>Rectangle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Look</td>
+<td>Soft, modern</td>
+<td>Elegant</td>
+<td>Practical</td>
+</tr>
+<tr>
+<td>Glass area for the width</td>
+<td>Less</td>
+<td>Medium</td>
+<td>Most</td>
+</tr>
+<tr>
+<td>Best for</td>
+<td>Single basins, decor</td>
+<td>Narrow basins</td>
+<td>Double vanities, daily use</td>
+</tr>
+<tr>
+<td>Two people at once</td>
+<td>Hard</td>
+<td>Hard</td>
+<td>Easy</td>
+</tr>
+</tbody></table>
+<p>If two people use the basin at the same time, two round mirrors or one rectangle works better than a single round.</p>
+<h2 id="round-mirrors-for-twin-basins">Round mirrors for twin basins</h2>
+<p>For a double vanity, two round mirrors look balanced and give each person their own light. Space them so each is centred over its basin, with the gap between mirrors about the same as the gap at each side.</p>
+<h2 id="lighting-a-round-mirror">Lighting a round mirror</h2>
+<ul>
+<li><strong>Backlit round:</strong> the light makes a perfect circle of glow on the wall, which is the main reason people choose round LED mirrors.</li>
+<li><strong>Front-lit round:</strong> a light ring on the face of the mirror for makeup and shaving.</li>
+<li><strong>Both:</strong> some designs combine a front ring and a backlight.</li>
+</ul>
+<p>Read more in <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit mirrors</a>.</p>
+<h2 id="hanging-a-round-mirror-straight">Hanging a round mirror straight</h2>
+<p>Round mirrors look crooked if the hanging point is off-centre, even though they have no straight edges. Measure the centre of the wall or basin, mark the centre line, and use a level on the mounting bracket, not the mirror. Large round mirrors use a cleat or two screws at the top.</p>
+<h2 id="which-round-mirror-should-you-buy">Which round mirror should you buy?</h2>
+<table>
+<thead>
+<tr>
+<th>If you want...</th>
+<th>Choose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A glowing halo on the wall</td>
+<td>Halo Round LED Mirror (backlit)</td>
+</tr>
+<tr>
+<td>Good light on your face</td>
+<td>Front-Lit Round LED Mirror</td>
+</tr>
+<tr>
+<td>A decorative frame</td>
+<td>Round Framed Mirror or Framed Backlit LED Mirror</td>
+</tr>
+<tr>
+<td>A big statement over a sofa</td>
+<td>42 to 60 in backlit or framed round</td>
+</tr>
+<tr>
+<td>A round shape for a console</td>
+<td>Semi-circle LED mirror</td>
+</tr>
+</tbody></table>
+<h3 id="lowest-priced-round-led-mirror">Lowest-priced round LED mirror</h3>
+<p>If budget decides it, look at the <a href="/products/essential-round-led-mirror">Essential Round LED Mirror</a>. It is a simple backlit round with the same 5mm glass and touch sensor as our premium rounds, but fewer sizes: 24 inch at Rs 6,000, 30 inch at Rs 9,375 and 36 inch at Rs 13,500. It suits rental flats and guest bathrooms.</p>
+<h2 id="round-mirror-design-ideas-by-room">Round mirror design ideas by room</h2>
+<h3 id="bathroom">Bathroom</h3>
+<p>A 24 to 30 inch backlit or front-lit round over a single basin is the most popular modern bathroom look. Twin rounds over a double basin look balanced.</p>
+<h3 id="lounge">Lounge</h3>
+<p>A large round mirror, 36 to 48 inches, over a sofa or console softens a room full of straight furniture lines. A thin gold frame or a backlight adds warmth.</p>
+<h3 id="entrance">Entrance</h3>
+<p>A 24 to 30 inch round over a shoe cabinet or console table gives a last-check mirror and a welcoming look.</p>
+<h3 id="bedroom">Bedroom</h3>
+<p>A round mirror above a dresser or side table, or a pair either side of the bed.</p>
+<h3 id="dining-room">Dining room</h3>
+<p>A large round mirror reflects the dining light and makes the table area look bigger.</p>
+<h2 id="round-mirror-trends-in-pakistan">Round mirror trends in Pakistan</h2>
+<ul>
+<li><strong>Backlit frameless rounds</strong> in bathrooms remain the most popular LED mirror style.</li>
+<li><strong>Thin gold-framed rounds</strong> in lounges and entrances.</li>
+<li><strong>Black-framed rounds</strong> with black taps and fittings.</li>
+<li><strong>Oversized rounds</strong> of 48 inches and more as statement pieces.</li>
+<li><strong>Semi-circle and half-moon mirrors</strong> over consoles.</li>
+</ul>
+<h2 id="how-round-mirrors-are-measured">How round mirrors are measured</h2>
+<p>Round mirrors are sold by diameter, the width across the centre. A &quot;30 × 30&quot; round is 30 inches across. Measure the space as a square: a 30 inch round needs a clear 30 × 30 inch area, plus some breathing space around it.</p>
+<h2 id="round-mirror-placement-rules">Round mirror placement rules</h2>
+<ul>
+<li>Centre it over the basin, console or sofa.</li>
+<li>Over a basin, the bottom 5 to 10 inches above the tap.</li>
+<li>Over furniture, the bottom 6 to 10 inches above the surface.</li>
+<li>On an empty wall, the centre at about 57 to 60 inches from the floor.</li>
+<li>Leave at least 4 to 6 inches between the mirror and nearby shelves or lights.</li>
+</ul>
+<h2 id="round-mirrors-in-small-bathrooms">Round mirrors in small bathrooms</h2>
+<p>A round mirror takes less visual space than a rectangle of the same width, which makes a small bathroom feel less crowded. For basins under 20 inches wide, choose a 20 to 24 inch round, or an <a href="/collections/oval-mirrors">oval mirror</a>, which is taller and narrower.</p>
+<h2 id="round-mirror-buying-checklist">Round mirror buying checklist</h2>
+<ol>
+<li>Measure the basin, console or wall width.</li>
+<li>Choose a diameter a little narrower than the furniture.</li>
+<li>Choose backlit, front-lit or framed.</li>
+<li>Check glass thickness and backing.</li>
+<li>For LED mirrors, plan the power point.</li>
+<li>Confirm delivery and installation charges.</li>
+</ol>
+<h2 id="round-mirror-care">Round mirror care</h2>
+<ul>
+<li>Wipe in circles from the centre out to avoid streaks.</li>
+<li>Spray cleaner onto the cloth, not the mirror.</li>
+<li>On LED mirrors, switch off first and keep liquid away from the touch sensor.</li>
+<li>Dust the wall behind a backlit round, because dust shows in the halo.</li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Too small over a wide vanity:</strong> looks lost.</li>
+<li><strong>One round mirror for two people.</strong></li>
+<li><strong>Off-centre fixing.</strong></li>
+<li><strong>Backlit only for a main bathroom:</strong> looks lovely, but your face stays in shadow.</li>
+<li><strong>Heavy framed round over a sofa on one nail.</strong></li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Diameter:</strong> the width of a round mirror across its centre.</li>
+<li><strong>Halo:</strong> the ring of light from a backlit mirror on the wall.</li>
+<li><strong>Front-lit ring:</strong> a frosted circle of light on the mirror face.</li>
+<li><strong>Semi-circle / half-moon:</strong> a round mirror cut flat on one side.</li>
+</ul>
+<h2 id="caring-for-an-led-mirror">Caring for an LED mirror</h2>
+<p>Spray glass cleaner onto a microfibre cloth, not straight onto the mirror. Liquid that runs down the edge can reach the backing and the LED strip. The LEDs are rated for about 50,000 hours and are covered by our 1-year warranty, and the strip, driver and sensor can all be replaced if something fails later.</p>
+<p>During load-shedding the mirror goes off with everything else unless it&#39;s on your UPS circuit. If the bathroom is your morning makeup spot, it&#39;s worth asking your electrician to put it there.</p>
+<h2 id="ready-to-order">Ready to order?</h2>
+<p>Have a look at the <a href="/products/halo-round-led-mirror">Halo Round LED Mirror</a> for sizes and prices, or browse all <a href="/led-mirrors/round">round LED mirrors</a>. If you need a diameter we don&#39;t list, send your wall size for a <a href="/custom-size">custom size quote</a>.</p>
+<p>Not sure whether you need a halo or a face light? Read <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit mirrors</a>.</p>
+<p>Buying for a specific table? See our <a href="/collections/dressing-mirrors">dressing mirrors</a> and <a href="/collections/console-table-mirrors">mirrors for console tables</a>.</p>
+43:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$46"}}]
+44:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What size round mirror should I get for a 36-inch vanity?",{"className":"$undefined","children":[["$","summary",null,{"children":"What size round mirror should I get for a 36-inch vanity?"}],["$","p",null,{"children":"A 30-inch round mirror is the usual choice. It leaves a few inches of vanity showing on each side, which looks balanced."}]]}],["$","details","How much does a round LED mirror cost in Pakistan?",{"className":"$undefined","children":[["$","summary",null,{"children":"How much does a round LED mirror cost in Pakistan?"}],["$","p",null,{"children":"Our Halo Round LED Mirror costs Rs 8,499 for 24 inches and up to Rs 32,499 for 60 inches. Extras such as a Bluetooth speaker are charged separately."}]]}],["$","details","How high should a round mirror be above a basin?",{"className":"$undefined","children":[["$","summary",null,{"children":"How high should a round mirror be above a basin?"}],["$","p",null,{"children":"Leave about 5 to 10 inches between the top of the tap and the bottom of the mirror."}]]}],["$","details","How do I hang a heavy round mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"How do I hang a heavy round mirror?"}],["$","p",null,{"children":"Use the wall bracket with proper rawl plugs in a brick wall, or cavity anchors in gypsum. Don't hang it from a single nail or wire."}]]}],["$","details","Is a round mirror good for a dressing table?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is a round mirror good for a dressing table?"}],["$","p",null,{"children":"Yes. A round dressing table mirror is one of the most popular choices now. For makeup, pick a front-lit version or use the natural 4000K light setting."}]]}],["$","details","Are round mirrors still in style?",{"className":"$undefined","children":[["$","summary",null,{"children":"Are round mirrors still in style?"}],["$","p",null,{"children":"Yes. Round and backlit round mirrors are still one of the most popular choices for bathrooms and entrances."}]]}],["$","details","Does a round LED mirror need wiring?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Does a round LED mirror need wiring?"}],["$","p",null,{"children":"Yes. It needs a power point or a wire behind the centre of the mirror. Arrange this before the mirror arrives."}]]}],["$","details","Can I get a round mirror in a custom size?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can I get a round mirror in a custom size?"}],["$","p",null,{"children":"Yes. We cut any diameter. Send your wall size on WhatsApp for a quote."}]]}],["$","details","Is a backlit round mirror bright enough for makeup?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is a backlit round mirror bright enough for makeup?"}],["$","p",null,{"children":"It gives soft light. For detailed makeup, a front-lit round mirror or an extra ceiling light works better."}]]}],["$","details","Can a round LED mirror go in the bathroom?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can a round LED mirror go in the bathroom?"}],["$","p",null,{"children":"Yes. The Halo has an anti-fog pad and is made for bathroom use, outside the direct shower spray."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],"$L47"]}]
+45:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}]]}]]}]
+48:T95c,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What size round mirror should I get for a 36-inch vanity?","acceptedAnswer":{"@type":"Answer","text":"A 30-inch round mirror is the usual choice. It leaves a few inches of vanity showing on each side, which looks balanced."}},{"@type":"Question","name":"How much does a round LED mirror cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our Halo Round LED Mirror costs Rs 8,499 for 24 inches and up to Rs 32,499 for 60 inches. Extras such as a Bluetooth speaker are charged separately."}},{"@type":"Question","name":"How high should a round mirror be above a basin?","acceptedAnswer":{"@type":"Answer","text":"Leave about 5 to 10 inches between the top of the tap and the bottom of the mirror."}},{"@type":"Question","name":"How do I hang a heavy round mirror?","acceptedAnswer":{"@type":"Answer","text":"Use the wall bracket with proper rawl plugs in a brick wall, or cavity anchors in gypsum. Don't hang it from a single nail or wire."}},{"@type":"Question","name":"Is a round mirror good for a dressing table?","acceptedAnswer":{"@type":"Answer","text":"Yes. A round dressing table mirror is one of the most popular choices now. For makeup, pick a front-lit version or use the natural 4000K light setting."}},{"@type":"Question","name":"Are round mirrors still in style?","acceptedAnswer":{"@type":"Answer","text":"Yes. Round and backlit round mirrors are still one of the most popular choices for bathrooms and entrances."}},{"@type":"Question","name":"Does a round LED mirror need wiring?","acceptedAnswer":{"@type":"Answer","text":"Yes. It needs a power point or a wire behind the centre of the mirror. Arrange this before the mirror arrives."}},{"@type":"Question","name":"Can I get a round mirror in a custom size?","acceptedAnswer":{"@type":"Answer","text":"Yes. We cut any diameter. Send your wall size on WhatsApp for a quote."}},{"@type":"Question","name":"Is a backlit round mirror bright enough for makeup?","acceptedAnswer":{"@type":"Answer","text":"It gives soft light. For detailed makeup, a front-lit round mirror or an extra ceiling light works better."}},{"@type":"Question","name":"Can a round LED mirror go in the bathroom?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Halo has an anti-fog pad and is made for bathroom use, outside the direct shower spray."}}]}47:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$48"}}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+49:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Round LED Mirror Guide: Sizes, Price in Pakistan & How to Hang It"}],["$","meta","1",{"name":"description","content":"How to pick the right round mirror size for your basin or dressing table, what a round LED mirror costs in Pakistan, and how to hang one safely on a brick wall."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/round-led-mirror-buying-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Round LED Mirror Guide: Sizes, Price in Pakistan & How to Hang It"}],["$","meta","8",{"property":"og:description","content":"How to pick the right round mirror size for your basin or dressing table, what a round LED mirror costs in Pakistan, and how to hang one safely on a brick wall."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/round-led-mirror-buying-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/halo-round-led-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Round LED Mirror Guide: Sizes, Price in Pakistan & How to Hang It"}],["$","meta","16",{"name":"twitter:description","content":"How to pick the right round mirror size for your basin or dressing table, what a round LED mirror costs in Pakistan, and how to hang one safely on a brick wall."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/halo-round-led-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L49","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

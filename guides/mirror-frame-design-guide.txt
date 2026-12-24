@@ -1,0 +1,469 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","mirror-frame-design-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","mirror-frame-design-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","mirror-frame-design-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4d8,[{"@context":"https://schema.org","@type":"Article","headline":"Mirror frame design: choosing between aluminium, PVC and wood","description":"Compare aluminium, PVC and wooden mirror frames, pick a colour that suits your room, and see real prices for framed mirrors in Pakistan from Rs 3,196.","url":"https://glowglass.pk/guides/mirror-frame-design-guide","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/aluminium-frame-standing-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/mirror-frame-design-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Mirror frame design: choosing between aluminium, PVC and wood","item":"https://glowglass.pk/guides/mirror-frame-design-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Mirror frame design: choosing between aluminium, PVC and wood"]}],["$","h1",null,{"className":"section-title","children":"Mirror frame design: choosing between aluminium, PVC and wood"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","14 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/aluminium-frame-standing-mirror-sm.webp","alt":"Aluminium Frame Standing Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Aluminium Frame Standing Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 15,999"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/aluminium-frame-standing-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","three-frame-materials-compared",{"children":["$","a",null,{"href":"#three-frame-materials-compared","children":"Three frame materials compared"}]}],["$","li","why-aluminium-suits-tall-mirrors",{"children":["$","a",null,{"href":"#why-aluminium-suits-tall-mirrors","children":"Why aluminium suits tall mirrors"}]}],["$","li","when-pvc-makes-sense",{"children":["$","a",null,{"href":"#when-pvc-makes-sense","children":"When PVC makes sense"}]}],["$","li","what-to-ask-about-a-wooden-frame",{"children":["$","a",null,{"href":"#what-to-ask-about-a-wooden-frame","children":"What to ask about a wooden frame"}]}],["$","li","picking-a-frame-colour",{"children":["$","a",null,{"href":"#picking-a-frame-colour","children":"Picking a frame colour"}]}],["$","li","thin-frame-or-wide-frame",{"children":["$","a",null,{"href":"#thin-frame-or-wide-frame","children":"Thin frame or wide frame?"}]}],["$","li","framed-mirror-prices-in-pakistan",{"children":["$","a",null,{"href":"#framed-mirror-prices-in-pakistan","children":"Framed mirror prices in Pakistan"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42"]}]]}],"$L43"]}]]}],"$L44","$L45"]
+2f:["$","li","standing-the-mirror-up",{"children":["$","a",null,{"href":"#standing-the-mirror-up","children":"Standing the mirror up"}]}]
+30:["$","li","framed-mirror-price-list",{"children":["$","a",null,{"href":"#framed-mirror-price-list","children":"Framed mirror price list"}]}]
+31:["$","li","other-frame-materials",{"children":["$","a",null,{"href":"#other-frame-materials","children":"Other frame materials"}]}]
+32:["$","li","frame-styles-and-where-they-fit",{"children":["$","a",null,{"href":"#frame-styles-and-where-they-fit","children":"Frame styles and where they fit"}]}]
+33:["$","li","framed-vs-frameless-mirrors",{"children":["$","a",null,{"href":"#framed-vs-frameless-mirrors","children":"Framed vs frameless mirrors"}]}]
+34:["$","li","matching-frames-to-other-metals-in-the-room",{"children":["$","a",null,{"href":"#matching-frames-to-other-metals-in-the-room","children":"Matching frames to other metals in the room"}]}]
+35:["$","li","re-framing-or-updating-an-old-mirror",{"children":["$","a",null,{"href":"#re-framing-or-updating-an-old-mirror","children":"Re-framing or updating an old mirror"}]}]
+36:["$","li","which-frame-should-you-choose",{"children":["$","a",null,{"href":"#which-frame-should-you-choose","children":"Which frame should you choose?"}]}]
+37:["$","li","frame-colours-explained",{"children":["$","a",null,{"href":"#frame-colours-explained","children":"Frame colours explained"}]}]
+38:["$","li","frame-width-and-mirror-size",{"children":["$","a",null,{"href":"#frame-width-and-mirror-size","children":"Frame width and mirror size"}]}]
+39:["$","li","framed-mirrors-with-led-lights",{"children":["$","a",null,{"href":"#framed-mirrors-with-led-lights","children":"Framed mirrors with LED lights"}]}]
+3a:["$","li","framed-mirrors-in-humid-rooms",{"children":["$","a",null,{"href":"#framed-mirrors-in-humid-rooms","children":"Framed mirrors in humid rooms"}]}]
+3b:["$","li","how-framed-mirrors-are-hung",{"children":["$","a",null,{"href":"#how-framed-mirrors-are-hung","children":"How framed mirrors are hung"}]}]
+3c:["$","li","framed-mirrors-for-gallery-walls",{"children":["$","a",null,{"href":"#framed-mirrors-for-gallery-walls","children":"Framed mirrors for gallery walls"}]}]
+3d:["$","li","comparing-framed-mirror-quotes",{"children":["$","a",null,{"href":"#comparing-framed-mirror-quotes","children":"Comparing framed mirror quotes"}]}]
+3e:["$","li","cleaning-by-frame-type",{"children":["$","a",null,{"href":"#cleaning-by-frame-type","children":"Cleaning by frame type"}]}]
+3f:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+40:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+41:["$","li","looking-after-the-frame",{"children":["$","a",null,{"href":"#looking-after-the-frame","children":"Looking after the frame"}]}]
+42:["$","li","ordering-a-framed-mirror",{"children":["$","a",null,{"href":"#ordering-a-framed-mirror","children":"Ordering a framed mirror"}]}]
+46:T45aa,<p>The frame decides how a mirror looks from across the room. It also protects the edge of the glass, which is easily chipped, and on a tall mirror it helps keep everything straight.</p>
+<p>People often choose a frame by colour alone and find out about the rest later. This guide compares the common materials, then looks at thickness, colour and price. The main example is our <a href="/products/aluminium-frame-standing-mirror">Aluminium Frame Standing Mirror</a>, a full-length mirror on its own back stand.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Aluminium:</strong> light, does not warp, best for tall and bathroom mirrors.</li>
+<li><strong>PVC:</strong> affordable and water-resistant, good for kids&#39; rooms and rentals.</li>
+<li><strong>Wood:</strong> warm and traditional, best in dry living spaces.</li>
+<li><strong>Price:</strong> framed mirrors start from Rs 3,196 for small PVC squares.</li>
+</ul>
+<h2 id="three-frame-materials-compared">Three frame materials compared</h2>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Strengths</th>
+<th>Weak points</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aluminium</td>
+<td>Slim, straight, does not rust</td>
+<td>Can dent or scratch if knocked hard</td>
+<td>Tall mirrors, bathrooms, modern rooms</td>
+</tr>
+<tr>
+<td>PVC</td>
+<td>Light and low cost</td>
+<td>Looks plainer, less rigid in large sizes</td>
+<td>Small mirrors, kids&#39; rooms, study walls</td>
+</tr>
+<tr>
+<td>Wood</td>
+<td>Warm, can be carved or polished</td>
+<td>Reacts to damp, needs care against termites</td>
+<td>Traditional bedrooms and drawing rooms</td>
+</tr>
+</tbody></table>
+<p>Our own framed mirrors use metal and PVC. If a local carpenter has made you a carved wooden frame, send the inside measurements through the <a href="/custom-size">custom size page</a> and ask us about cutting glass for it.</p>
+<h2 id="why-aluminium-suits-tall-mirrors">Why aluminium suits tall mirrors</h2>
+<p>A five or six-foot mirror puts a lot of demand on a thin frame. Aluminium can be narrow and still hold its line, so you get more glass and less border. It doesn&#39;t swell in the monsoon or dry out in winter, and it won&#39;t rust if the floor is mopped around it every day.</p>
+<p>The brushed finish helps too. Polished metal shows every fingerprint, while a brushed surface hides light marks between cleanings.</p>
+<p>Behind the frame we use 5 mm silver-backed glass with polished edges. Very thin glass can bow over this height, which stretches the reflection.</p>
+<h2 id="when-pvc-makes-sense">When PVC makes sense</h2>
+<p>For a small mirror, a light plastic frame is perfectly sensible. Our <a href="/products/square-pvc-framed-mirror">Square PVC Framed Mirror</a> comes in 12, 18 and 24-inch squares and costs Rs 3,196 to Rs 5,196. It hangs on a single nail or hook, which makes it handy for a child&#39;s room or a rented flat where you want few holes.</p>
+<p>None of our full-length mirrors use PVC. Once a mirror is as tall as a person, a stiffer frame is worth paying for.</p>
+<h2 id="what-to-ask-about-a-wooden-frame">What to ask about a wooden frame</h2>
+<p>Wooden mirror frame designs remain popular here, from Chinioti carving to plain sheesham. If you go this way, ask the carpenter three things:</p>
+<ul>
+<li>Is the wood seasoned? Fresh timber can twist as it dries, and the corners open up.</li>
+<li>Has it been treated against termites? This matters most for a frame that rests on the floor.</li>
+<li>How is the glass held at the back? Small clips or beading let you replace the glass later. Glue does not.</li>
+</ul>
+<p>Keep wood out of bathrooms with no exhaust fan.</p>
+<h2 id="picking-a-frame-colour">Picking a frame colour</h2>
+<p>The Aluminium Frame Standing Mirror is available in matt black, gold, rose gold and silver.</p>
+<p><strong>Matt black</strong> draws a clear outline, so it suits white or grey walls and rooms with black window sections. On a dark wall it disappears a little.</p>
+<p><strong>Gold</strong> works with cream walls, warm bulbs and brown furniture. It is the easy choice if your curtain rods or lamps are already brass.</p>
+<p><strong>Rose gold</strong> is softer than gold. It suits a bedroom with blush, beige or light wood.</p>
+<p><strong>Silver</strong> is the quiet option. It matches chrome handles and steel switch plates, and it rarely clashes.</p>
+<p>Try to repeat the colour at least once in the same room, even if only on a drawer handle. One gold frame in an all-chrome room can look like a leftover.</p>
+<h2 id="thin-frame-or-wide-frame">Thin frame or wide frame?</h2>
+<p>Slim frames look modern and take up little wall. They suit small bedrooms because the eye goes to the reflection. Wide frames act more like furniture and need empty wall around them, so they fit better in a drawing room.</p>
+<p>Remember to ask whether a quoted size is for the glass or the outside of the frame. A few extra inches matter when the mirror has to stand between a wardrobe and a door.</p>
+<h2 id="framed-mirror-prices-in-pakistan">Framed mirror prices in Pakistan</h2>
+<p>Here are the standard sizes of the Aluminium Frame Standing Mirror:</p>
+<table>
+<thead>
+<tr>
+<th>Size (inches)</th>
+<th>Price</th>
+<th>Who it suits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>18 x 60</td>
+<td>Rs 15,999</td>
+<td>Hostel room or very narrow corner</td>
+</tr>
+<tr>
+<td>24 x 60</td>
+<td>Rs 18,999</td>
+<td>Most single bedrooms</td>
+</tr>
+<tr>
+<td>24 x 72</td>
+<td>Rs 21,999</td>
+<td>Taller users</td>
+</tr>
+<tr>
+<td>30 x 72</td>
+<td>Rs 23,999</td>
+<td>Shared rooms, wider outfits</td>
+</tr>
+</tbody></table>
+<p>And this is how it compares with framed wall mirrors in our range, none of which have lights:</p>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Frame</th>
+<th>Price range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Square PVC Framed Mirror</td>
+<td>PVC</td>
+<td>Rs 3,196 to Rs 5,196</td>
+</tr>
+<tr>
+<td><a href="/products/rounded-square-gold-mirror">Rounded Square Gold Mirror</a></td>
+<td>Thin gold frame</td>
+<td>Rs 7,999 to Rs 17,999</td>
+</tr>
+<tr>
+<td><a href="/products/round-framed-mirror">Round Framed Mirror</a></td>
+<td>Metal ring, five finishes</td>
+<td>Rs 10,400 to Rs 15,600</td>
+</tr>
+<tr>
+<td>Framed Rectangle Mirror</td>
+<td>Brushed aluminium</td>
+<td>Rs 18,500 to Rs 32,500</td>
+</tr>
+</tbody></table>
+<p>Moving from 18 to 24 inches wide costs Rs 3,000 on the 60-inch standing mirror. For most adults that is the upgrade to make first, because 18 inches shows one person standing straight with little room on either side.</p>
+<h2 id="standing-the-mirror-up">Standing the mirror up</h2>
+<p>This mirror rests on its back stand, so there is no drilling and no wiring. Stand it on a hard, level floor, open the stand fully and keep it out of the swing of doors.</p>
+<p>The narrow 18-inch version needs the most thought, since a slim mirror is easier to knock over than a wide one. Put it in a corner where furniture protects one side. If small children use the room, ask us about adding a wall anchor when you order. On a brick wall, the anchor is fixed with a rawl plug and screw.</p>
+<h2 id="framed-mirror-price-list">Framed mirror price list</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Sizes</th>
+<th>Price range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/square-pvc-framed-mirror">Square PVC Framed Mirror</a></td>
+<td>12 × 12 to 24 × 24</td>
+<td>Rs 3,196 to Rs 5,196</td>
+</tr>
+<tr>
+<td><a href="/products/rounded-square-gold-mirror">Rounded Square Gold Mirror</a></td>
+<td>24 × 24 to 36 × 36</td>
+<td>Rs 7,999 to Rs 17,999</td>
+</tr>
+<tr>
+<td><a href="/products/round-framed-mirror">Round Framed Mirror</a></td>
+<td>24 to 36 in</td>
+<td>Rs 10,400 to Rs 15,600</td>
+</tr>
+<tr>
+<td><a href="/products/aluminium-frame-standing-mirror">Aluminium Frame Standing Mirror</a></td>
+<td>18 × 60 to 30 × 72</td>
+<td>Rs 15,999 to Rs 23,999</td>
+</tr>
+</tbody></table>
+<h2 id="other-frame-materials">Other frame materials</h2>
+<ul>
+<li><strong>Steel:</strong> strong and slim, often powder-coated black. Heavier than aluminium.</li>
+<li><strong>Brass:</strong> a warm, premium metal finish that ages to a darker tone.</li>
+<li><strong>Resin:</strong> moulded into ornate shapes, used for decorative baroque-style frames.</li>
+<li><strong>Rattan and cane:</strong> natural, light and popular for boho and coastal styles.</li>
+<li><strong>Leather-wrapped:</strong> a luxury finish for lounges.</li>
+<li><strong>Fabric or velvet:</strong> soft-look frames for bedrooms.</li>
+</ul>
+<h2 id="frame-styles-and-where-they-fit">Frame styles and where they fit</h2>
+<table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Frame</th>
+<th>Room</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Modern minimal</td>
+<td>Thin black or silver aluminium</td>
+<td>Bathrooms, bedrooms</td>
+</tr>
+<tr>
+<td>Classic</td>
+<td>Gold metal or carved wood</td>
+<td>Drawing rooms</td>
+</tr>
+<tr>
+<td>Traditional Pakistani</td>
+<td>Carved sheesham or wood with inlay</td>
+<td>Lounges, entrances</td>
+</tr>
+<tr>
+<td>Boho</td>
+<td>Rattan, cane or rope</td>
+<td>Bedrooms, kids&#39; rooms</td>
+</tr>
+<tr>
+<td>Industrial</td>
+<td>Matt black steel</td>
+<td>Offices, modern flats</td>
+</tr>
+<tr>
+<td>Glam</td>
+<td>Gold, mirrored or crystal frames</td>
+<td>Dressing rooms</td>
+</tr>
+</tbody></table>
+<h2 id="framed-vs-frameless-mirrors">Framed vs frameless mirrors</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Framed</th>
+<th>Frameless</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Look</td>
+<td>Decorative, adds colour</td>
+<td>Clean, blends in</td>
+</tr>
+<tr>
+<td>Edge protection</td>
+<td>Frame protects the glass edge</td>
+<td>Polished edge exposed</td>
+</tr>
+<tr>
+<td>Moisture</td>
+<td>Frame can hold moisture if poorly made</td>
+<td>Sealed edge, less to trap water</td>
+</tr>
+<tr>
+<td>Price</td>
+<td>Higher</td>
+<td>Lower for the same glass</td>
+</tr>
+</tbody></table>
+<h2 id="matching-frames-to-other-metals-in-the-room">Matching frames to other metals in the room</h2>
+<p>Pick a frame colour that already appears in the room: door handles, light fittings, taps or furniture legs. If your bathroom has chrome taps, a silver or black frame looks planned; gold frames look best where there is already brass or gold.</p>
+<h2 id="re-framing-or-updating-an-old-mirror">Re-framing or updating an old mirror</h2>
+<p>If your mirror glass is in good condition but the frame looks dated, a new frame can be made for it. If the glass has black spots at the edges, a new frame will hide some of them, but the spots will keep spreading. In that case a new mirror is the better buy.</p>
+<h2 id="which-frame-should-you-choose">Which frame should you choose?</h2>
+<table>
+<thead>
+<tr>
+<th>If you want...</th>
+<th>Choose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A tall mirror that stays straight</td>
+<td>Aluminium</td>
+</tr>
+<tr>
+<td>A bathroom mirror</td>
+<td>Aluminium or frameless</td>
+</tr>
+<tr>
+<td>The lowest price</td>
+<td>PVC</td>
+</tr>
+<tr>
+<td>A traditional drawing room look</td>
+<td>Carved wood</td>
+</tr>
+<tr>
+<td>A modern, sharp look</td>
+<td>Thin matt black metal</td>
+</tr>
+<tr>
+<td>A warm luxury look</td>
+<td>Gold or brass finish</td>
+</tr>
+<tr>
+<td>A relaxed, natural look</td>
+<td>Rattan or light wood</td>
+</tr>
+</tbody></table>
+<h2 id="frame-colours-explained">Frame colours explained</h2>
+<h3 id="gold">Gold</h3>
+<p>The most popular decorative frame in Pakistan. Gold suits warm rooms with beige, cream, green or maroon walls and wooden furniture. Brushed gold looks more modern than shiny gold.</p>
+<h3 id="black">Black</h3>
+<p>Black frames look sharp against white, grey and marble. They suit modern bathrooms, black taps and industrial interiors. Matt black hides fingerprints better than gloss.</p>
+<h3 id="silver-and-chrome">Silver and chrome</h3>
+<p>Silver matches chrome taps and cool colour schemes. It is a safe choice when you cannot decide.</p>
+<h3 id="rose-gold">Rose gold</h3>
+<p>Soft and feminine, popular in bedrooms and dressing rooms with blush, white or light grey colours.</p>
+<h3 id="white">White</h3>
+<p>White frames look fresh in kids&#39; rooms and light Scandinavian-style rooms, but show dirt more easily.</p>
+<h3 id="natural-wood">Natural wood</h3>
+<p>Wood tones suit traditional rooms and pair well with sheesham, walnut and teak furniture. Match the wood tone closely to your furniture, or choose a clear contrast.</p>
+<h2 id="frame-width-and-mirror-size">Frame width and mirror size</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror size</th>
+<th>Frame width</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small (under 24 in)</td>
+<td>Thin to medium, 0.5 to 1.5 in</td>
+</tr>
+<tr>
+<td>Medium (24 to 36 in)</td>
+<td>Thin for modern, wide for decorative</td>
+</tr>
+<tr>
+<td>Large and full length</td>
+<td>Thin aluminium for lightness</td>
+</tr>
+<tr>
+<td>Statement over sofa</td>
+<td>Wide decorative frame, 2 to 4 in</td>
+</tr>
+</tbody></table>
+<p>A thin frame keeps the focus on the mirror. A wide frame turns the mirror into a piece of art.</p>
+<h2 id="framed-mirrors-with-led-lights">Framed mirrors with LED lights</h2>
+<p>Frames and LED lighting work together. A backlit framed mirror glows around the frame onto the wall. The <a href="/products/framed-backlit-led-mirror">Framed Backlit LED Mirror</a> combines a metal frame with a backlight. For a full comparison of light types, read <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit mirrors</a>.</p>
+<p>If you want the frame without the wiring, the <a href="/products/framed-rectangle-mirror">Framed Rectangle Mirror</a> is plain glass in a brushed aluminium frame: matt black, gold, rose gold or silver. Sizes run from 24 × 36 inches at Rs 18,500 to 36 × 60 inches at Rs 32,500.</p>
+<h2 id="framed-mirrors-in-humid-rooms">Framed mirrors in humid rooms</h2>
+<p>Bathrooms and kitchens in Pakistan are humid, especially in summer and monsoon. In these rooms:</p>
+<ul>
+<li>Choose aluminium, PVC or sealed metal frames.</li>
+<li>Avoid raw wood and MDF frames, which swell and crack.</li>
+<li>Leave a small gap behind the mirror for air to move.</li>
+<li>Use an exhaust fan after showers.</li>
+</ul>
+<h2 id="how-framed-mirrors-are-hung">How framed mirrors are hung</h2>
+<ul>
+<li><strong>D-rings and wire:</strong> common on small decorative mirrors.</li>
+<li><strong>Keyhole slots:</strong> slots in the back of the frame slide over screws in the wall.</li>
+<li><strong>Cleat:</strong> a strip on the wall and one on the mirror lock together; best for heavy frames.</li>
+<li><strong>Stand:</strong> for standing framed mirrors.</li>
+</ul>
+<p>Always fix into brick with rawl plugs, not into plaster alone.</p>
+<h2 id="framed-mirrors-for-gallery-walls">Framed mirrors for gallery walls</h2>
+<p>Mixing frames on a gallery wall works best if one thing stays the same: all gold frames in different shapes, or different frames in the same shape. Our <a href="/guides/wall-mirror-decor-ideas">mirror wall design guide</a> explains how to plan a gallery wall step by step.</p>
+<h2 id="comparing-framed-mirror-quotes">Comparing framed mirror quotes</h2>
+<ol>
+<li>Is the price for the glass size or the outer frame size?</li>
+<li>What material is the frame, and is it solid or hollow?</li>
+<li>What thickness is the glass?</li>
+<li>How is it hung, and are fixings included?</li>
+<li>Is the finish painted, powder-coated or plated?</li>
+<li>What happens if it arrives damaged? We remake any mirror broken in delivery.</li>
+</ol>
+<h2 id="cleaning-by-frame-type">Cleaning by frame type</h2>
+<table>
+<thead>
+<tr>
+<th>Frame</th>
+<th>How to clean</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aluminium</td>
+<td>Damp cloth, then dry</td>
+</tr>
+<tr>
+<td>PVC</td>
+<td>Damp cloth with mild soap</td>
+</tr>
+<tr>
+<td>Wood</td>
+<td>Dry or barely damp cloth; occasional furniture polish</td>
+</tr>
+<tr>
+<td>Gold or brass finish</td>
+<td>Dry soft cloth only; avoid chemicals that strip the finish</td>
+</tr>
+<tr>
+<td>Rattan</td>
+<td>Soft brush or vacuum brush attachment</td>
+</tr>
+</tbody></table>
+<p>Never spray glass cleaner directly where the glass meets the frame. It soaks into the edge and can damage both.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Wood frames in steamy bathrooms:</strong> they swell and crack.</li>
+<li><strong>Mixing too many metals in one room.</strong></li>
+<li><strong>A heavy frame on weak fixings.</strong></li>
+<li><strong>Frame too thin for a large mirror:</strong> the glass can flex.</li>
+<li><strong>Cheap paint finishes on frames that chip within months.</strong></li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Frame profile:</strong> the shape and width of the frame cross-section.</li>
+<li><strong>Powder coating:</strong> a hard, baked paint finish on metal.</li>
+<li><strong>Rebate:</strong> the recess in a frame where the glass sits.</li>
+<li><strong>PVC:</strong> a plastic frame material that resists water.</li>
+</ul>
+<h2 id="looking-after-the-frame">Looking after the frame</h2>
+<p>Dust aluminium with a dry, soft cloth. For sticky marks use a cloth dampened with plain water, then dry it. Avoid steel wool, scouring powder and strong bathroom acid, because they can damage the finish for good.</p>
+<p>Spray glass cleaner on the cloth. Liquid sprayed on the glass runs down behind the bottom edge of the frame and can spoil the silvering over time.</p>
+<h2 id="ordering-a-framed-mirror">Ordering a framed mirror</h2>
+<p>Choose the size and frame colour, then confirm the quote. Payment is in full and in advance, and the mirror is made in about 7 days. Delivery charges are confirmed in your quote. If it breaks in delivery, we remake it at no cost. You can see every metal-framed design in the <a href="/collections/aluminium-frame-mirrors">aluminium frame mirrors collection</a>.</p>
+<p>For ideas on placing framed mirrors, see our <a href="/collections/wall-mirrors">wall mirror designs</a> and the <a href="/guides/wall-mirror-decor-ideas">mirror wall design ideas</a> guide.</p>
+43:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$46"}}]
+47:T8b1,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which frame is best for a mirror?","acceptedAnswer":{"@type":"Answer","text":"Aluminium is the most practical for tall mirrors and humid rooms. PVC suits small, low-cost mirrors, and wood suits traditional rooms that stay dry."}},{"@type":"Question","name":"What is the price of an aluminium frame mirror in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our Aluminium Frame Standing Mirror costs Rs 15,999 to Rs 23,999. The wall-hung Framed Rectangle Mirror costs Rs 18,500 to Rs 32,500."}},{"@type":"Question","name":"Do aluminium mirror frames rust?","acceptedAnswer":{"@type":"Answer","text":"No, aluminium does not rust. Wipe it dry after splashes to keep the finish looking clean."}},{"@type":"Question","name":"Which frame colours can I choose?","acceptedAnswer":{"@type":"Answer","text":"Matt black, gold, rose gold and silver on the Aluminium Frame Standing Mirror."}},{"@type":"Question","name":"Is a black or gold mirror frame better?","acceptedAnswer":{"@type":"Answer","text":"Black suits modern rooms with white or grey walls. Gold suits cream walls, warm lighting and brown furniture."}},{"@type":"Question","name":"Can a wooden mirror frame be used in a bathroom?","acceptedAnswer":{"@type":"Answer","text":"It is risky without good ventilation, because wood reacts to damp. Aluminium is a safer choice."}},{"@type":"Question","name":"Can you cut glass for a frame I already have?","acceptedAnswer":{"@type":"Answer","text":"Send the inside width and height of the frame on the custom size page and we will tell you whether we can do it."}},{"@type":"Question","name":"Does the Aluminium Frame Standing Mirror have lights?","acceptedAnswer":{"@type":"Answer","text":"No. It is a plain mirror with no wiring, so it can stand away from a socket."}},{"@type":"Question","name":"Can I get a size that is not listed?","acceptedAnswer":{"@type":"Answer","text":"Yes. Give us the width and height in inches and we will quote for it."}},{"@type":"Question","name":"How long does a framed mirror take to make?","acceptedAnswer":{"@type":"Answer","text":"About 7 days. Delivery charges are confirmed in your quote."}}]}44:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","Which frame is best for a mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which frame is best for a mirror?"}],["$","p",null,{"children":"Aluminium is the most practical for tall mirrors and humid rooms. PVC suits small, low-cost mirrors, and wood suits traditional rooms that stay dry."}]]}],["$","details","What is the price of an aluminium frame mirror in Pakistan?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is the price of an aluminium frame mirror in Pakistan?"}],["$","p",null,{"children":"Our Aluminium Frame Standing Mirror costs Rs 15,999 to Rs 23,999. The wall-hung Framed Rectangle Mirror costs Rs 18,500 to Rs 32,500."}]]}],["$","details","Do aluminium mirror frames rust?",{"className":"$undefined","children":[["$","summary",null,{"children":"Do aluminium mirror frames rust?"}],["$","p",null,{"children":"No, aluminium does not rust. Wipe it dry after splashes to keep the finish looking clean."}]]}],["$","details","Which frame colours can I choose?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which frame colours can I choose?"}],["$","p",null,{"children":"Matt black, gold, rose gold and silver on the Aluminium Frame Standing Mirror."}]]}],["$","details","Is a black or gold mirror frame better?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is a black or gold mirror frame better?"}],["$","p",null,{"children":"Black suits modern rooms with white or grey walls. Gold suits cream walls, warm lighting and brown furniture."}]]}],["$","details","Can a wooden mirror frame be used in a bathroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can a wooden mirror frame be used in a bathroom?"}],["$","p",null,{"children":"It is risky without good ventilation, because wood reacts to damp. Aluminium is a safer choice."}]]}],["$","details","Can you cut glass for a frame I already have?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can you cut glass for a frame I already have?"}],["$","p",null,{"children":"Send the inside width and height of the frame on the custom size page and we will tell you whether we can do it."}]]}],["$","details","Does the Aluminium Frame Standing Mirror have lights?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Does the Aluminium Frame Standing Mirror have lights?"}],["$","p",null,{"children":"No. It is a plain mirror with no wiring, so it can stand away from a socket."}]]}],["$","details","Can I get a size that is not listed?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can I get a size that is not listed?"}],["$","p",null,{"children":"Yes. Give us the width and height in inches and we will quote for it."}]]}],["$","details","How long does a framed mirror take to make?",{"className":"faq-extra","children":[["$","summary",null,{"children":"How long does a framed mirror take to make?"}],["$","p",null,{"children":"About 7 days. Delivery charges are confirmed in your quote."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$47"}}]]}]
+45:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}]]}]]}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+48:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Mirror Frame Design Guide: Aluminium, PVC or Wood?"}],["$","meta","1",{"name":"description","content":"Compare aluminium, PVC and wooden mirror frames, pick a colour that suits your room, and see real prices for framed mirrors in Pakistan from Rs 3,196."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/mirror-frame-design-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Mirror Frame Design Guide: Aluminium, PVC or Wood?"}],["$","meta","8",{"property":"og:description","content":"Compare aluminium, PVC and wooden mirror frames, pick a colour that suits your room, and see real prices for framed mirrors in Pakistan from Rs 3,196."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/mirror-frame-design-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/aluminium-frame-standing-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Mirror Frame Design Guide: Aluminium, PVC or Wood?"}],["$","meta","16",{"name":"twitter:description","content":"Compare aluminium, PVC and wooden mirror frames, pick a colour that suits your room, and see real prices for framed mirrors in Pakistan from Rs 3,196."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/aluminium-frame-standing-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L48","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

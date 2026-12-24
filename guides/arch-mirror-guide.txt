@@ -1,0 +1,688 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","arch-mirror-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","arch-mirror-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","arch-mirror-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4b9,[{"@context":"https://schema.org","@type":"Article","headline":"Arch mirror guide: proportions, sizes, placement and price","description":"How to choose an arch mirror in Pakistan: the right proportions, sizes for basins, consoles and bedrooms, framed or LED, how to hang one straight, and prices.","url":"https://glowglass.pk/guides/arch-mirror-guide","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/arch-window-led-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/arch-mirror-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"Arch mirror guide: proportions, sizes, placement and price","item":"https://glowglass.pk/guides/arch-mirror-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","Arch mirror guide: proportions, sizes, placement and price"]}],["$","h1",null,{"className":"section-title","children":"Arch mirror guide: proportions, sizes, placement and price"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","20 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/arch-window-led-mirror-sm.webp","alt":"Arch Window LED Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Arch Window LED Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 10,350"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/arch-window-led-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","arch-half-moon-or-semi-circle",{"children":["$","a",null,{"href":"#arch-half-moon-or-semi-circle","children":"Arch, half moon or semi circle?"}]}],["$","li","four-arch-mirrors-compared",{"children":["$","a",null,{"href":"#four-arch-mirrors-compared","children":"Four arch mirrors compared"}]}],["$","li","getting-the-proportions-right",{"children":["$","a",null,{"href":"#getting-the-proportions-right","children":"Getting the proportions right"}]}],["$","li","you-get-less-mirror-at-the-top-than-you-think",{"children":["$","a",null,{"href":"#you-get-less-mirror-at-the-top-than-you-think","children":"You get less mirror at the top than you think"}]}],["$","li","arch-mirror-sizes-for-each-room",{"children":["$","a",null,{"href":"#arch-mirror-sizes-for-each-room","children":"Arch mirror sizes for each room"}]}],["$","li","check-the-ceiling-height",{"children":["$","a",null,{"href":"#check-the-ceiling-height","children":"Check the ceiling height"}]}],["$","li","framed-or-frameless",{"children":["$","a",null,{"href":"#framed-or-frameless","children":"Framed or frameless?"}]}],["$","li","frame-colours-for-an-arch-mirror",{"children":"$L2f"}],"$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40"]}]]}],"$L41"]}]]}],"$L42","$L43"]
+2f:["$","a",null,{"href":"#frame-colours-for-an-arch-mirror","children":"Frame colours for an arch mirror"}]
+30:["$","li","arch-mirror-with-or-without-led",{"children":["$","a",null,{"href":"#arch-mirror-with-or-without-led","children":"Arch mirror with or without LED?"}]}]
+31:["$","li","arch-mirrors-in-the-bathroom",{"children":["$","a",null,{"href":"#arch-mirrors-in-the-bathroom","children":"Arch mirrors in the bathroom"}]}]
+32:["$","li","arch-mirrors-in-the-bedroom",{"children":["$","a",null,{"href":"#arch-mirrors-in-the-bedroom","children":"Arch mirrors in the bedroom"}]}]
+33:["$","li","arch-mirrors-in-the-entrance-and-lounge",{"children":["$","a",null,{"href":"#arch-mirrors-in-the-entrance-and-lounge","children":"Arch mirrors in the entrance and lounge"}]}]
+34:["$","li","using-arches-with-the-architecture-you-have",{"children":["$","a",null,{"href":"#using-arches-with-the-architecture-you-have","children":"Using arches with the architecture you have"}]}]
+35:["$","li","can-you-turn-a-rectangle-mirror-into-an-arch",{"children":["$","a",null,{"href":"#can-you-turn-a-rectangle-mirror-into-an-arch","children":"Can you turn a rectangle mirror into an arch?"}]}]
+36:["$","li","how-to-hang-an-arch-mirror-straight",{"children":["$","a",null,{"href":"#how-to-hang-an-arch-mirror-straight","children":"How to hang an arch mirror straight"}]}]
+37:["$","li","how-high-should-an-arch-mirror-hang",{"children":["$","a",null,{"href":"#how-high-should-an-arch-mirror-hang","children":"How high should an arch mirror hang?"}]}]
+38:["$","li","styling-around-an-arch",{"children":["$","a",null,{"href":"#styling-around-an-arch","children":"Styling around an arch"}]}]
+39:["$","li","are-arch-mirrors-still-in-style",{"children":["$","a",null,{"href":"#are-arch-mirrors-still-in-style","children":"Are arch mirrors still in style?"}]}]
+3a:["$","li","safety",{"children":["$","a",null,{"href":"#safety","children":"Safety"}]}]
+3b:["$","li","care",{"children":["$","a",null,{"href":"#care","children":"Care"}]}]
+3c:["$","li","arch-mirror-prices-in-pakistan",{"children":["$","a",null,{"href":"#arch-mirror-prices-in-pakistan","children":"Arch mirror prices in Pakistan"}]}]
+3d:["$","li","which-arch-should-you-buy",{"children":["$","a",null,{"href":"#which-arch-should-you-buy","children":"Which arch should you buy?"}]}]
+3e:["$","li","common-mistakes",{"children":["$","a",null,{"href":"#common-mistakes","children":"Common mistakes"}]}]
+3f:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+40:["$","li","how-to-order",{"children":["$","a",null,{"href":"#how-to-order","children":"How to order"}]}]
+44:T68d4,<p>An arch mirror has a flat base, straight sides and a rounded top. It is the shape of an old window or a doorway, which is why it looks at home in Lahore, where arches turn up in everything from the Walled City to new houses in DHA.</p>
+<p>The shape is forgiving in some ways and strict in others. It softens a room full of straight lines, but its height has to be right, and the flat base shows every millimetre of tilt. This guide covers proportions, sizes for each room, framed and lit versions, and how to hang one properly.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>Best proportion:</strong> height about 1.5 to 2 times the width.</li>
+<li><strong>Single basin:</strong> 18 to 24 inches wide.</li>
+<li><strong>Above a console:</strong> 24 to 36 inches wide, with the base 6 to 10 inches above the table.</li>
+<li><strong>Full length:</strong> 72 inches tall, 30 or 36 inches wide.</li>
+<li><strong>Narrow gap beside a door or between cabinets:</strong> 18 × 36 inches.</li>
+<li><strong>No wiring in the wall:</strong> choose a framed arch without light.</li>
+<li><strong>Bathroom:</strong> choose an LED arch with the anti-fog option.</li>
+<li><strong>Price:</strong> Rs 10,350 to Rs 35,500 for the four arches in this guide.</li>
+</ul>
+<h2 id="arch-half-moon-or-semi-circle">Arch, half moon or semi circle?</h2>
+<p>Sellers use these names loosely, so check the drawing as well as the title.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Shape</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arch</td>
+<td>Straight sides, rounded top, flat base</td>
+<td>Basins, consoles, bedrooms</td>
+</tr>
+<tr>
+<td>Arch window</td>
+<td>A slim arch, narrow for its height</td>
+<td>Tight walls, pairs</td>
+</tr>
+<tr>
+<td>Half Moon (our name)</td>
+<td>A large, tall arch with a domed top</td>
+<td>Vanities and full length dressing</td>
+</tr>
+<tr>
+<td>Semi circle</td>
+<td>A true half circle, wider than it is tall</td>
+<td>Above consoles and low furniture</td>
+</tr>
+<tr>
+<td>Cathedral or Gothic</td>
+<td>Arch that comes to a point</td>
+<td>Decorative, traditional rooms</td>
+</tr>
+<tr>
+<td>Segmental arch</td>
+<td>A gentle curve across the top, not a full half circle</td>
+<td>Wide mirrors, low ceilings</td>
+</tr>
+</tbody></table>
+<p>A mirror sold as a half moon in one shop may be a tall arch, and in another a half circle. Ask for the width, the full height and the height of the straight sides. With those three numbers, there is no confusion.</p>
+<p>If you want the low, wide half circle for a console, that shape is covered in our <a href="/guides/console-table-mirror-guide">console table and mirror guide</a>.</p>
+<h2 id="four-arch-mirrors-compared">Four arch mirrors compared</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Frame</th>
+<th>Light</th>
+<th>Sizes (inches)</th>
+<th>Price</th>
+<th>Who it suits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/arch-window-led-mirror">Arch Window LED Mirror</a></td>
+<td>None</td>
+<td>Backlit, touch dimmer</td>
+<td>18 × 30, 18 × 36, 24 × 42</td>
+<td>Rs 10,350 to Rs 17,000</td>
+<td>Narrow walls and small basins</td>
+</tr>
+<tr>
+<td><a href="/products/arch-window-framed-mirror">Arch Window Framed Mirror</a></td>
+<td>Slim metal: black, gold, silver, rose gold or champagne</td>
+<td>None</td>
+<td>18 × 30, 18 × 36, 24 × 42</td>
+<td>Rs 10,400 to Rs 14,300</td>
+<td>Entrances and bedrooms without wiring</td>
+</tr>
+<tr>
+<td><a href="/products/framed-arched-led-mirror">Framed Arched LED Mirror</a></td>
+<td>Slim metal: matt black, gold, rose gold or silver</td>
+<td>Backlit, touch dimmer</td>
+<td>24 × 36 to 36 × 60</td>
+<td>Rs 20,500 to Rs 35,500</td>
+<td>Vanities and feature walls</td>
+</tr>
+<tr>
+<td><a href="/products/half-moon-led-mirror">Half Moon LED Mirror</a></td>
+<td>None</td>
+<td>Backlit, touch dimmer</td>
+<td>30 × 48 to 36 × 72</td>
+<td>Rs 20,000 to Rs 32,000</td>
+<td>Large vanities, full length dressing</td>
+</tr>
+</tbody></table>
+<p>All four use 5 mm silver-backed glass. The three LED arches offer warm, natural and cool light. They are backlit, so the light falls on the wall around the arch. You can browse them all, with semi circles, on the <a href="/collections/arch-mirrors">arch mirrors</a> page.</p>
+<h2 id="getting-the-proportions-right">Getting the proportions right</h2>
+<p>The best-looking arches have a top that is a full half circle. The curve then takes up half the width of the mirror in height, and the rest is straight side.</p>
+<p>The balance between curve and side is what makes an arch look elegant or squat. Divide the height by the width:</p>
+<ul>
+<li><strong>Under 1.4:</strong> wide and heavy, like a tunnel. Useful over a wide vanity.</li>
+<li><strong>1.5 to 1.8:</strong> balanced. The classic window look.</li>
+<li><strong>2.0:</strong> slim and tall.</li>
+<li><strong>Over 2.2:</strong> like a doorway. Best as a full length mirror.</li>
+</ul>
+<p>This table assumes a full half-circle top, and shows how our sizes work out.</p>
+<table>
+<thead>
+<tr>
+<th>Size (inches)</th>
+<th>Height ÷ width</th>
+<th>Curved part</th>
+<th>Straight sides</th>
+<th>How it looks</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>18 × 30</td>
+<td>1.7</td>
+<td>9 in</td>
+<td>21 in</td>
+<td>Small window</td>
+</tr>
+<tr>
+<td>18 × 36</td>
+<td>2.0</td>
+<td>9 in</td>
+<td>27 in</td>
+<td>Slim</td>
+</tr>
+<tr>
+<td>24 × 36</td>
+<td>1.5</td>
+<td>12 in</td>
+<td>24 in</td>
+<td>Balanced</td>
+</tr>
+<tr>
+<td>24 × 42</td>
+<td>1.75</td>
+<td>12 in</td>
+<td>30 in</td>
+<td>Balanced, taller</td>
+</tr>
+<tr>
+<td>24 × 48</td>
+<td>2.0</td>
+<td>12 in</td>
+<td>36 in</td>
+<td>Slim</td>
+</tr>
+<tr>
+<td>30 × 48</td>
+<td>1.6</td>
+<td>15 in</td>
+<td>33 in</td>
+<td>Balanced</td>
+</tr>
+<tr>
+<td>36 × 48</td>
+<td>1.3</td>
+<td>18 in</td>
+<td>30 in</td>
+<td>Wide</td>
+</tr>
+<tr>
+<td>30 × 54</td>
+<td>1.8</td>
+<td>15 in</td>
+<td>39 in</td>
+<td>Balanced, tall</td>
+</tr>
+<tr>
+<td>36 × 60</td>
+<td>1.7</td>
+<td>18 in</td>
+<td>42 in</td>
+<td>Balanced, large</td>
+</tr>
+<tr>
+<td>30 × 72</td>
+<td>2.4</td>
+<td>15 in</td>
+<td>57 in</td>
+<td>Doorway</td>
+</tr>
+<tr>
+<td>36 × 72</td>
+<td>2.0</td>
+<td>18 in</td>
+<td>54 in</td>
+<td>Tall, full length</td>
+</tr>
+</tbody></table>
+<p>If you are ordering a custom size, keep the ratio between 1.5 and 2 unless you have a reason not to. An arch that is nearly as wide as it is tall loses its straight sides and starts to look like a loaf of bread.</p>
+<h2 id="you-get-less-mirror-at-the-top-than-you-think">You get less mirror at the top than you think</h2>
+<p>The corners of an arch are missing, so the top few inches are narrower than the rest. On a 24 inch wide arch, the glass starts to curve in 12 inches below the top.</p>
+<p>This has a practical result. With a rectangle, the top of your head can be near the top edge. With an arch, your head should sit below the start of the curve, or the glass narrows around your face. Allow about 6 inches more height than you would for a rectangle. If a 24 × 36 rectangle suited your last bathroom, look at 24 × 42 in an arch.</p>
+<h2 id="arch-mirror-sizes-for-each-room">Arch mirror sizes for each room</h2>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Width</th>
+<th>Suggested sizes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Small basin, up to 24 inches</td>
+<td>18 to 22 inches</td>
+<td>18 × 30, 18 × 36</td>
+</tr>
+<tr>
+<td>30 inch vanity</td>
+<td>24 to 28 inches</td>
+<td>24 × 36, 24 × 42, 24 × 48</td>
+</tr>
+<tr>
+<td>36 to 42 inch vanity</td>
+<td>30 to 36 inches</td>
+<td>30 × 48, 36 × 48</td>
+</tr>
+<tr>
+<td>Double vanity</td>
+<td>Two arches, 18 to 24 inches each</td>
+<td>Pair of 24 × 42</td>
+</tr>
+<tr>
+<td>Console, 36 inches</td>
+<td>24 to 27 inches</td>
+<td>24 × 42</td>
+</tr>
+<tr>
+<td>Console, 48 inches</td>
+<td>32 to 36 inches</td>
+<td>36 × 48, 36 × 60 in a high entrance</td>
+</tr>
+<tr>
+<td>Dressing table</td>
+<td>Two-thirds of the table</td>
+<td>24 × 42, 30 × 48</td>
+</tr>
+<tr>
+<td>Full length in a bedroom</td>
+<td>30 to 36 inches</td>
+<td>30 × 72, 36 × 72</td>
+</tr>
+<tr>
+<td>Gap between cabinets</td>
+<td>The gap less 4 inches</td>
+<td>18 × 30, 18 × 36</td>
+</tr>
+</tbody></table>
+<h2 id="check-the-ceiling-height">Check the ceiling height</h2>
+<p>An arch points upwards, so it needs wall above it. Leave at least 8 to 12 inches of clear wall between the top of the curve and the ceiling, cornice or false ceiling. With less than that, the arch looks trapped.</p>
+<p>For example, a 60 inch arch with its base 40 inches from the floor reaches 100 inches. In a room with a 9 foot ceiling (108 inches), that leaves 8 inches, which is the minimum. With a 10 foot ceiling you have 20 inches, and it looks comfortable.</p>
+<p>If your bathroom has a low false ceiling, use a shorter arch such as 24 × 36, or choose a different shape.</p>
+<h2 id="framed-or-frameless">Framed or frameless?</h2>
+<p><strong>Frameless</strong> arches show a polished glass edge. They suit modern bathrooms and pale walls, and look light even in large sizes. With a backlight, the glow becomes the outline.</p>
+<p><strong>Framed</strong> arches have a drawn line around them, so the shape is visible from across the room in daylight. Because the outline of an arch is its whole appeal, a frame does more for an arch than it does for a rectangle.</p>
+<p>Choose a frame if:</p>
+<ul>
+<li>The wall is a similar colour to what the mirror reflects, and the shape would get lost.</li>
+<li>The mirror is in a lounge, bedroom or entrance and works as decoration.</li>
+<li>There is a metal in the room that you want to repeat.</li>
+</ul>
+<p>Choose frameless if:</p>
+<ul>
+<li>You have a backlit mirror on a dark or textured wall.</li>
+<li>The bathroom already has two metal finishes.</li>
+<li>You want the lowest price for an LED arch. At 30 × 48 inches, the frameless Half Moon is Rs 20,000 and the Framed Arched LED is Rs 27,200.</li>
+</ul>
+<h2 id="frame-colours-for-an-arch-mirror">Frame colours for an arch mirror</h2>
+<table>
+<thead>
+<tr>
+<th>Colour</th>
+<th>Where it works</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gold</td>
+<td>Cream, beige, green and maroon walls; wooden furniture; brass lamps</td>
+</tr>
+<tr>
+<td>Champagne</td>
+<td>Light marble and pale walls, where bright gold is too strong</td>
+</tr>
+<tr>
+<td>Matt black</td>
+<td>White or grey walls, black window frames, modern rooms</td>
+</tr>
+<tr>
+<td>Silver</td>
+<td>Chrome taps, blue and grey schemes</td>
+</tr>
+<tr>
+<td>Rose gold</td>
+<td>Blush, white and light grey bedrooms</td>
+</tr>
+</tbody></table>
+<p>A black arch on a white wall looks like a real window, and it is the strongest version of the style. A gold arch is softer, and sits better with traditional furniture. For more on matching metals, see the <a href="/guides/mirror-frame-design-guide">mirror frame design guide</a>.</p>
+<h2 id="arch-mirror-with-or-without-led">Arch mirror with or without LED?</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Choose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Main or guest bathroom</td>
+<td>LED arch, with anti-fog if there is a shower</td>
+</tr>
+<tr>
+<td>Entrance with no window</td>
+<td>LED arch</td>
+</tr>
+<tr>
+<td>Bedroom wall with no socket</td>
+<td>Framed arch without light</td>
+</tr>
+<tr>
+<td>Pair beside a sofa or doorway</td>
+<td>Framed arches without light</td>
+</tr>
+<tr>
+<td>Full length dressing corner</td>
+<td>Half Moon LED, for light on the wall around you</td>
+</tr>
+<tr>
+<td>Rented home</td>
+<td>Framed arch, with only wall fixings needed</td>
+</tr>
+</tbody></table>
+<p>The backlight traces the arch on the wall, so you see the shape twice, once in glass and once in light. It looks best on plaster painted in a solid colour such as sage, terracotta, beige or dark grey.</p>
+<p>A backlight gives a room glow and not a strong light on your face. If you will shave or do makeup at this mirror, keep a ceiling or wall light as well. Our <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit guide</a> explains why.</p>
+<p>Wiring an LED arch adds little to the price in the small sizes. At 18 × 30 inches, the lit Arch Window costs Rs 10,350 and the framed one without light Rs 10,400.</p>
+<h2 id="arch-mirrors-in-the-bathroom">Arch mirrors in the bathroom</h2>
+<p>A bathroom is mostly rectangles, and one arch is enough to change that.</p>
+<ul>
+<li><strong>Over a single basin:</strong> centre it on the tap. Leave 5 to 10 inches between the tap and the flat base.</li>
+<li><strong>Over twin basins:</strong> two slim arches look like a pair of windows. Keep them the same size and height, with at least 4 to 6 inches of tile between them.</li>
+<li><strong>In a narrow washroom:</strong> an 18 × 36 inch arch gives you a useful reflection in a space where a 24 inch mirror will not fit.</li>
+<li><strong>With an arched niche or shower opening:</strong> repeat the arch once and stop. Three arches in a small bathroom look like a theme restaurant.</li>
+</ul>
+<p>The Arch Window LED and the Framed Arched LED can have an anti-fog pad, and the Half Moon is made with one. The framed arch without light can go in a well-ventilated bathroom, away from the shower. Keep LED mirrors out of the direct spray.</p>
+<p>For tile and tap combinations across all shapes, read the <a href="/guides/bathroom-mirror-design-guide">bathroom mirror design guide</a>.</p>
+<h2 id="arch-mirrors-in-the-bedroom">Arch mirrors in the bedroom</h2>
+<h3 id="as-a-dressing-mirror">As a dressing mirror</h3>
+<p>A 30 × 72 or 36 × 72 inch arch shows your whole outfit. The narrow top does not matter much here, because the top of the mirror is above your head. Put it beside the wardrobe with about 3 feet of clear floor in front. Sizing for tall mirrors is covered in our <a href="/guides/full-length-mirror-guide">full length mirror guide</a>.</p>
+<h3 id="above-a-dressing-table">Above a dressing table</h3>
+<p>A 24 × 42 inch arch suits a table about 36 inches wide. Hang the base low, since you will be sitting down.</p>
+<h3 id="beside-the-bed">Beside the bed</h3>
+<p>Two slim framed arches, one above each bedside table, add height and make the bed the centre of the wall. Hang both bases at the same height from the floor, not from the tables, in case the tables differ.</p>
+<h3 id="above-the-headboard">Above the headboard</h3>
+<p>It looks good in photos. If you do it, use firm fixings into brick and choose one of the smaller sizes. Many people prefer not to sleep under glass, and that is reason enough to choose another wall.</p>
+<h2 id="arch-mirrors-in-the-entrance-and-lounge">Arch mirrors in the entrance and lounge</h2>
+<p>In an entrance, a framed arch over a slim console looks like a window in a wall that has none. Choose one wide enough for the table, then check the ceiling.</p>
+<p>In a lounge, try these:</p>
+<ul>
+<li><strong>A pair on either side of a doorway or fireplace.</strong> Use the same size and the same height.</li>
+<li><strong>One large arch leaning or fixed on a side wall.</strong> It must be secured at the top with a bracket.</li>
+<li><strong>Three slim arches in a row.</strong> With gaps of 4 to 6 inches, they read as a set of windows. Keep the tops level.</li>
+<li><strong>Opposite a real window.</strong> The arch doubles the daylight and shows the garden again.</li>
+</ul>
+<p>Do not mix an arch with a pointed Gothic mirror on the same wall. They look like two attempts at the same idea.</p>
+<h2 id="using-arches-with-the-architecture-you-have">Using arches with the architecture you have</h2>
+<p>Some houses already have arches: a doorway, a veranda, a niche. An arch mirror works best when it follows them.</p>
+<ul>
+<li>Match the <strong>type</strong> of curve. A full half-circle mirror sits oddly next to a shallow, flattened doorway arch.</li>
+<li>Match the <strong>height</strong> if they share a wall. Line up the top of the mirror with the top of the opening, or go clearly lower.</li>
+<li>In a house with jharokha windows or jali work, a thin gold or black frame keeps the mirror quiet beside the detail.</li>
+<li>In a plain modern house, a single arch is the contrast, and it does not need support from other curved pieces.</li>
+</ul>
+<p>A mirror can also go inside an arched wall niche. Measure the niche in three places, as plaster niches are rarely exact, and make a cardboard template of the curve. Send us the template&#39;s measurements and a photo, and leave a small gap all round for fitting and air.</p>
+<h2 id="can-you-turn-a-rectangle-mirror-into-an-arch">Can you turn a rectangle mirror into an arch?</h2>
+<p>People ask this because they already own a rectangle. You have three options:</p>
+<ol>
+<li><strong>Have the glass cut.</strong> A curved cut on an old mirror is risky. The glass may crack, and the freshly cut edge exposes the silver backing to damp. Tempered glass cannot be cut at all.</li>
+<li><strong>Add an arched frame over it.</strong> A carpenter can make a frame with an arched opening. The corners of the rectangle are hidden behind it. This works in dry rooms.</li>
+<li><strong>Paint an arch on the wall behind it.</strong> This is cheap and cheerful, and suits a child&#39;s room or a rental.</li>
+</ol>
+<p>A new arch is usually the better buy if your mirror is LED, large or already spotted at the edges.</p>
+<h2 id="how-to-hang-an-arch-mirror-straight">How to hang an arch mirror straight</h2>
+<p>A circle hides a small tilt. An arch does not, because the eye compares the flat base with the furniture or the tile joints below it.</p>
+<ol>
+<li><strong>Make a template.</strong> Lay the mirror face down on a blanket and trace it on newspaper. Mark the hanging points on the paper.</li>
+<li><strong>Draw a centre line</strong> on the template, from the middle of the base to the top of the curve.</li>
+<li><strong>Find the centre on the wall.</strong> Use the tap, the console or the gap between cabinets, and draw a light vertical line with a spirit level.</li>
+<li><strong>Tape the template up,</strong> matching the two centre lines. Look at it from the door.</li>
+<li><strong>Check the base</strong> with a level. Tiles and consoles are not always straight. Where they disagree with the level, split the difference by eye, since a mirror that is truly level above a sloping table still looks wrong.</li>
+<li><strong>Drill through the marks</strong> into the brick behind the plaster, then fit rawl plugs.</li>
+<li><strong>Use two fixings at the same height,</strong> set apart near the start of the curve. One central hook lets the mirror swing.</li>
+<li><strong>Hang it with two people,</strong> remove the template marks and check the level once more.</li>
+</ol>
+<p>For tiles, start with a tile bit and no hammer action. For a gypsum wall, use cavity anchors or a stud. With a full length arch, add a bottom support or bracket, and fix the top if it leans.</p>
+<p>Our mirrors come with wall fixings and a fitting guide. For an LED arch, have the wire ready behind the position, on an earthed circuit, and on the UPS if you want the light during load-shedding.</p>
+<h2 id="how-high-should-an-arch-mirror-hang">How high should an arch mirror hang?</h2>
+<table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Where the base goes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Over a basin</td>
+<td>5 to 10 inches above the tap</td>
+</tr>
+<tr>
+<td>Over a console</td>
+<td>6 to 10 inches above the table top</td>
+</tr>
+<tr>
+<td>Over a chest of drawers</td>
+<td>8 to 10 inches above it</td>
+</tr>
+<tr>
+<td>On a wall with nothing below</td>
+<td>Centre of the mirror about 60 inches from the floor</td>
+</tr>
+<tr>
+<td>Full length</td>
+<td>4 to 8 inches above the floor</td>
+</tr>
+<tr>
+<td>Bedside pair</td>
+<td>Same height from the floor on both sides</td>
+</tr>
+</tbody></table>
+<p>With an arch, judge &quot;centre&quot; from the straight-sided part and not the full height. The curved top carries less visual weight, so hanging it an inch or two higher than a rectangle often looks right.</p>
+<h2 id="styling-around-an-arch">Styling around an arch</h2>
+<ul>
+<li><strong>Below it:</strong> one tall item to the side and one low item in the middle. Do not put anything pointed directly under the top of the curve.</li>
+<li><strong>Beside it:</strong> plain wall, or one tall plant. Pictures close to a curve leave awkward gaps.</li>
+<li><strong>On the wall:</strong> a solid paint colour shows the outline best. Vertical panelling works if the arch sits inside one panel.</li>
+<li><strong>Lighting:</strong> wall lights on either side should be level with the start of the curve.</li>
+<li><strong>Curtains and fabric:</strong> plain or with a small pattern. The shape is already the decoration.</li>
+</ul>
+<h2 id="are-arch-mirrors-still-in-style">Are arch mirrors still in style?</h2>
+<p>Yes. They have been popular for several years, and the question now is whether they will date. Arches have been used in buildings for thousands of years, so the shape itself is not a fashion. What dates is the fashionable version: an oversized black arch leaning in every corner of every home.</p>
+<p>To keep yours looking good for longer:</p>
+<ul>
+<li>Pick classic proportions and a thin frame.</li>
+<li>Fit it to a purpose, such as a basin, a console or a dressing corner, and not only to fill an empty wall.</li>
+<li>Use one arch, or one pair, in a room.</li>
+</ul>
+<h2 id="safety">Safety</h2>
+<ul>
+<li>A tall arch that leans must be fixed to the wall at the top. This matters most with children, pets and busy corridors.</li>
+<li>Ask about safety backing film for a low mirror in a child&#39;s room.</li>
+<li>Mirrors 60 inches and taller need two people to carry and hang. Check the stairs, the lift and the door before ordering.</li>
+<li>Carry an arch upright by its straight sides. Do not lift it by the curved top.</li>
+<li>Never rest the curved part on the floor. All the weight then sits on one small point of the glass.</li>
+</ul>
+<h2 id="care">Care</h2>
+<ul>
+<li>Wipe from the top of the curve down, so that drips do not run over clean glass.</li>
+<li>Spray the cleaner on the cloth and not on the mirror.</li>
+<li>Clean metal frames with a soft, dry cloth. Avoid acid and bleach.</li>
+<li>Dry the flat base in a bathroom, where water collects.</li>
+<li>On an LED arch, dust behind the edge with a dry brush twice a year. Dust there dims the halo.</li>
+</ul>
+<h2 id="arch-mirror-prices-in-pakistan">Arch mirror prices in Pakistan</h2>
+<table>
+<thead>
+<tr>
+<th>Size (inches)</th>
+<th>Arch Window LED</th>
+<th>Arch Window Framed (no light)</th>
+<th>Framed Arched LED</th>
+<th>Half Moon LED</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>18 × 30</td>
+<td>Rs 10,350</td>
+<td>Rs 10,400</td>
+<td>Custom</td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>18 × 36</td>
+<td>Rs 12,100</td>
+<td>Rs 11,700</td>
+<td>Custom</td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>24 × 36</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 20,500</td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>24 × 42</td>
+<td>Rs 17,000</td>
+<td>Rs 14,300</td>
+<td>Custom</td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>24 × 48</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 23,600</td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>30 × 48</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 27,200</td>
+<td>Rs 20,000</td>
+</tr>
+<tr>
+<td>36 × 48</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 31,000</td>
+<td>Custom</td>
+</tr>
+<tr>
+<td>30 × 54</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 31,000</td>
+<td>Rs 22,500</td>
+</tr>
+<tr>
+<td>36 × 60</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 35,500</td>
+<td>Rs 26,500</td>
+</tr>
+<tr>
+<td>30 × 72</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 28,500</td>
+</tr>
+<tr>
+<td>36 × 72</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Custom</td>
+<td>Rs 32,000</td>
+</tr>
+</tbody></table>
+<p>&quot;Custom&quot; means the size is not on the standard list, and we quote for it. An arch takes longer to cut and polish than a rectangle, which is why it can cost more for the same width and height. A Bluetooth speaker is available on the Half Moon. Extras are charged separately and confirmed in the quote.</p>
+<h2 id="which-arch-should-you-buy">Which arch should you buy?</h2>
+<table>
+<thead>
+<tr>
+<th>If you...</th>
+<th>Choose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Have a narrow wall or small basin</td>
+<td>Arch Window LED, 18 × 36</td>
+</tr>
+<tr>
+<td>Want decoration with no wiring</td>
+<td>Arch Window Framed, 24 × 42</td>
+</tr>
+<tr>
+<td>Want a frame that matches your taps, with light</td>
+<td>Framed Arched LED, 24 × 48 or 30 × 48</td>
+</tr>
+<tr>
+<td>Have a wide vanity and prefer no frame</td>
+<td>Half Moon LED, 30 × 48</td>
+</tr>
+<tr>
+<td>Need a full length dressing mirror</td>
+<td>Half Moon LED, 36 × 72</td>
+</tr>
+<tr>
+<td>Want a matching pair</td>
+<td>Two Arch Window mirrors, lit or framed</td>
+</tr>
+</tbody></table>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ol>
+<li><strong>Buying the same height as your old rectangle.</strong> Allow for the narrow top.</li>
+<li><strong>Forgetting the ceiling.</strong> An arch needs clear wall above it.</li>
+<li><strong>One central hook.</strong> It will tilt every time it is cleaned.</li>
+<li><strong>Too many curves.</strong> One arch, or one pair, per room.</li>
+<li><strong>Confusing width and height when ordering.</strong> Write &quot;24 wide × 42 high&quot; so nobody has to guess.</li>
+<li><strong>Trusting the name.</strong> Ask for a drawing if the listing says half moon.</li>
+<li><strong>Leaning a tall arch without a bracket.</strong></li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Springing line:</strong> the point where the straight side ends and the curve begins.</li>
+<li><strong>Rise:</strong> the height of the curved part.</li>
+<li><strong>Segmental arch:</strong> a shallow curve that is less than a half circle.</li>
+<li><strong>Jharokha:</strong> a projecting window, often arched, in traditional South Asian buildings.</li>
+<li><strong>Niche:</strong> a recess built into a wall.</li>
+<li><strong>Backlit:</strong> lit from behind, with the glow falling on the wall.</li>
+<li><strong>Polished edge:</strong> a smooth, finished glass edge with no frame.</li>
+</ul>
+<h2 id="how-to-order">How to order</h2>
+<p>Send the width, the full height and a photo of the wall. For a niche, add the height of the straight sides. We confirm the shape, finish, light and price in writing before you pay. Payment is in full in advance, and the mirror is made to order in about 7 days.</p>
+<p>We deliver in Lahore and ship to the rest of Pakistan by insured courier. Charges are confirmed in your quote, and a mirror broken in delivery is remade at no cost. Installation is not included. We discuss it after you order, once the mirror is ready to deliver. The LEDs have a 1-year warranty.</p>
+<p>For a size that is not in the table, ask for a <a href="/custom-size">custom size</a>. If you are still deciding between shapes, the <a href="/led-mirrors/round">round and arch mirrors</a> page shows the curved designs together.</p>
+<p>For an entrance, compare arches with other shapes in our <a href="/collections/console-table-mirrors">console table mirrors</a>.</p>
+41:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$44"}}]
+42:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What size arch mirror should I buy?",{"className":"$undefined","children":[["$","summary",null,{"children":"What size arch mirror should I buy?"}],["$","p",null,{"children":"Keep the width to about two-thirds to three-quarters of the furniture below, and the height at 1.5 to 2 times the width. Common sizes are 18 × 36 for small basins and 24 × 42 for consoles."}]]}],["$","details","Are arch mirrors still in style?",{"className":"$undefined","children":[["$","summary",null,{"children":"Are arch mirrors still in style?"}],["$","p",null,{"children":"Yes. The shape has been used in buildings for centuries, so a slim frame and classic proportions are unlikely to date quickly."}]]}],["$","details","What is the difference between an arch mirror and a half moon mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is the difference between an arch mirror and a half moon mirror?"}],["$","p",null,{"children":"The names overlap. Our Half Moon is a large, tall arch with a domed top. A true half circle, which is wider than it is tall, is our Semi Circle mirror."}]]}],["$","details","Can an arch mirror go in a bathroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can an arch mirror go in a bathroom?"}],["$","p",null,{"children":"Yes. Choose an LED arch with the anti-fog option if there is a shower, and keep it out of the direct spray."}]]}],["$","details","How do you hang an arch mirror straight?",{"className":"$undefined","children":[["$","summary",null,{"children":"How do you hang an arch mirror straight?"}],["$","p",null,{"children":"Use a paper template with a centre line, two fixings at the same height, and a spirit level on the flat base. Avoid a single central hook."}]]}],["$","details","Is a framed or frameless arch mirror better?",{"className":"$undefined","children":[["$","summary",null,{"children":"Is a framed or frameless arch mirror better?"}],["$","p",null,{"children":"A frame makes the shape stand out in lounges, bedrooms and entrances. Frameless looks lighter, and suits a backlit mirror in a modern bathroom."}]]}],["$","details","Can an arch mirror be used as a full length mirror?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can an arch mirror be used as a full length mirror?"}],["$","p",null,{"children":"Yes. Choose 72 inches high and 30 or 36 inches wide. If it leans, fix the top to the wall."}]]}],["$","details","How much does an arch mirror cost in Pakistan?",{"className":"faq-extra","children":[["$","summary",null,{"children":"How much does an arch mirror cost in Pakistan?"}],["$","p",null,{"children":"Our slim arches start at Rs 10,350 with LED and Rs 10,400 framed without light. Larger LED arches cost Rs 20,000 to Rs 35,500."}]]}],["$","details","Can I cut a rectangle mirror into an arch?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can I cut a rectangle mirror into an arch?"}],["$","p",null,{"children":"It is risky. The glass can crack, and the new edge leaves the backing open to damp. An arched frame over the rectangle, or a new mirror, is safer."}]]}],["$","details","Can you make an arch to fit a wall niche?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Can you make an arch to fit a wall niche?"}],["$","p",null,{"children":"Yes. Send the width, the full height, the height of the straight sides and a photo. A cardboard template of the curve helps, because plaster niches are rarely exact."}]]}]]}],"$L45"]}],"$L46"]}]
+43:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","bathroom-mirror-cabinet-guide",{"children":["$","$L2",null,{"href":"/guides/bathroom-mirror-cabinet-guide","children":"Bathroom mirror cabinet or mirror with shelf: how to choose"}]}]]}]]}]
+45:["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]]}]
+47:Ta5e,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What size arch mirror should I buy?","acceptedAnswer":{"@type":"Answer","text":"Keep the width to about two-thirds to three-quarters of the furniture below, and the height at 1.5 to 2 times the width. Common sizes are 18 × 36 for small basins and 24 × 42 for consoles."}},{"@type":"Question","name":"Are arch mirrors still in style?","acceptedAnswer":{"@type":"Answer","text":"Yes. The shape has been used in buildings for centuries, so a slim frame and classic proportions are unlikely to date quickly."}},{"@type":"Question","name":"What is the difference between an arch mirror and a half moon mirror?","acceptedAnswer":{"@type":"Answer","text":"The names overlap. Our Half Moon is a large, tall arch with a domed top. A true half circle, which is wider than it is tall, is our Semi Circle mirror."}},{"@type":"Question","name":"Can an arch mirror go in a bathroom?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose an LED arch with the anti-fog option if there is a shower, and keep it out of the direct spray."}},{"@type":"Question","name":"How do you hang an arch mirror straight?","acceptedAnswer":{"@type":"Answer","text":"Use a paper template with a centre line, two fixings at the same height, and a spirit level on the flat base. Avoid a single central hook."}},{"@type":"Question","name":"Is a framed or frameless arch mirror better?","acceptedAnswer":{"@type":"Answer","text":"A frame makes the shape stand out in lounges, bedrooms and entrances. Frameless looks lighter, and suits a backlit mirror in a modern bathroom."}},{"@type":"Question","name":"Can an arch mirror be used as a full length mirror?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose 72 inches high and 30 or 36 inches wide. If it leans, fix the top to the wall."}},{"@type":"Question","name":"How much does an arch mirror cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Our slim arches start at Rs 10,350 with LED and Rs 10,400 framed without light. Larger LED arches cost Rs 20,000 to Rs 35,500."}},{"@type":"Question","name":"Can I cut a rectangle mirror into an arch?","acceptedAnswer":{"@type":"Answer","text":"It is risky. The glass can crack, and the new edge leaves the backing open to damp. An arched frame over the rectangle, or a new mirror, is safer."}},{"@type":"Question","name":"Can you make an arch to fit a wall niche?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send the width, the full height, the height of the straight sides and a photo. A cardboard template of the curve helps, because plaster niches are rarely exact."}}]}46:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$47"}}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+48:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"Arch Mirror Guide: Sizes, Proportions & Where to Hang It"}],["$","meta","1",{"name":"description","content":"How to choose an arch mirror in Pakistan: the right proportions, sizes for basins, consoles and bedrooms, framed or LED, how to hang one straight, and prices."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/arch-mirror-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"Arch Mirror Guide: Sizes, Proportions & Where to Hang It"}],["$","meta","8",{"property":"og:description","content":"How to choose an arch mirror in Pakistan: the right proportions, sizes for basins, consoles and bedrooms, framed or LED, how to hang one straight, and prices."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/arch-mirror-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/arch-window-led-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Arch Mirror Guide: Sizes, Proportions & Where to Hang It"}],["$","meta","16",{"name":"twitter:description","content":"How to choose an arch mirror in Pakistan: the right proportions, sizes for basins, consoles and bedrooms, framed or LED, how to hang one straight, and prices."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/arch-window-led-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L48","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"

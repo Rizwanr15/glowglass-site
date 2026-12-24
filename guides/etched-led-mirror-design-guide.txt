@@ -1,0 +1,604 @@
+1:"$Sreact.fragment"
+2:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],""]
+3:I[5587,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+13:I[7150,[],""]
+:HL["/_next/static/css/35a785886cf26a46.css","style"]
+0:{"P":null,"b":"5mzmC4gkXkZvv4zRJGrKu","p":"","c":["","guides","etched-led-mirror-design-guide"],"i":false,"f":[[["",{"children":["guides",{"children":[["slug","etched-led-mirror-design-guide","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35a785886cf26a46.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en-PK","children":["$","body",null,{"id":"top","children":[["$","div",null,{"className":"topbar","children":"Delivered across Pakistan · Made to measure in 7 days"}],["$","header",null,{"className":"header","id":"header","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","nav",null,{"className":"nav","aria-label":"Main","children":[["$","$L2",null,{"href":"/shop","children":"Shop All"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom Size"}]]}],["$","a",null,{"href":"tel:+923211992225","className":"nav-phone","aria-label":"Call +92 321 1992225","children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"16","height":"16","fill":"none","stroke":"currentColor","strokeWidth":"1.8","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","span",null,{"children":"+92 321 1992225"}]]}],["$","$L2",null,{"href":"/custom-size","className":"nav-cta","children":"Get a Quote"}],["$","$L3",null,{}]]}],["$","main",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"section info","children":[["$","h1",null,{"className":"section-title","children":"This page doesn't exist"}],["$","p",null,{"className":"info-lead","children":"The link may be old or mistyped. Try one of these instead:"}],["$","div",null,{"className":"filters","style":{"flexWrap":"wrap"},"children":[["$","$L2",null,{"href":"/shop","className":"chip is-on","children":"Shop all mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","className":"chip","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","className":"chip","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","className":"chip","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","className":"chip","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","className":"chip","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","className":"chip","children":"Custom size"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"footer","children":[["$","div",null,{"className":"footer-cta","children":[["$","div",null,{"children":[["$","p",null,{"className":"footer-eyebrow","children":"Custom sizes · Delivered across Pakistan"}],["$","h2",null,{"className":"footer-headline","children":["Let's light up ",["$","em",null,{"children":"your"}]," wall."]}]]}],["$","div",null,{"className":"footer-cta-actions","children":[["$","a",null,{"className":"btn btn--wa","href":"https://wa.me/923211992225","children":"Chat on WhatsApp"}],["$","$L2",null,{"className":"btn btn--outline-light","href":"/custom-size","children":"Get a custom quote"}]]}]]}],"$L6","$L7","$L8"]}],"$L9","$La","$Lb","$Lc","$Ld","$Le"]}]}]]}],{"children":["guides","$Lf",{"children":[["slug","etched-led-mirror-design-guide","d"],"$L10",{"children":["__PAGE__","$L11",{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+1e:I[1402,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],""]
+1f:I[5120,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+20:I[773,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+21:I[7851,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-82b3980613ff1db9.js"],"default"]
+24:I[4431,[],"OutletBoundary"]
+26:I[5278,[],"AsyncMetadataOutlet"]
+28:I[4431,[],"ViewportBoundary"]
+2a:I[4431,[],"MetadataBoundary"]
+2b:"$Sreact.suspense"
+6:["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L2",null,{"href":"/","className":"logo","aria-label":"GlowGlass home","children":["$","span",null,{"className":"brand brand--light","children":[["$","svg",null,{"className":"brand-mark","viewBox":"0 0 40 52","aria-hidden":"true","children":[["$","defs",null,{"children":[["$","linearGradient",null,{"id":"gg-led","x1":"0","y1":"0","x2":"0","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#ffe9bf"}],["$","stop",null,{"offset":"1","stopColor":"#f0a24a"}]]}],["$","linearGradient",null,{"id":"gg-glass","x1":"0","y1":"0","x2":"1","y2":"1","children":[["$","stop",null,{"offset":"0","stopColor":"#3d4146"}],["$","stop",null,{"offset":"1","stopColor":"#121417"}]]}]]}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"url(#gg-glass)"}],["$","path",null,{"d":"M11 44 26 11","stroke":"#fff","strokeOpacity":".16","strokeWidth":"5","strokeLinecap":"round"}],["$","path",null,{"d":"M6 49V20a14 14 0 0 1 28 0v29z","fill":"none","stroke":"url(#gg-led)","strokeWidth":"2.6"}]]}],["$","span",null,{"className":"brand-word","children":["glow",["$","b",null,{"children":"glass"}]]}]]}]}],["$","p",null,{"children":["LED mirrors, cut, wired and tested in our ","Lahore"," workshop and delivered to your door."]}],["$","ul",null,{"className":"footer-contact","children":[["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","path",null,{"d":"M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"}],["$","circle",null,{"cx":"12","cy":"9.5","r":"2.5"}]]}],["$","span",null,{"children":"Q Block, Johar Town, Lahore, Pakistan"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}]}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":[["$","circle",null,{"cx":"12","cy":"12","r":"9"}],["$","path",null,{"d":"M12 7v5l3 2"}]]}],["$","span",null,{"children":"Open 24 hours, 7 days"}]]}],["$","li",null,{"children":[["$","svg",null,{"viewBox":"0 0 24 24","width":"18","height":"18","fill":"none","stroke":"currentColor","strokeWidth":"1.6","aria-hidden":"true","children":["$","path",null,{"d":"m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7Z"}]}],["$","span",null,{"children":[["$","a",null,{"href":"https://maps.google.com/?cid=8300614440352504933","children":"Find us on Google"}]," · ",["$","a",null,{"href":"https://g.page/r/CWVcsN7atDFzEBM/review","children":"Leave a review"}]]}]]}]]}],["$","p",null,{"className":"footer-social","children":["Follow us: ",[["$","span","Facebook",{"children":[false,["$","a",null,{"href":"https://www.facebook.com/glowglass.pk","target":"_blank","rel":"noopener me","children":"Facebook"}]]}],["$","span","Instagram",{"children":[" · ",["$","a",null,{"href":"https://www.instagram.com/glowglass.pk/","target":"_blank","rel":"noopener me","children":"Instagram"}]]}],["$","span","TikTok",{"children":[" · ",["$","a",null,{"href":"https://www.tiktok.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"TikTok"}]]}],["$","span","Pinterest",{"children":[" · ",["$","a",null,{"href":"https://www.pinterest.com/glowglasssupport/","target":"_blank","rel":"noopener me","children":"Pinterest"}]]}],["$","span","Threads",{"children":[" · ",["$","a",null,{"href":"https://www.threads.com/@glowglass.pk","target":"_blank","rel":"noopener me","children":"Threads"}]]}]]]}]]}],["$","div",null,{"className":"footer-cols","children":[["$","div",null,{"children":[["$","h2",null,{"children":"Shop by room"}],["$","$L2",null,{"href":"/shop","children":"All mirrors"}],[["$","$L2","bathroom",{"href":"/led-mirrors/bathroom","children":"Bathroom LED Mirrors"}],["$","$L2","vanity-makeup",{"href":"/led-mirrors/vanity-makeup","children":"Vanity & Makeup"}],["$","$L2","full-length",{"href":"/led-mirrors/full-length","children":"Full Length"}],["$","$L2","round",{"href":"/led-mirrors/round","children":"Round & Arch"}],["$","$L2","framed-decor",{"href":"/led-mirrors/framed-decor","children":"Framed & Decor"}]],["$","$L2",null,{"href":"/custom-size","children":"Custom size"}]]}],["$","div",null,{"children":[["$","h2",null,{"children":"Popular"}],["$","$L2",null,{"href":"/collections/wall-mirrors","children":"Wall mirrors"}],["$","$L2",null,{"href":"/collections/standing-mirrors","children":"Standing mirrors"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b"]}],"$L1c","$L1d"]}]]}]
+7:["$","div",null,{"className":"footer-wordmark","aria-hidden":"true","children":"glowglass"}]
+8:["$","div",null,{"className":"footer-bottom","children":[["$","p",null,{"className":"copy","children":["© ",2026," ","GlowGlass",". Made in ","Lahore",". Photos from Pexels."]}],["$","a",null,{"href":"#top","className":"to-top","aria-label":"Back to top","children":"↑"}]]}]
+9:["$","$L1e",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-7H4JTQBJV7","strategy":"lazyOnload"}]
+a:["$","$L1e",null,{"id":"ga4","strategy":"lazyOnload","children":"window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-7H4JTQBJV7');"}]
+b:["$","$L1f",null,{}]
+c:["$","$L20",null,{}]
+d:["$","$L21",null,{}]
+22:T860,{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://glowglass.pk/#website","name":"GlowGlass","url":"https://glowglass.pk","inLanguage":"en-PK"},{"@type":"HomeGoodsStore","@id":"https://glowglass.pk/#store","name":"GlowGlass","url":"https://glowglass.pk","logo":"https://glowglass.pk/logo-512.png","image":"https://glowglass.pk/images/hero.jpg","description":"Custom-size LED mirrors for bathrooms, bedrooms and dressing tables. Anti-fog, touch sensor, warm to cool light. Made to measure in Lahore.","telephone":"+92 321 1992225","hasMap":"https://maps.google.com/?cid=8300614440352504933","sameAs":["https://maps.google.com/?cid=8300614440352504933","https://www.facebook.com/glowglass.pk","https://www.instagram.com/glowglass.pk/","https://www.tiktok.com/@glowglass.pk","https://www.pinterest.com/glowglasssupport/","https://www.threads.com/@glowglass.pk"],"address":{"@type":"PostalAddress","streetAddress":"Q Block, Johar Town","addressLocality":"Lahore","addressRegion":"Punjab","addressCountry":"PK"},"areaServed":[{"@type":"City","name":"Lahore"},{"@type":"Place","name":"Johar Town, Lahore"},{"@type":"Place","name":"DHA, Lahore"},{"@type":"Place","name":"Gulberg, Lahore"},{"@type":"Place","name":"Model Town, Lahore"},{"@type":"Place","name":"Bahria Town, Lahore"},{"@type":"Place","name":"Township, Lahore"},{"@type":"Place","name":"Valencia, Lahore"},{"@type":"Place","name":"Lake City, Lahore"},{"@type":"Place","name":"Shadman, Lahore"},{"@type":"Place","name":"WAPDA Town, Lahore"},{"@type":"Place","name":"Faisal Town, Lahore"},{"@type":"Place","name":"Garden Town, Lahore"},{"@type":"Place","name":"Cavalry Ground, Lahore"},{"@type":"Place","name":"Samanabad, Lahore"},{"@type":"Place","name":"Allama Iqbal Town, Lahore"},{"@type":"Place","name":"Lahore Cantt, Lahore"},{"@type":"Place","name":"Askari, Lahore"},{"@type":"Country","name":"Pakistan"}],"priceRange":"Rs 2,199 - Rs 130,000","currenciesAccepted":"PKR","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}]}e:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$22"}}]
+f:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+11:["$","$1","c",{"children":["$L23",null,["$","$L24",null,{"children":["$L25",["$","$L26",null,{"promise":"$@27"}]]}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L28",null,{"children":"$L29"}],null],["$","$L2a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2b",null,{"fallback":null,"children":"$L2c"}]}]}]]}]
+14:["$","$L2",null,{"href":"/collections/dressing-mirrors","children":"Dressing table mirrors"}]
+15:["$","$L2",null,{"href":"/collections/console-table-mirrors","children":"Console table mirrors"}]
+16:["$","$L2",null,{"href":"/collections/bathroom-vanity-mirrors","children":"Bathroom vanity mirrors"}]
+17:["$","$L2",null,{"href":"/collections/mirrors-with-lights","children":"Mirrors with lights"}]
+18:["$","$L2",null,{"href":"/collections/bluetooth-led-mirrors","children":"Bluetooth mirrors"}]
+19:["$","$L2",null,{"href":"/collections/led-mirrors-under-10000","children":"Under Rs 10,000"}]
+1a:["$","$L2",null,{"href":"/collections/mirror-price-in-pakistan","children":"Mirror price list"}]
+1b:["$","$L2",null,{"href":"/collections/mirror-shop-lahore","children":"Mirror shop in Lahore"}]
+1c:["$","div",null,{"children":[["$","h2",null,{"children":"Help"}],["$","$L2",null,{"href":"/custom-size","children":"Custom size quote"}],["$","$L2",null,{"href":"/delivery-installation","children":"Delivery & installation"}],["$","$L2",null,{"href":"/warranty-returns","children":"Payment & refund policy"}],["$","$L2",null,{"href":"/guides","children":"Buying guides"}],["$","$L2",null,{"href":"/design-ideas","children":"Design ideas"}],["$","$L2",null,{"href":"/faq","children":"FAQs"}]]}]
+1d:["$","div",null,{"children":[["$","h2",null,{"children":"Company"}],["$","$L2",null,{"href":"/about","children":"About us"}],["$","$L2",null,{"href":"/contact","children":"Contact"}],["$","a",null,{"href":"https://wa.me/923211992225","children":"WhatsApp"}],["$","a",null,{"href":"tel:+923211992225","children":"+92 321 1992225"}]]}]
+2e:I[1356,["619","static/chunks/619-ba102abea3e3d0e4.js","356","static/chunks/356-dd477792e2aa9b3a.js","54","static/chunks/app/guides/%5Bslug%5D/page-69ad378f04b89cbe.js"],"Image"]
+2d:T4de,[{"@context":"https://schema.org","@type":"Article","headline":"LED mirror design: a guide to etched and patterned mirrors","description":"How etched LED mirror designs work and which pattern suits your room: vine, ornament, pixel, frame-line, swirl, sunburst and lattice, with sizes and prices.","url":"https://glowglass.pk/guides/etched-led-mirror-design-guide","datePublished":"2026-12-20","dateModified":"2026-12-20","inLanguage":"en-PK","author":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk"},"publisher":{"@type":"Organization","name":"GlowGlass","url":"https://glowglass.pk","logo":{"@type":"ImageObject","url":"https://glowglass.pk/apple-icon.png"}},"image":"https://glowglass.pk/products/vine-etched-led-mirror.jpg","mainEntityOfPage":"https://glowglass.pk/guides/etched-led-mirror-design-guide"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://glowglass.pk"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://glowglass.pk/guides"},{"@type":"ListItem","position":3,"name":"LED mirror design: a guide to etched and patterned mirrors","item":"https://glowglass.pk/guides/etched-led-mirror-design-guide"}]}]23:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2d"}}],["$","article",null,{"className":"section guide-page","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[["$","$L2",null,{"href":"/","children":"Home"}]," / ",["$","$L2",null,{"href":"/guides","children":"Guides"}]," / ","LED mirror design: a guide to etched and patterned mirrors"]}],["$","h1",null,{"className":"section-title","children":"LED mirror design: a guide to etched and patterned mirrors"}],["$","p",null,{"className":"muted","children":["By the ","GlowGlass"," team, Lahore · ","20 December 2026"]}],["$","aside",null,{"className":"guide-product","children":[["$","$L2e",null,{"src":"/products/vine-etched-led-mirror-sm.webp","alt":"Vine Etched LED Mirror","width":160,"height":160,"className":"guide-product-img"}],["$","div",null,{"children":[["$","p",null,{"className":"guide-product-label","children":"The mirror in this guide"}],["$","p",null,{"className":"guide-product-name","children":"Vine Etched LED Mirror"}],["$","p",null,{"className":"muted","children":["From Rs 12,799"," · made to measure in ","Lahore"]}],["$","$L2",null,{"href":"/products/vine-etched-led-mirror","className":"btn","children":"See sizes and prices"}]]}]]}],["$","div",null,{"className":"guide-layout","children":[["$","nav",null,{"className":"guide-toc","aria-label":"In this guide","children":[["$","p",null,{"children":"In this guide"}],["$","ol",null,{"children":[["$","li","quick-answers",{"children":["$","a",null,{"href":"#quick-answers","children":"Quick answers"}]}],["$","li","how-an-etched-led-mirror-is-made",{"children":["$","a",null,{"href":"#how-an-etched-led-mirror-is-made","children":"How an etched LED mirror is made"}]}],["$","li","etched-printed-or-stuck-on",{"children":["$","a",null,{"href":"#etched-printed-or-stuck-on","children":"Etched, printed or stuck on?"}]}],["$","li","seven-patterned-designs-compared",{"children":["$","a",null,{"href":"#seven-patterned-designs-compared","children":"Seven patterned designs compared"}]}],["$","li","vine-for-soft-classic-rooms",{"children":["$","a",null,{"href":"#vine-for-soft-classic-rooms","children":"Vine: for soft, classic rooms"}]}],["$","li","ornament-corner-for-formal-rooms",{"children":["$","a",null,{"href":"#ornament-corner-for-formal-rooms","children":"Ornament Corner: for formal rooms"}]}],["$","li","pixel-for-dark-and-modern-rooms",{"children":["$","a",null,{"href":"#pixel-for-dark-and-modern-rooms","children":"Pixel: for dark and modern rooms"}]}],["$","li","frame-line-the-quiet-one",{"children":["$","a",null,{"href":"#frame-line-the-quiet-one","children":"Frame-Line: the quiet one"}]}],"$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f"]}]]}],"$L40"]}]]}],"$L41","$L42"]
+2f:["$","li","swirl-sunburst-and-lattice-the-three-rings",{"children":["$","a",null,{"href":"#swirl-sunburst-and-lattice-the-three-rings","children":"Swirl, Sunburst and Lattice: the three rings"}]}]
+30:["$","li","which-pattern-suits-which-room",{"children":["$","a",null,{"href":"#which-pattern-suits-which-room","children":"Which pattern suits which room?"}]}]
+31:["$","li","which-pattern-suits-your-style",{"children":["$","a",null,{"href":"#which-pattern-suits-your-style","children":"Which pattern suits your style?"}]}]
+32:["$","li","the-wall-behind-the-mirror",{"children":["$","a",null,{"href":"#the-wall-behind-the-mirror","children":"The wall behind the mirror"}]}]
+33:["$","li","warm-or-cool-light-for-an-etched-pattern",{"children":["$","a",null,{"href":"#warm-or-cool-light-for-an-etched-pattern","children":"Warm or cool light for an etched pattern?"}]}]
+34:["$","li","is-an-etched-mirror-bright-enough-for-daily-use",{"children":["$","a",null,{"href":"#is-an-etched-mirror-bright-enough-for-daily-use","children":"Is an etched mirror bright enough for daily use?"}]}]
+35:["$","li","choosing-the-size",{"children":["$","a",null,{"href":"#choosing-the-size","children":"Choosing the size"}]}]
+36:["$","li","custom-patterns-what-is-possible",{"children":["$","a",null,{"href":"#custom-patterns-what-is-possible","children":"Custom patterns: what is possible"}]}]
+37:["$","li","bathrooms-the-question-of-steam",{"children":["$","a",null,{"href":"#bathrooms-the-question-of-steam","children":"Bathrooms: the question of steam"}]}]
+38:["$","li","bedrooms-and-lounges",{"children":["$","a",null,{"href":"#bedrooms-and-lounges","children":"Bedrooms and lounges"}]}]
+39:["$","li","wiring-and-fitting",{"children":["$","a",null,{"href":"#wiring-and-fitting","children":"Wiring and fitting"}]}]
+3a:["$","li","cleaning-etched-led-mirrors",{"children":["$","a",null,{"href":"#cleaning-etched-led-mirrors","children":"Cleaning etched LED mirrors"}]}]
+3b:["$","li","etched-mirror-or-framed-mirror",{"children":["$","a",null,{"href":"#etched-mirror-or-framed-mirror","children":"Etched mirror or framed mirror?"}]}]
+3c:["$","li","prices-in-pakistan",{"children":["$","a",null,{"href":"#prices-in-pakistan","children":"Prices in Pakistan"}]}]
+3d:["$","li","mistakes-people-make-with-patterned-mirrors",{"children":["$","a",null,{"href":"#mistakes-people-make-with-patterned-mirrors","children":"Mistakes people make with patterned mirrors"}]}]
+3e:["$","li","glossary",{"children":["$","a",null,{"href":"#glossary","children":"Glossary"}]}]
+3f:["$","li","how-to-order-an-etched-design",{"children":["$","a",null,{"href":"#how-to-order-an-etched-design","children":"How to order an etched design"}]}]
+43:T652d,<p>An ordinary LED mirror gives you a line or a halo of light. An etched one draws with it. Vines climb out of a corner, a ring of fine rays circles the glass, or a column of small squares lights up like pixels. Switch it off and the same pattern stays there as a soft frosted design.</p>
+<p>That makes the pattern a decision you live with all day, so it deserves more thought than the size or the shape. This guide explains how an etched LED mirror design is made and lit, then compares seven patterns and the rooms, tiles and furniture each one suits.</p>
+<h2 id="quick-answers">Quick answers</h2>
+<ul>
+<li><strong>What etched means:</strong> part of the mirror&#39;s silver backing is removed in a pattern, so light from behind shines through it.</li>
+<li><strong>Classic or floral room:</strong> Vine or Ornament Corner.</li>
+<li><strong>Modern or dark-tiled room:</strong> Pixel or Frame-Line.</li>
+<li><strong>Round mirror with a decorated border:</strong> Swirl, Sunburst or Lattice.</li>
+<li><strong>Steamy bathroom:</strong> Frame-Line or one of the three rings, which can have anti-fog. The other three cannot.</li>
+<li><strong>Lowest price:</strong> Frame-Line at Rs 4,500, 18 × 24 inches.</li>
+<li><strong>Wall behind it:</strong> plain. A pattern on a patterned wall disappears.</li>
+</ul>
+<h2 id="how-an-etched-led-mirror-is-made">How an etched LED mirror is made</h2>
+<p>A mirror is clear glass with a thin layer of silver on the back, protected by paint. Normally, no light can pass through it.</p>
+<p>To make a pattern, that backing is sandblasted or etched away in the shape of the design. What remains there is frosted glass. An LED strip sits behind it. When you touch the sensor, light passes only through the etched parts, and the rest stays an ordinary mirror.</p>
+<p>Three things follow from this:</p>
+<ul>
+<li><strong>The front stays smooth.</strong> The etching is on the back, so there are no grooves at the front for dust or water marks.</li>
+<li><strong>The pattern takes up some mirror.</strong> Etched areas do not reflect clearly, which is why good designs sit in corners, borders or narrow bands.</li>
+<li><strong>The pattern cannot be changed later.</strong> Unlike a sticker, it is part of the glass.</li>
+</ul>
+<h2 id="etched-printed-or-stuck-on">Etched, printed or stuck on?</h2>
+<p>Not every patterned mirror sold online is etched. It helps to know the difference before you compare prices.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>How it looks lit</th>
+<th>How it lasts</th>
+<th>How to tell</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Etched or sandblasted backing</td>
+<td>Bright, crisp lines</td>
+<td>As long as the mirror</td>
+<td>Front is perfectly smooth, and the pattern sits deep in the glass</td>
+</tr>
+<tr>
+<td>Printed or painted on the front</td>
+<td>Light does not pass through</td>
+<td>Can scratch off</td>
+<td>You can feel it with a fingernail</td>
+</tr>
+<tr>
+<td>Frosted vinyl sticker</td>
+<td>Dull glow, soft edges</td>
+<td>Edges lift with steam</td>
+<td>You can see or feel the edge of the film</td>
+</tr>
+<tr>
+<td>Engraved front (V-groove)</td>
+<td>Catches light but does not glow by itself</td>
+<td>Permanent</td>
+<td>You can feel the grooves</td>
+</tr>
+</tbody></table>
+<p>Ask the seller for a short video with the light on, filmed in a dim room. Etched lines look even from one end to the other. Uneven, blotchy light usually means the LED strip is too far from the pattern or the etching is patchy.</p>
+<h2 id="seven-patterned-designs-compared">Seven patterned designs compared</h2>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Pattern</th>
+<th>Shape</th>
+<th>Sizes (inches)</th>
+<th>Price</th>
+<th>Who it suits</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/products/vine-etched-led-mirror">Vine Etched</a></td>
+<td>Vines and leaves in opposite corners</td>
+<td>Rectangle</td>
+<td>18 × 30 to 30 × 54</td>
+<td>Rs 12,799 to Rs 15,999</td>
+<td>Bedrooms and powder rooms with a floral or classic style</td>
+</tr>
+<tr>
+<td><a href="/products/ornament-corner-led-mirror">Ornament Corner</a></td>
+<td>Scrolls in each corner with a slim border</td>
+<td>Rectangle</td>
+<td>18 × 30 to 30 × 54</td>
+<td>Rs 12,799 to Rs 15,999</td>
+<td>Formal drawing rooms, classic furniture</td>
+</tr>
+<tr>
+<td><a href="/products/pixel-pattern-led-mirror">Pixel Pattern</a></td>
+<td>Two vertical bands of small squares</td>
+<td>Rectangle</td>
+<td>18 × 30 to 30 × 54</td>
+<td>Rs 12,799 to Rs 15,999</td>
+<td>Dark tiles, industrial and modern rooms</td>
+</tr>
+<tr>
+<td><a href="/products/frame-line-rectangle-led-mirror">Frame-Line</a></td>
+<td>One thin lit line set in from the edge</td>
+<td>Rectangle</td>
+<td>18 × 24 to 30 × 36</td>
+<td>Rs 4,500 to Rs 11,250</td>
+<td>Small bathrooms, tight budgets</td>
+</tr>
+<tr>
+<td><a href="/products/swirl-ring-round-led-mirror">Swirl Ring</a></td>
+<td>Angled lines around a ring</td>
+<td>Round</td>
+<td>24, 30, 36</td>
+<td>Rs 6,000 to Rs 13,500</td>
+<td>Plain bathrooms that need some movement</td>
+</tr>
+<tr>
+<td><a href="/products/sunburst-ring-round-led-mirror">Sunburst Ring</a></td>
+<td>Fine rays around a ring</td>
+<td>Round</td>
+<td>24, 30, 36</td>
+<td>Rs 6,000 to Rs 13,500</td>
+<td>Dressing rooms and salons</td>
+</tr>
+<tr>
+<td><a href="/products/lattice-ring-round-led-mirror">Lattice Ring</a></td>
+<td>Interlocking curves, like jali work</td>
+<td>Round</td>
+<td>24, 30, 36</td>
+<td>Rs 6,000 to Rs 13,500</td>
+<td>Homes that mix modern and traditional</td>
+</tr>
+</tbody></table>
+<p>The features are not the same across the seven, and this matters if the mirror is for a bathroom:</p>
+<table>
+<thead>
+<tr>
+<th>Mirror</th>
+<th>Light colours</th>
+<th>Touch dimmer</th>
+<th>Anti-fog</th>
+<th>Bluetooth option</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Vine, Ornament Corner, Pixel</td>
+<td>Warm or cool white</td>
+<td>Yes</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Frame-Line</td>
+<td>Warm, cool or 3-in-1</td>
+<td>Yes</td>
+<td>Optional</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Swirl, Sunburst, Lattice</td>
+<td>Warm, cool or 3-in-1</td>
+<td>Yes</td>
+<td>Optional</td>
+<td>No</td>
+</tr>
+</tbody></table>
+<p>All of them use 5 mm silver-backed glass with polished edges. You can see them side by side on the <a href="/collections/etched-pattern-led-mirrors">etched pattern LED mirrors</a> page.</p>
+<h2 id="vine-for-soft-classic-rooms">Vine: for soft, classic rooms</h2>
+<p>The Vine has flowing stems and leaves in two opposite corners. Because the pattern sits in only two corners, it feels like a drawing that has grown across the glass, and the middle stays clear.</p>
+<p>It suits bedrooms with floral curtains or upholstery, carved beds and cream or blush walls. Warm light makes the leaves look golden. Cool light turns them crisp and wintry, which works with white and silver rooms.</p>
+<p>Do not repeat the flowers everywhere. If the wallpaper already has vines, the mirror will compete with it. If the curtains do, hang the mirror on a different wall from the curtains.</p>
+<h2 id="ornament-corner-for-formal-rooms">Ornament Corner: for formal rooms</h2>
+<p>The Ornament Corner is symmetrical. It has the same scroll in all four corners and a slim line joining them, like the border on a wedding card or an old picture frame.</p>
+<p>Symmetry makes it the most formal of the seven. Centre it above a console, a chest of drawers or a dressing table, and keep the objects below it balanced too. It is a good answer for people who like carved gold frames but do not want the dusting.</p>
+<p>In an entrance, check the width against the table with our <a href="/guides/console-table-mirror-guide">console table and mirror guide</a>.</p>
+<h2 id="pixel-for-dark-and-modern-rooms">Pixel: for dark and modern rooms</h2>
+<p>Two vertical bands of small frosted squares run down the glass. Lit, they look like a digital display. It is a bold pattern with nothing floral about it.</p>
+<p>It needs a room with straight lines to make sense: large dark tiles, concrete finish, black metal, a flat-panel wardrobe. A study, a gaming room or a young person&#39;s bedroom suits it well. On a wall with traditional furniture, it looks out of place.</p>
+<p>The bands stand at the sides, so light falls on both sides of you. Even so, treat it as decorative light and keep a proper lamp for makeup or shaving.</p>
+<h2 id="frame-line-the-quiet-one">Frame-Line: the quiet one</h2>
+<p>The Frame-Line has a single thin line etched a little way in from the edge, with a glow behind the mirror as well. The line traces the shape of the glass like a frame made of light.</p>
+<p>It is the easiest of the seven to live with, because it goes with almost everything. It is also the least expensive, from Rs 4,500 for 18 × 24 inches, and the only etched rectangle here that can have anti-fog. If you share a bathroom with somebody who does not like decoration, this is the one you will both accept.</p>
+<h2 id="swirl-sunburst-and-lattice-the-three-rings">Swirl, Sunburst and Lattice: the three rings</h2>
+<p>These are round mirrors with a patterned ring around the edge and a clear centre. They share sizes, prices and features, so you can choose on looks alone.</p>
+<p><strong>Swirl</strong> has angled lines that make the ring look as if it is turning. It brings movement to a plain wall, and suits a bathroom with simple tiles.</p>
+<p><strong>Sunburst</strong> has fine straight rays pointing outwards. It is the brightest looking of the three, because the lines are close together. Salons and dressing rooms use it as a backdrop for photos.</p>
+<p><strong>Lattice</strong> has interlocking curves in a wide border. Lit up, it recalls the carved jali screens found in old Lahore houses. It works with arches, wooden screens, patterned floor tiles in another part of the room, and brass lamps.</p>
+<p>Because the ring takes up part of the glass, the clear area in the middle is smaller than the full size. If you want a generous reflection, go up one size from the plain round mirror you would have bought. General advice on circle sizes is in the <a href="/guides/round-led-mirror-buying-guide">round LED mirror buying guide</a>.</p>
+<h2 id="which-pattern-suits-which-room">Which pattern suits which room?</h2>
+<table>
+<thead>
+<tr>
+<th>Room</th>
+<th>First choice</th>
+<th>Second choice</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Main bathroom with a shower</td>
+<td>Frame-Line</td>
+<td>Swirl Ring</td>
+<td>Both can have anti-fog</td>
+</tr>
+<tr>
+<td>Guest bathroom or powder room</td>
+<td>Lattice Ring</td>
+<td>Vine</td>
+<td>No steam, and guests notice the design</td>
+</tr>
+<tr>
+<td>Bedroom</td>
+<td>Vine</td>
+<td>Sunburst Ring</td>
+<td>Soft light in the evening</td>
+</tr>
+<tr>
+<td>Dressing room</td>
+<td>Sunburst Ring</td>
+<td>Frame-Line</td>
+<td>Clear centre, even ring of light</td>
+</tr>
+<tr>
+<td>Drawing room</td>
+<td>Ornament Corner</td>
+<td>Lattice Ring</td>
+<td>Formal and symmetrical</td>
+</tr>
+<tr>
+<td>Entrance</td>
+<td>Lattice Ring</td>
+<td>Ornament Corner</td>
+<td>Looks good from a distance</td>
+</tr>
+<tr>
+<td>Study or gaming room</td>
+<td>Pixel</td>
+<td>Frame-Line</td>
+<td>Geometric</td>
+</tr>
+<tr>
+<td>Salon or boutique</td>
+<td>Sunburst Ring</td>
+<td>Swirl Ring</td>
+<td>Photographs well</td>
+</tr>
+</tbody></table>
+<h2 id="which-pattern-suits-your-style">Which pattern suits your style?</h2>
+<ul>
+<li><strong>Traditional Pakistani home:</strong> Lattice for its jali look, or Ornament Corner with carved furniture.</li>
+<li><strong>Modern and minimal:</strong> Frame-Line. Stop there.</li>
+<li><strong>Classic European:</strong> Ornament Corner or Vine, in warm light.</li>
+<li><strong>Industrial or dark:</strong> Pixel, in cool white.</li>
+<li><strong>Soft and feminine:</strong> Vine or Sunburst.</li>
+<li><strong>Mixed, or you are not sure:</strong> Swirl. It is geometric enough for modern rooms and curved enough for softer ones.</li>
+</ul>
+<h2 id="the-wall-behind-the-mirror">The wall behind the mirror</h2>
+<p>An etched mirror needs a calm wall. This matters more than any other piece of advice on this page.</p>
+<table>
+<thead>
+<tr>
+<th>Wall</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Plain painted, light colour</td>
+<td>The frosted pattern shows softly by day and clearly at night</td>
+</tr>
+<tr>
+<td>Plain painted, dark colour</td>
+<td>Strongest effect once the light is on</td>
+</tr>
+<tr>
+<td>Large plain tiles</td>
+<td>Works well, since the tile joints are far apart</td>
+</tr>
+<tr>
+<td>Small mosaic or patterned tiles</td>
+<td>The pattern is lost. Use a plain mirror</td>
+</tr>
+<tr>
+<td>Floral wallpaper</td>
+<td>Clashes with Vine and Ornament. Frame-Line may work</td>
+</tr>
+<tr>
+<td>Wood cladding</td>
+<td>Good with Lattice or Frame-Line in warm light</td>
+</tr>
+<tr>
+<td>Exposed brick</td>
+<td>Busy. Choose the simplest pattern</td>
+</tr>
+</tbody></table>
+<p>If you have already tiled the wall with a pattern, a plain mirror from the <a href="/guides/bathroom-mirror-design-guide">bathroom mirror design guide</a> will look better than an etched one.</p>
+<h2 id="warm-or-cool-light-for-an-etched-pattern">Warm or cool light for an etched pattern?</h2>
+<p>Light colour changes the character of the pattern, and here it is a style choice more than a practical one.</p>
+<ul>
+<li><strong>Warm white</strong> suits curves: Vine, Ornament Corner and Lattice. The lines look like brass or candlelight.</li>
+<li><strong>Cool white</strong> suits straight lines: Pixel and Frame-Line. The pattern looks sharper.</li>
+<li><strong>Natural white</strong> is the best all-rounder for Swirl and Sunburst if you also use the mirror for grooming.</li>
+</ul>
+<p>Vine, Ornament Corner and Pixel come in warm or cool white, so settle on the colour before you order. The other four offer a 3-in-1 option that switches between warm, natural and cool with a tap.</p>
+<p>If you are choosing from photos, remember that phone cameras shift colours. Compare with a bulb at home: a yellowish bulb is warm, and a bluish one is cool.</p>
+<h2 id="is-an-etched-mirror-bright-enough-for-daily-use">Is an etched mirror bright enough for daily use?</h2>
+<p>It depends on how much of the glass is etched and where.</p>
+<p>A ring that goes all the way round gives even light, because it comes from every side. Frame-Line does the same in a rectangle, though its line is thin. Corner designs such as Vine light the corners of the glass and not your face.</p>
+<p>So use this as a guide:</p>
+<ul>
+<li>For <strong>shaving, makeup or contact lenses</strong>, choose a full ring or Frame-Line, and keep a ceiling light on.</li>
+<li>For <strong>a last check of your hair and clothes</strong>, any of the seven is fine.</li>
+<li>For <strong>serious makeup every day</strong>, buy a front-lit mirror made for that and enjoy the etched one somewhere else. The <a href="/guides/hollywood-vanity-mirror-guide">Hollywood vanity mirror guide</a> covers lit makeup mirrors.</li>
+</ul>
+<p>The touch dimmer lets you turn any of them down in the evening, when a soft pattern looks better than a bright one.</p>
+<p>Where the light sits behind or in front of the glass is a separate subject. We explain it in <a href="/guides/backlit-vs-front-lit-mirror-guide">backlit vs front-lit mirrors</a>.</p>
+<h2 id="choosing-the-size">Choosing the size</h2>
+<p>Patterns behave differently as the size changes.</p>
+<table>
+<thead>
+<tr>
+<th>Size</th>
+<th>What the pattern does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>18 × 24 or 18 × 30</td>
+<td>Corner patterns take up a larger share of the glass. Good for decoration, tight for daily use</td>
+</tr>
+<tr>
+<td>24 × 36</td>
+<td>The best balance for most single basins and dressing tables</td>
+</tr>
+<tr>
+<td>24 × 48</td>
+<td>More clear glass, and the pattern feels lighter</td>
+</tr>
+<tr>
+<td>30 × 54</td>
+<td>Suits a wide wall, where the pattern reads as a detail</td>
+</tr>
+<tr>
+<td>24 inch round</td>
+<td>The ring leaves a smaller centre. Fine for a powder room</td>
+</tr>
+<tr>
+<td>30 inch round</td>
+<td>Comfortable for one person</td>
+</tr>
+<tr>
+<td>36 inch round</td>
+<td>Best if you use it every day</td>
+</tr>
+</tbody></table>
+<p>One pricing detail is worth knowing. In the Vine, Ornament Corner and Pixel designs, 18 × 30 and 24 × 36 inches both cost Rs 12,799. Unless your wall is very narrow, take the larger one.</p>
+<h2 id="custom-patterns-what-is-possible">Custom patterns: what is possible</h2>
+<p>You can send a reference picture and we will confirm whether it can be etched and lit. Requests usually fall into these groups:</p>
+<ul>
+<li><strong>Names, initials and dates</strong> for weddings or a child&#39;s room.</li>
+<li><strong>Calligraphy.</strong> Thin strokes need a careful drawing, so send the cleanest copy you have. Think about the place too: many families do not want sacred words in or near a bathroom.</li>
+<li><strong>Salon or shop logos</strong> for a reception or a photo wall.</li>
+<li><strong>Geometric borders</strong> that match a floor or a screen in the house.</li>
+<li><strong>Butterflies, flowers and children&#39;s themes.</strong></li>
+</ul>
+<p>Artwork that works well has these qualities:</p>
+<ol>
+<li>Clear black and white shapes, with no grey shading.</li>
+<li>Lines that are not hair-thin, or they will look broken when lit.</li>
+<li>Space between shapes, so that the light does not blur them together.</li>
+<li>Placement near the edges or in a corner, so that your reflection stays clear.</li>
+</ol>
+<p>A photo, a blurred screenshot or a full-colour image usually needs to be redrawn first. Custom work is priced in the quote and confirmed with you before we cut the glass. Glass that has been cut cannot be refunded, so check the drawing closely, including spellings.</p>
+<h2 id="bathrooms-the-question-of-steam">Bathrooms: the question of steam</h2>
+<p>People often ask whether an etched mirror can go in a bathroom. It can, if you pick the right one.</p>
+<ul>
+<li><strong>With a shower in daily use:</strong> choose Frame-Line, Swirl, Sunburst or Lattice with the optional anti-fog pad.</li>
+<li><strong>Vine, Ornament Corner and Pixel</strong> do not have an anti-fog option and are meant for rooms without steam. Put them in a guest washroom without a shower, or in a dry room.</li>
+<li><strong>None of them is made for running water.</strong> Keep every LED mirror outside the shower spray, over the basin and not beside the shower head.</li>
+<li><strong>Use the exhaust fan.</strong> Damp that gets behind the glass harms the silver backing, and a black spot next to an etched line is easy to see.</li>
+</ul>
+<h2 id="bedrooms-and-lounges">Bedrooms and lounges</h2>
+<p>Outside the bathroom, an etched mirror works like a picture that gives light.</p>
+<ul>
+<li><strong>Above a chest of drawers:</strong> leave 8 to 10 inches between the furniture and the mirror.</li>
+<li><strong>Beside the bed:</strong> a small Sunburst or Swirl on a dimmer can replace a bedside lamp. Choose warm light.</li>
+<li><strong>In a niche:</strong> a lit pattern in a shallow niche looks built in. Make sure there is an air gap and a way to reach the wire.</li>
+<li><strong>Over a sofa:</strong> hang a 30 × 54 inch design sideways only if the pattern allows it. Corner designs usually do. Tell us it will hang landscape before we make it.</li>
+<li><strong>Facing the bed:</strong> if a lit mirror there bothers you at night, use the side wall.</li>
+</ul>
+<p>For general ideas on grouping and placing mirrors, see <a href="/guides/wall-mirror-decor-ideas">wall mirror decor ideas</a>.</p>
+<h2 id="wiring-and-fitting">Wiring and fitting</h2>
+<p>Every design here needs power. Arrange this before you paint.</p>
+<ol>
+<li><strong>Bring a wire out behind the mirror,</strong> or place a socket close by. Hidden wiring suits an etched mirror, because a visible cable spoils the clean look.</li>
+<li><strong>Decide on the switch.</strong> The mirror has its own touch sensor. A wall switch as well is useful in an entrance.</li>
+<li><strong>Mark the position.</strong> For a wall mirror, the centre usually sits around 60 inches from the floor, or a little higher in a bathroom.</li>
+<li><strong>Drill into the brick.</strong> Go through the plaster and use rawl plugs. On tiles, start with a tile bit and no hammer action.</li>
+<li><strong>Hang it dead level.</strong> A tilted corner pattern or lit line is more obvious than a tilted plain mirror.</li>
+<li><strong>Test before the final fix.</strong> Switch it on and check that the whole pattern lights evenly.</li>
+</ol>
+<p>Round ring designs have one extra step. Swirl, Sunburst and Lattice look the same from any angle, but the touch sensor does not, so mark which point is the bottom before lifting it.</p>
+<p>If you have a UPS, add the mirror&#39;s point to it. These mirrors use little power, and a lit pattern makes a friendly emergency light during load-shedding.</p>
+<h2 id="cleaning-etched-led-mirrors">Cleaning etched LED mirrors</h2>
+<ul>
+<li>The front is smooth glass, so clean it like any other mirror, with a microfibre cloth.</li>
+<li>Spray the cleaner on the cloth. Liquid that runs round the edge can reach the LED strip and the backing.</li>
+<li>Do not scrape the back. The pattern is on that side, and so is the silver.</li>
+<li>If the pattern looks dirty, the mark is almost always on the front. Wipe it dry and look again from the side.</li>
+<li>Avoid acid tile cleaners near the edges.</li>
+<li>Switch the light off first. You will see smears more easily, too.</li>
+</ul>
+<h2 id="etched-mirror-or-framed-mirror">Etched mirror or framed mirror?</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Etched LED mirror</th>
+<th>Framed mirror</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Where the decoration is</td>
+<td>In the glass</td>
+<td>Around the glass</td>
+</tr>
+<tr>
+<td>Dust</td>
+<td>Nothing to catch it</td>
+<td>Carved frames need regular dusting</td>
+</tr>
+<tr>
+<td>Looks best</td>
+<td>In the evening, with the light on</td>
+<td>All day</td>
+</tr>
+<tr>
+<td>Needs power</td>
+<td>Yes</td>
+<td>No, unless it is an LED model</td>
+</tr>
+<tr>
+<td>Change of taste</td>
+<td>The pattern is permanent</td>
+<td>The frame can sometimes be changed</td>
+</tr>
+<tr>
+<td>Price at 24 × 36 inches</td>
+<td>Rs 9,000 to Rs 12,799</td>
+<td>Rs 18,500 for our Framed Rectangle without light</td>
+</tr>
+</tbody></table>
+<p>If the room gets most of its use in daylight, a framed mirror gives you more for the money. If you use the room mainly at night, the etched mirror wins.</p>
+<h2 id="prices-in-pakistan">Prices in Pakistan</h2>
+<table>
+<thead>
+<tr>
+<th>Size (inches)</th>
+<th>Frame-Line</th>
+<th>Vine, Ornament Corner, Pixel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>18 × 24</td>
+<td>Rs 4,500</td>
+<td>Not standard</td>
+</tr>
+<tr>
+<td>18 × 30</td>
+<td>Not standard</td>
+<td>Rs 12,799</td>
+</tr>
+<tr>
+<td>24 × 30</td>
+<td>Rs 7,500</td>
+<td>Not standard</td>
+</tr>
+<tr>
+<td>24 × 36</td>
+<td>Rs 9,000</td>
+<td>Rs 12,799</td>
+</tr>
+<tr>
+<td>30 × 36</td>
+<td>Rs 11,250</td>
+<td>Not standard</td>
+</tr>
+<tr>
+<td>24 × 48</td>
+<td>Not standard</td>
+<td>Rs 14,399</td>
+</tr>
+<tr>
+<td>30 × 54</td>
+<td>Not standard</td>
+<td>Rs 15,999</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Round size</th>
+<th>Swirl, Sunburst or Lattice</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>24 inches</td>
+<td>Rs 6,000</td>
+</tr>
+<tr>
+<td>30 inches</td>
+<td>Rs 9,375</td>
+</tr>
+<tr>
+<td>36 inches</td>
+<td>Rs 13,500</td>
+</tr>
+</tbody></table>
+<p>The three ring designs cost the same as our plain <a href="/products/essential-round-led-mirror">Essential Round LED Mirror</a> in each size, so the pattern adds nothing to the price. Sizes between the standard ones are quoted on request. A Bluetooth speaker, where the design allows it, and other extras are charged separately and confirmed in the quote.</p>
+<h2 id="mistakes-people-make-with-patterned-mirrors">Mistakes people make with patterned mirrors</h2>
+<ol>
+<li><strong>Judging only the lit photo.</strong> Ask how it looks switched off as well, because that is what you see all day.</li>
+<li><strong>Pattern against pattern.</strong> One decorated surface per wall.</li>
+<li><strong>Choosing a corner design as the only light in the room.</strong> It will look pretty and feel dim.</li>
+<li><strong>Buying the smallest size.</strong> The pattern takes its share of the glass first.</li>
+<li><strong>Putting a design without anti-fog in a steamy bathroom.</strong></li>
+<li><strong>Following a trend in a shared room.</strong> Put the bold pattern where only you have to like it.</li>
+<li><strong>Forgetting which way up it hangs.</strong> Say portrait or landscape when you order.</li>
+</ol>
+<h2 id="glossary">Glossary</h2>
+<ul>
+<li><strong>Etching:</strong> removing part of the surface or backing to leave a frosted pattern.</li>
+<li><strong>Sandblasting:</strong> etching with fine grit blown at high pressure.</li>
+<li><strong>Silver backing:</strong> the reflective layer behind the glass.</li>
+<li><strong>Jali:</strong> a pierced screen with a repeating geometric pattern.</li>
+<li><strong>Sunburst:</strong> a pattern of straight rays spreading out from a centre.</li>
+<li><strong>3-in-1 light:</strong> one mirror that switches between warm, natural and cool white.</li>
+<li><strong>Driver:</strong> the small power unit that feeds the LED strip.</li>
+</ul>
+<h2 id="how-to-order-an-etched-design">How to order an etched design</h2>
+<p>Tell us the design, size, light colour and which way up it will hang, and send a photo of the wall. If you have your own artwork, send the clearest file you have. We confirm everything in writing with the price.</p>
+<p>Orders are paid in full in advance and made in about 7 days. We deliver in Lahore and ship elsewhere in Pakistan by insured courier, with charges confirmed in the quote. A mirror broken in delivery is remade at no cost. Installation is not part of the price. We discuss it after you order, when the mirror is ready to deliver. LED parts have a 1-year warranty.</p>
+<p>For a size that is not listed, use the <a href="/custom-size">custom size</a> page.</p>
+40:["$","div",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$43"}}]
+41:["$","section",null,{"className":"section faq","id":"faq","children":[["$","div",null,{"className":"faq-head","children":[["$","h2",null,{"className":"section-title","children":"Questions people ask"}],["$","p",null,{"className":"faq-sub","children":"Quick answers. Still unsure? Message us on WhatsApp."}]]}],["$","div",null,{"className":"faq-body","children":[["$","input",null,{"type":"checkbox","id":"faq-more-questions-people-ask","className":"faq-toggle"}],["$","div",null,{"className":"faq-list","children":[["$","details","What is an etched LED mirror?",{"className":"$undefined","children":[["$","summary",null,{"children":"What is an etched LED mirror?"}],["$","p",null,{"children":"It is a mirror with a pattern removed from its silver backing. LED light behind the glass shines through that pattern, while the rest works as a normal mirror."}]]}],["$","details","Which LED mirror design is best for a bedroom?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which LED mirror design is best for a bedroom?"}],["$","p",null,{"children":"Vine suits soft or classic bedrooms, and Sunburst Ring suits a dressing corner. Choose warm light for the evening."}]]}],["$","details","Which etched design can go in a bathroom with a shower?",{"className":"$undefined","children":[["$","summary",null,{"children":"Which etched design can go in a bathroom with a shower?"}],["$","p",null,{"children":"Frame-Line, Swirl, Sunburst and Lattice can be made with an anti-fog pad. Vine, Ornament Corner and Pixel are meant for rooms without steam."}]]}],["$","details","Can you see the pattern when the light is off?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can you see the pattern when the light is off?"}],["$","p",null,{"children":"Yes. It shows as a frosted design in the glass, softer than when it is lit."}]]}],["$","details","Does the pattern reduce the mirror area?",{"className":"$undefined","children":[["$","summary",null,{"children":"Does the pattern reduce the mirror area?"}],["$","p",null,{"children":"A little. The designs sit in corners, bands or rings so the centre stays clear, but go up a size if you want a large reflection."}]]}],["$","details","Can you etch my own design or name?",{"className":"$undefined","children":[["$","summary",null,{"children":"Can you etch my own design or name?"}],["$","p",null,{"children":"Send us a clear black and white drawing, and we will confirm whether it can be etched and lit. The price is confirmed in your quote before we start."}]]}],["$","details","Is an etched LED mirror good for makeup?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Is an etched LED mirror good for makeup?"}],["$","p",null,{"children":"A ring design gives even light for everyday makeup. For detailed work, a front-lit mirror is better than an etched one."}]]}],["$","details","What do etched LED mirrors cost in Pakistan?",{"className":"faq-extra","children":[["$","summary",null,{"children":"What do etched LED mirrors cost in Pakistan?"}],["$","p",null,{"children":"Frame-Line starts at Rs 4,500, the round ring designs at Rs 6,000, and the Vine, Ornament Corner and Pixel designs at Rs 12,799."}]]}],["$","details","Are etched mirrors hard to clean?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Are etched mirrors hard to clean?"}],["$","p",null,{"children":"No. The etching is on the back, so the front is smooth. Use a microfibre cloth with the cleaner sprayed on the cloth."}]]}],["$","details","Should I choose warm or cool light?",{"className":"faq-extra","children":[["$","summary",null,{"children":"Should I choose warm or cool light?"}],["$","p",null,{"children":"Warm light suits curved and floral patterns, and cool light suits geometric ones. Four of the seven designs offer a 3-in-1 option that gives you both."}]]}]]}],["$","label",null,{"htmlFor":"faq-more-questions-people-ask","className":"faq-more","children":[["$","span",null,{"className":"faq-more-open","children":["Show all ",10," questions"]}],"$L44"]}]]}],"$L45"]}]
+42:["$","section",null,{"className":"section prose","children":[["$","h2",null,{"children":"More mirror guides"}],["$","ul",null,{"children":[["$","li","irregular-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/irregular-mirror-guide","children":"Irregular and fancy mirrors: how to choose the shape, size and spot"}]}],["$","li","oval-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/oval-mirror-guide","children":"Oval mirror guide: sizes, near-oval shapes and where they work best"}]}],["$","li","square-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/square-mirror-guide","children":"Square mirror guide: sizes, pairs over twin basins and wall ideas"}]}],["$","li","arch-mirror-guide",{"children":["$","$L2",null,{"href":"/guides/arch-mirror-guide","children":"Arch mirror guide: proportions, sizes, placement and price"}]}]]}]]}]
+44:["$","span",null,{"className":"faq-more-close","children":"Show fewer"}]
+46:T9d5,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is an etched LED mirror?","acceptedAnswer":{"@type":"Answer","text":"It is a mirror with a pattern removed from its silver backing. LED light behind the glass shines through that pattern, while the rest works as a normal mirror."}},{"@type":"Question","name":"Which LED mirror design is best for a bedroom?","acceptedAnswer":{"@type":"Answer","text":"Vine suits soft or classic bedrooms, and Sunburst Ring suits a dressing corner. Choose warm light for the evening."}},{"@type":"Question","name":"Which etched design can go in a bathroom with a shower?","acceptedAnswer":{"@type":"Answer","text":"Frame-Line, Swirl, Sunburst and Lattice can be made with an anti-fog pad. Vine, Ornament Corner and Pixel are meant for rooms without steam."}},{"@type":"Question","name":"Can you see the pattern when the light is off?","acceptedAnswer":{"@type":"Answer","text":"Yes. It shows as a frosted design in the glass, softer than when it is lit."}},{"@type":"Question","name":"Does the pattern reduce the mirror area?","acceptedAnswer":{"@type":"Answer","text":"A little. The designs sit in corners, bands or rings so the centre stays clear, but go up a size if you want a large reflection."}},{"@type":"Question","name":"Can you etch my own design or name?","acceptedAnswer":{"@type":"Answer","text":"Send us a clear black and white drawing, and we will confirm whether it can be etched and lit. The price is confirmed in your quote before we start."}},{"@type":"Question","name":"Is an etched LED mirror good for makeup?","acceptedAnswer":{"@type":"Answer","text":"A ring design gives even light for everyday makeup. For detailed work, a front-lit mirror is better than an etched one."}},{"@type":"Question","name":"What do etched LED mirrors cost in Pakistan?","acceptedAnswer":{"@type":"Answer","text":"Frame-Line starts at Rs 4,500, the round ring designs at Rs 6,000, and the Vine, Ornament Corner and Pixel designs at Rs 12,799."}},{"@type":"Question","name":"Are etched mirrors hard to clean?","acceptedAnswer":{"@type":"Answer","text":"No. The etching is on the back, so the front is smooth. Use a microfibre cloth with the cleaner sprayed on the cloth."}},{"@type":"Question","name":"Should I choose warm or cool light?","acceptedAnswer":{"@type":"Answer","text":"Warm light suits curved and floral patterns, and cool light suits geometric ones. Four of the seven designs offer a 3-in-1 option that gives you both."}}]}45:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$46"}}]
+29:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+25:null
+47:I[622,[],"IconMark"]
+27:{"metadata":[["$","title","0",{"children":"LED Mirror Design Guide: Etched & Patterned Mirrors"}],["$","meta","1",{"name":"description","content":"How etched LED mirror designs work and which pattern suits your room: vine, ornament, pixel, frame-line, swirl, sunburst and lattice, with sizes and prices."}],["$","meta","2",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","3",{"name":"robots","content":"index, follow"}],["$","link","4",{"rel":"canonical","href":"https://glowglass.pk/guides/etched-led-mirror-design-guide"}],["$","meta","5",{"name":"msvalidate.01","content":"75EE41CD08288101A6A4251AFF5E0EC1"}],["$","meta","6",{"name":"p:domain_verify","content":"fe3682ea25bad256fa07e9fbceb6f6fc"}],["$","meta","7",{"property":"og:title","content":"LED Mirror Design Guide: Etched & Patterned Mirrors"}],["$","meta","8",{"property":"og:description","content":"How etched LED mirror designs work and which pattern suits your room: vine, ornament, pixel, frame-line, swirl, sunburst and lattice, with sizes and prices."}],["$","meta","9",{"property":"og:url","content":"https://glowglass.pk/guides/etched-led-mirror-design-guide"}],["$","meta","10",{"property":"og:site_name","content":"GlowGlass"}],["$","meta","11",{"property":"og:locale","content":"en_PK"}],["$","meta","12",{"property":"og:image","content":"https://glowglass.pk/products/vine-etched-led-mirror.jpg"}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"LED Mirror Design Guide: Etched & Patterned Mirrors"}],["$","meta","16",{"name":"twitter:description","content":"How etched LED mirror designs work and which pattern suits your room: vine, ornament, pixel, frame-line, swirl, sunburst and lattice, with sizes and prices."}],["$","meta","17",{"name":"twitter:image","content":"https://glowglass.pk/products/vine-etched-led-mirror.jpg"}],["$","link","18",{"rel":"icon","href":"/icon.svg?970fe43ce5bec121","type":"image/svg+xml","sizes":"any"}],["$","link","19",{"rel":"apple-touch-icon","href":"/apple-icon.png?f3f464e6e52016b5","type":"image/png","sizes":"180x180"}],["$","$L47","20",{}]],"error":null,"digest":"$undefined"}
+2c:"$27:metadata"
